@@ -468,6 +468,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-095f7700",
+    "name": "Bharat Petroleum",
+    "latitude": 12.988367,
+    "longitude": 78.227696,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-c3edd27e",
     "name": "Bharat Petroleum",
     "latitude": 12.887438,
@@ -614,8 +623,8 @@
   {
     "id": "cng-f3c7819d",
     "name": "Bharat Petroleum",
-    "latitude": 13.064746,
-    "longitude": 77.645783,
+    "latitude": 13.064738,
+    "longitude": 77.645778,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -702,10 +711,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-da9fda93",
+    "id": "cng-c7701b8f",
     "name": "Bharat Petroleum",
-    "latitude": 13.036851,
-    "longitude": 77.574471,
+    "latitude": 13.036857,
+    "longitude": 77.574429,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -2297,6 +2306,15 @@
     "address": "Tamil Nadu"
   },
   {
+    "id": "cng-fae7825d",
+    "name": "Cng Station",
+    "latitude": 12.947388,
+    "longitude": 77.5797,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm_allstations"
+  },
+  {
     "id": "cng-61193a56",
     "name": "Coco Kandiyur",
     "latitude": 10.857677,
@@ -2477,6 +2495,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-64891242",
+    "name": "Essar",
+    "latitude": 9.265688,
+    "longitude": 77.907226,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-0dda5d86",
     "name": "Essar",
     "latitude": 10.528904,
@@ -2553,35 +2580,6 @@
     "name": "Gail Cng",
     "latitude": 12.873365,
     "longitude": 77.540406,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "osm",
-    "address": "Tamil Nadu",
-    "operator": "GAIL"
-  },
-  {
-    "id": "cng-e6d271b0",
-    "name": "Gail Cng",
-    "latitude": 12.921416,
-    "longitude": 77.494366,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-28a4ca32",
-    "name": "Gail Cng",
-    "latitude": 12.907666,
-    "longitude": 77.47547,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fae7825d",
-    "name": "Gail Cng Station",
-    "latitude": 12.947388,
-    "longitude": 77.5797,
     "city": "",
     "state": "Tamil Nadu",
     "source": "osm",
@@ -3862,8 +3860,8 @@
   {
     "id": "cng-460a4dd7",
     "name": "Indian Oil",
-    "latitude": 13.097821,
-    "longitude": 77.563762,
+    "latitude": 13.097829,
+    "longitude": 77.563766,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -3934,8 +3932,8 @@
   {
     "id": "cng-24d2f009",
     "name": "Indian Oil",
-    "latitude": 12.765598,
-    "longitude": 77.791087,
+    "latitude": 12.765589,
+    "longitude": 77.791084,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4080,6 +4078,15 @@
     "name": "Indian Oil",
     "latitude": 13.255971,
     "longitude": 77.709603,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a739bf54",
+    "name": "Indian Oil",
+    "latitude": 13.058027,
+    "longitude": 77.551556,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6029,6 +6036,33 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-03652fe6",
+    "name": "Indian Oil",
+    "latitude": 9.243115,
+    "longitude": 78.133075,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-7c653fc5",
+    "name": "Indian Oil",
+    "latitude": 9.340537,
+    "longitude": 77.98194,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0e5cf312",
+    "name": "Indian Oil",
+    "latitude": 10.630318,
+    "longitude": 78.671762,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-8045abcb",
     "name": "Indian Oil",
     "latitude": 11.07643,
@@ -6794,15 +6828,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-81c7a46b",
-    "name": "Nayara",
-    "latitude": 13.031163,
-    "longitude": 77.577164,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-d23d2bbd",
     "name": "Nayara",
     "latitude": 13.321568,
@@ -6816,6 +6841,15 @@
     "name": "Nayara",
     "latitude": 13.324082,
     "longitude": 79.071787,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8d9faece",
+    "name": "Nayara",
+    "latitude": 13.332608,
+    "longitude": 79.40566,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6996,6 +7030,15 @@
     "name": "Nayara",
     "latitude": 13.091056,
     "longitude": 77.53603,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-c7f609de",
+    "name": "Nayara",
+    "latitude": 13.031163,
+    "longitude": 77.577138,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -8126,6 +8169,24 @@
     "city": "Bengaluru",
     "state": "Tamil Nadu",
     "source": "gail_pdf"
+  },
+  {
+    "id": "cng-105ed724",
+    "name": "Gail Cng",
+    "latitude": 12.907751,
+    "longitude": 77.47557,
+    "city": "Bengaluru",
+    "state": "Tamil Nadu",
+    "source": "nominatim_grid"
+  },
+  {
+    "id": "cng-e6d271b0",
+    "name": "Gail Cng",
+    "latitude": 12.921399,
+    "longitude": 77.494364,
+    "city": "Bengaluru",
+    "state": "Tamil Nadu",
+    "source": "nominatim_grid"
   },
   {
     "id": "cng-571346b1",

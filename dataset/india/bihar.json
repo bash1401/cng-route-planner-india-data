@@ -1287,6 +1287,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-d6eaa11d",
+    "name": "Bharat Petroleum",
+    "latitude": 26.226392,
+    "longitude": 84.350342,
+    "city": "Siwan",
+    "state": "Bihar",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-0505d00c",
     "name": "Bharat Petroleum",
     "latitude": 26.683079,
@@ -1330,5 +1339,23 @@
     "city": "patna",
     "state": "Bihar",
     "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6b268f86",
+    "name": "Bharat Petroleum",
+    "latitude": 26.225598,
+    "longitude": 84.33485,
+    "city": "siwan",
+    "state": "Bihar",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-309a78da",
+    "name": "Indian Oil",
+    "latitude": 26.235177,
+    "longitude": 84.353909,
+    "city": "siwan",
+    "state": "Bihar",
+    "source": "all_india_fuel"
   }
 ]
