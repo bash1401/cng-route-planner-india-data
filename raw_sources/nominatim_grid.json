@@ -1,16 +1,16 @@
 [
   {
     "name": "Cng Fuel Station",
-    "latitude": 28.595924,
-    "longitude": 77.029008,
+    "latitude": 28.590643,
+    "longitude": 77.036848,
     "city": "Delhi",
     "state": "Delhi",
     "source": "nominatim_grid"
   },
   {
     "name": "Cng Fuel Station",
-    "latitude": 28.590643,
-    "longitude": 77.036848,
+    "latitude": 28.595924,
+    "longitude": 77.029008,
     "city": "Delhi",
     "state": "Delhi",
     "source": "nominatim_grid"
@@ -56,9 +56,9 @@
     "source": "nominatim_grid"
   },
   {
-    "name": "Igl-Cng Station",
-    "latitude": 28.446122,
-    "longitude": 77.543288,
+    "name": "Adani Cng Gas Station",
+    "latitude": 28.399032,
+    "longitude": 77.350329,
     "city": "Greater Noida",
     "state": "Haryana",
     "source": "nominatim_grid"
@@ -67,14 +67,6 @@
     "name": "Adani Cng Station",
     "latitude": 28.400755,
     "longitude": 77.374226,
-    "city": "Greater Noida",
-    "state": "Haryana",
-    "source": "nominatim_grid"
-  },
-  {
-    "name": "Adani Cng Gas Station",
-    "latitude": 28.399032,
-    "longitude": 77.350329,
     "city": "Greater Noida",
     "state": "Haryana",
     "source": "nominatim_grid"
@@ -112,11 +104,11 @@
     "source": "nominatim_grid"
   },
   {
-    "name": "Haryana City Gas (Hcg) Cng Pump",
-    "latitude": 28.452132,
-    "longitude": 77.075083,
-    "city": "Gurugram",
-    "state": "Delhi",
+    "name": "Igl-Cng Station",
+    "latitude": 28.446122,
+    "longitude": 77.543288,
+    "city": "Greater Noida",
+    "state": "Haryana",
     "source": "nominatim_grid"
   },
   {
@@ -195,23 +187,7 @@
     "name": "Mahanagar Gas Cng Pump",
     "latitude": 19.121827,
     "longitude": 72.998894,
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "source": "nominatim_grid"
-  },
-  {
-    "name": "Bharat Petroleum Amol Auto Petrol & Cng Pump",
-    "latitude": 18.95157,
-    "longitude": 73.174373,
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "source": "nominatim_grid"
-  },
-  {
-    "name": "Cng Pump Indapur",
-    "latitude": 18.286203,
-    "longitude": 73.245606,
-    "city": "Mumbai",
+    "city": "Thane",
     "state": "Maharashtra",
     "source": "nominatim_grid"
   },
@@ -252,6 +228,14 @@
     "latitude": 18.580054,
     "longitude": 73.970513,
     "city": "Pune",
+    "state": "Maharashtra",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Cng Pump Indapur",
+    "latitude": 18.286203,
+    "longitude": 73.245606,
+    "city": "Raigad",
     "state": "Maharashtra",
     "source": "nominatim_grid"
   },
@@ -409,16 +393,16 @@
   },
   {
     "name": "Cng Indian Oil Petrol Pump",
-    "latitude": 22.284186,
-    "longitude": 70.769197,
+    "latitude": 22.258577,
+    "longitude": 70.704029,
     "city": "Rajkot",
     "state": "Gujarat",
     "source": "nominatim_grid"
   },
   {
     "name": "Cng Indian Oil Petrol Pump",
-    "latitude": 22.258577,
-    "longitude": 70.704029,
+    "latitude": 22.284186,
+    "longitude": 70.769197,
     "city": "Rajkot",
     "state": "Gujarat",
     "source": "nominatim_grid"
@@ -440,17 +424,17 @@
     "source": "nominatim_grid"
   },
   {
-    "name": "Gulab Bharat Petroleum And Cng",
-    "latitude": 22.670785,
-    "longitude": 70.752164,
+    "name": "Gujarat Gas Cng Station",
+    "latitude": 22.843443,
+    "longitude": 70.859745,
     "city": "Morbi",
     "state": "Gujarat",
     "source": "nominatim_grid"
   },
   {
-    "name": "Gujarat Gas Cng Station",
-    "latitude": 22.843443,
-    "longitude": 70.859745,
+    "name": "Gulab Bharat Petroleum And Cng",
+    "latitude": 22.670785,
+    "longitude": 70.752164,
     "city": "Morbi",
     "state": "Gujarat",
     "source": "nominatim_grid"
@@ -488,17 +472,17 @@
     "source": "nominatim_grid"
   },
   {
-    "name": "Saraswati Petrol Pump And Cng Filling Station",
-    "latitude": 25.26721,
-    "longitude": 82.966091,
+    "name": "Gail India Ltd. Cng Station",
+    "latitude": 25.286499,
+    "longitude": 82.968653,
     "city": "Varanasi",
     "state": "Uttar Pradesh",
     "source": "nominatim_grid"
   },
   {
-    "name": "Gail India Ltd. Cng Station",
-    "latitude": 25.286499,
-    "longitude": 82.968653,
+    "name": "Saraswati Petrol Pump And Cng Filling Station",
+    "latitude": 25.26721,
+    "longitude": 82.966091,
     "city": "Varanasi",
     "state": "Uttar Pradesh",
     "source": "nominatim_grid"
@@ -537,24 +521,16 @@
   },
   {
     "name": "Gail Cng",
-    "latitude": 12.873362,
-    "longitude": 77.540419,
-    "city": "Bengaluru",
-    "state": "Tamil Nadu",
-    "source": "nominatim_grid"
-  },
-  {
-    "name": "Gail Gas Cng Station",
-    "latitude": 13.153538,
-    "longitude": 77.728561,
+    "latitude": 12.907751,
+    "longitude": 77.47557,
     "city": "Bengaluru",
     "state": "Tamil Nadu",
     "source": "nominatim_grid"
   },
   {
     "name": "Gail Cng",
-    "latitude": 12.907751,
-    "longitude": 77.47557,
+    "latitude": 12.783504,
+    "longitude": 77.754577,
     "city": "Bengaluru",
     "state": "Tamil Nadu",
     "source": "nominatim_grid"
@@ -579,6 +555,22 @@
     "name": "Gail Cng",
     "latitude": 12.921399,
     "longitude": 77.494364,
+    "city": "Bengaluru",
+    "state": "Tamil Nadu",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Gail Cng",
+    "latitude": 12.873362,
+    "longitude": 77.540419,
+    "city": "Bengaluru",
+    "state": "Tamil Nadu",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Gail Gas Cng Station",
+    "latitude": 13.153538,
+    "longitude": 77.728561,
     "city": "Bengaluru",
     "state": "Tamil Nadu",
     "source": "nominatim_grid"
@@ -632,17 +624,17 @@
     "source": "nominatim_grid"
   },
   {
-    "name": "Indian Oil Petrol & Cng Pump",
-    "latitude": 10.068254,
-    "longitude": 76.321177,
+    "name": "Amrita Fuels Indianoil Petrol Pump And Cng Station",
+    "latitude": 10.050356,
+    "longitude": 76.29449,
     "city": "Kochi",
     "state": "Kerala",
     "source": "nominatim_grid"
   },
   {
-    "name": "Amrita Fuels Indianoil Petrol Pump And Cng Station",
-    "latitude": 10.050356,
-    "longitude": 76.29449,
+    "name": "Indian Oil Petrol & Cng Pump",
+    "latitude": 10.068254,
+    "longitude": 76.321177,
     "city": "Kochi",
     "state": "Kerala",
     "source": "nominatim_grid"
@@ -677,6 +669,14 @@
     "longitude": 73.817207,
     "city": "Pimpri Chinchwad",
     "state": "Maharashtra",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Haryana City Gas (Hcg) Cng Pump",
+    "latitude": 28.452132,
+    "longitude": 77.075083,
+    "city": "Gurgaon",
+    "state": "Delhi",
     "source": "nominatim_grid"
   },
   {

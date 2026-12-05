@@ -11,23 +11,13 @@
     "operator": "Adani"
   },
   {
-    "id": "cng-ad2274a8",
-    "name": "Adyanarayan Petroleum",
-    "latitude": 15.870414,
-    "longitude": 73.793067,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-65aa10f4",
     "name": "Bharat Petroleum",
     "latitude": 19.699254,
     "longitude": 72.762164,
     "city": "",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-e7ca55bc",
@@ -36,8 +26,7 @@
     "longitude": 74.170591,
     "city": "",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "Pune - Nashik Highway, Maharashtra"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-06914b08",
@@ -46,8 +35,16 @@
     "longitude": 79.018915,
     "city": "",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra"
+    "source": "osm_allstations"
+  },
+  {
+    "id": "cng-a5e79daf",
+    "name": "Bharat Petroleum",
+    "latitude": 18.501676,
+    "longitude": 73.757679,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm_allstations"
   },
   {
     "id": "cng-35b32a96",
@@ -104,717 +101,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-b029062f",
-    "name": "Bharat Petroleum",
-    "latitude": 18.936789,
-    "longitude": 72.839699,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2a8d5901",
-    "name": "Bharat Petroleum",
-    "latitude": 18.924337,
-    "longitude": 72.832876,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-aafa026f",
-    "name": "Bharat Petroleum",
-    "latitude": 18.978104,
-    "longitude": 72.81086,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5efbd2e6",
-    "name": "Bharat Petroleum",
-    "latitude": 18.807061,
-    "longitude": 73.872646,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c4c41eaf",
-    "name": "Bharat Petroleum",
-    "latitude": 18.342244,
-    "longitude": 74.036252,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-dc9e70ae",
-    "name": "Bharat Petroleum",
-    "latitude": 18.937843,
-    "longitude": 72.827498,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a0e3a7c0",
-    "name": "Bharat Petroleum",
-    "latitude": 18.952904,
-    "longitude": 72.841748,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-78e41927",
-    "name": "Bharat Petroleum",
-    "latitude": 18.738583,
-    "longitude": 73.634596,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-faeee503",
-    "name": "Bharat Petroleum",
-    "latitude": 18.758027,
-    "longitude": 73.577843,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-269740f1",
-    "name": "Bharat Petroleum",
-    "latitude": 18.688586,
-    "longitude": 72.980353,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-750fdaf1",
-    "name": "Bharat Petroleum",
-    "latitude": 18.299208,
-    "longitude": 73.874299,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f8a905dc",
-    "name": "Bharat Petroleum",
-    "latitude": 18.710395,
-    "longitude": 73.049808,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3f430144",
-    "name": "Bharat Petroleum",
-    "latitude": 18.272394,
-    "longitude": 73.878598,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8c14e102",
-    "name": "Bharat Petroleum",
-    "latitude": 18.661639,
-    "longitude": 73.848994,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e083a813",
-    "name": "Bharat Petroleum",
-    "latitude": 18.799305,
-    "longitude": 73.302679,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-622e9eb6",
-    "name": "Bharat Petroleum",
-    "latitude": 18.933235,
-    "longitude": 72.824179,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f1510ba8",
-    "name": "Bharat Petroleum",
-    "latitude": 18.966905,
-    "longitude": 72.819403,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-42a18a7a",
-    "name": "Bharat Petroleum",
-    "latitude": 18.916663,
-    "longitude": 72.827115,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-46d791c7",
-    "name": "Bharat Petroleum",
-    "latitude": 18.919442,
-    "longitude": 72.829821,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-15656cee",
-    "name": "Bharat Petroleum",
-    "latitude": 18.953851,
-    "longitude": 72.816291,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2faa61a4",
-    "name": "Bharat Petroleum",
-    "latitude": 18.964571,
-    "longitude": 72.819809,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fba87dcc",
-    "name": "Bharat Petroleum",
-    "latitude": 18.445352,
-    "longitude": 73.121121,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-25fba475",
-    "name": "Bharat Petroleum",
-    "latitude": 18.998681,
-    "longitude": 72.849298,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-787a8ff1",
-    "name": "Bharat Petroleum",
-    "latitude": 19.166131,
-    "longitude": 72.845843,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-21020567",
-    "name": "Bharat Petroleum",
-    "latitude": 19.442972,
-    "longitude": 73.302702,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5b2f4a7c",
-    "name": "Bharat Petroleum",
-    "latitude": 20.538,
-    "longitude": 75.749579,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ad8ab67a",
-    "name": "Bharat Petroleum",
-    "latitude": 19.124642,
-    "longitude": 72.823397,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-663fae51",
-    "name": "Bharat Petroleum",
-    "latitude": 19.15552,
-    "longitude": 72.937881,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d7f45ec4",
-    "name": "Bharat Petroleum",
-    "latitude": 19.873982,
-    "longitude": 74.483855,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2191ac20",
-    "name": "Bharat Petroleum",
-    "latitude": 19.079943,
-    "longitude": 72.916776,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-26e19229",
-    "name": "Bharat Petroleum",
-    "latitude": 19.91815,
-    "longitude": 75.994193,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-358fbc7f",
-    "name": "Bharat Petroleum",
-    "latitude": 19.107931,
-    "longitude": 72.880971,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-63b664f0",
-    "name": "Bharat Petroleum",
-    "latitude": 19.053824,
-    "longitude": 72.893435,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c659eaa9",
-    "name": "Bharat Petroleum",
-    "latitude": 19.934229,
-    "longitude": 76.081566,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b1061758",
-    "name": "Bharat Petroleum",
-    "latitude": 19.866054,
-    "longitude": 75.533058,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-49dc456c",
-    "name": "Bharat Petroleum",
-    "latitude": 19.870376,
-    "longitude": 75.688082,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ec95afc9",
-    "name": "Bharat Petroleum",
-    "latitude": 19.957949,
-    "longitude": 76.13729,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3da900f0",
-    "name": "Bharat Petroleum",
-    "latitude": 19.872572,
-    "longitude": 75.780585,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a38cbd16",
-    "name": "Bharat Petroleum",
-    "latitude": 19.867551,
-    "longitude": 75.513984,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9aea74a2",
-    "name": "Bharat Petroleum",
-    "latitude": 19.869371,
-    "longitude": 75.607217,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-10d4a1e8",
-    "name": "Bharat Petroleum",
-    "latitude": 19.999142,
-    "longitude": 76.022997,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-32e74ddc",
-    "name": "Bharat Petroleum",
-    "latitude": 19.836162,
-    "longitude": 75.884913,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8a7984f6",
-    "name": "Bharat Petroleum",
-    "latitude": 19.855669,
-    "longitude": 75.899512,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0a99f8ad",
-    "name": "Bharat Petroleum",
-    "latitude": 19.870789,
-    "longitude": 75.807095,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b1f4558b",
-    "name": "Bharat Petroleum",
-    "latitude": 20.107389,
-    "longitude": 75.451763,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2634d059",
-    "name": "Bharat Petroleum",
-    "latitude": 20.066467,
-    "longitude": 75.408199,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b9dcff4d",
-    "name": "Bharat Petroleum",
-    "latitude": 20.251571,
-    "longitude": 75.618855,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fc290205",
-    "name": "Bharat Petroleum",
-    "latitude": 20.38144,
-    "longitude": 75.674483,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bc0863e9",
-    "name": "Bharat Petroleum",
-    "latitude": 20.291689,
-    "longitude": 75.650492,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e12e7e74",
-    "name": "Bharat Petroleum",
-    "latitude": 19.818744,
-    "longitude": 75.87492,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-28b53f86",
-    "name": "Bharat Petroleum",
-    "latitude": 19.053826,
-    "longitude": 72.838172,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1bc4aca9",
-    "name": "Bharat Petroleum",
-    "latitude": 19.116473,
-    "longitude": 72.828797,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ca9196bd",
-    "name": "Bharat Petroleum",
-    "latitude": 19.053606,
-    "longitude": 72.887439,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3851e437",
-    "name": "Bharat Petroleum",
-    "latitude": 19.097204,
-    "longitude": 72.850753,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-06b8dd3e",
-    "name": "Bharat Petroleum",
-    "latitude": 19.026403,
-    "longitude": 72.854433,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-aec1271e",
-    "name": "Bharat Petroleum",
-    "latitude": 19.923462,
-    "longitude": 74.46676,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-90875d7b",
-    "name": "Bharat Petroleum",
-    "latitude": 19.148882,
-    "longitude": 72.99981,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e45a9aa7",
-    "name": "Bharat Petroleum",
-    "latitude": 19.035214,
-    "longitude": 72.842629,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-371fd116",
-    "name": "Bharat Petroleum",
-    "latitude": 19.025397,
-    "longitude": 72.840377,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8a4d61b6",
-    "name": "Bharat Petroleum",
-    "latitude": 19.130997,
-    "longitude": 72.847344,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-04c0d1d7",
-    "name": "Bharat Petroleum",
-    "latitude": 19.129973,
-    "longitude": 74.739488,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-700d2010",
-    "name": "Bharat Petroleum",
-    "latitude": 19.059538,
-    "longitude": 72.86237,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-779bf483",
-    "name": "Bharat Petroleum",
-    "latitude": 19.070821,
-    "longitude": 72.862535,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b4fe833c",
-    "name": "Bharat Petroleum",
-    "latitude": 20.762383,
-    "longitude": 78.6004,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ba30ff7f",
-    "name": "Bharat Petroleum",
-    "latitude": 21.052708,
-    "longitude": 79.053758,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7187a640",
-    "name": "Bharat Petroleum",
-    "latitude": 21.097938,
-    "longitude": 79.151678,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b44ae4a0",
-    "name": "Bharat Petroleum",
-    "latitude": 20.990803,
-    "longitude": 79.031756,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ffe3f6b5",
-    "name": "Bharat Petroleum",
-    "latitude": 21.084978,
-    "longitude": 79.124927,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1d539430",
-    "name": "Bharat Petroleum",
-    "latitude": 20.349535,
-    "longitude": 79.020092,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-09bc54c8",
-    "name": "Bharat Petroleum",
-    "latitude": 20.716559,
-    "longitude": 77.178356,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4d2c3fb6",
-    "name": "Bharat Petroleum",
-    "latitude": 21.045348,
-    "longitude": 77.965832,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-11152be0",
-    "name": "Bharat Petroleum",
-    "latitude": 20.97205,
-    "longitude": 79.022928,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9e1929ee",
-    "name": "Bharat Petroleum",
-    "latitude": 20.828306,
-    "longitude": 78.960031,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-11acd529",
-    "name": "Bharat Petroleum",
-    "latitude": 21.015935,
-    "longitude": 77.854658,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f1259162",
-    "name": "Bharat Petroleum",
-    "latitude": 20.058823,
-    "longitude": 77.947335,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-012a5717",
-    "name": "Bharat Petroleum",
-    "latitude": 20.057915,
-    "longitude": 78.952186,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-188221f7",
-    "name": "Bharat Petroleum",
-    "latitude": 20.089743,
-    "longitude": 78.905632,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f9aae84a",
-    "name": "Bharat Petroleum",
-    "latitude": 21.086981,
-    "longitude": 77.61882,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7fdf2264",
-    "name": "Bharat Petroleum",
-    "latitude": 20.791001,
-    "longitude": 78.56382,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-cb8198f6",
     "name": "Bharat Petroleum & Cng Pump",
     "latitude": 16.003401,
@@ -825,13 +111,13 @@
     "address": "Maharashtra"
   },
   {
-    "id": "cng-24de9427",
-    "name": "Bharat Petroleum Yavat",
-    "latitude": 18.474757,
-    "longitude": 74.274055,
+    "id": "cng-814819b6",
+    "name": "Bharat Petroleum;Mahanagar Gas",
+    "latitude": 19.08307,
+    "longitude": 73.001215,
     "city": "",
     "state": "Maharashtra",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-f0861320",
@@ -849,25 +135,16 @@
     "longitude": 72.977444,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
-    "id": "cng-9434aa7c",
-    "name": "Chandramauli Petroleum",
-    "latitude": 19.459873,
-    "longitude": 74.027782,
+    "id": "cng-d9810900",
+    "name": "Bpcl;Mgl",
+    "latitude": 19.118038,
+    "longitude": 73.006688,
     "city": "",
     "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2268243e",
-    "name": "Chheda Bp Petrol Pump",
-    "latitude": 19.177702,
-    "longitude": 72.943652,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-a957a737",
@@ -876,7 +153,8 @@
     "longitude": 72.877234,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm",
+    "address": "Maharashtra"
   },
   {
     "id": "cng-a3de1f1c",
@@ -905,61 +183,7 @@
     "longitude": 72.837267,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-914f5885",
-    "name": "Cng Station",
-    "latitude": 19.121827,
-    "longitude": 72.998894,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-1a8f82aa",
-    "name": "Cng Station",
-    "latitude": 19.290763,
-    "longitude": 72.862833,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-96b03cd0",
-    "name": "Cng Station",
-    "latitude": 18.985254,
-    "longitude": 72.830855,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-814819b6",
-    "name": "Cng Station",
-    "latitude": 19.08307,
-    "longitude": 73.001215,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-bfab9ae3",
-    "name": "Cng Station",
-    "latitude": 19.011981,
-    "longitude": 73.035811,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-d9810900",
-    "name": "Cng Station",
-    "latitude": 19.118038,
-    "longitude": 73.006688,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-07c93238",
@@ -968,40 +192,13 @@
     "longitude": 72.916476,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
-    "id": "cng-d7ecde73",
-    "name": "Cng Station",
-    "latitude": 18.95157,
-    "longitude": 73.174373,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-f23dd5e1",
-    "name": "Company Owned",
-    "latitude": 20.79852,
-    "longitude": 78.366179,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bc53a5e7",
-    "name": "Dnyanganga Petroleum",
-    "latitude": 18.663654,
-    "longitude": 73.887494,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f2a26b5d",
-    "name": "Ekira Petrol Pump",
-    "latitude": 19.708306,
-    "longitude": 74.143749,
+    "id": "cng-dc962ed3",
+    "name": "Essar",
+    "latitude": 15.648676,
+    "longitude": 80.015838,
     "city": "",
     "state": "Maharashtra",
     "source": "all_india_fuel"
@@ -1016,193 +213,13 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-e8b6a7b2",
-    "name": "Essar",
-    "latitude": 20.374864,
-    "longitude": 75.669746,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d1079649",
-    "name": "Essar",
-    "latitude": 19.892119,
-    "longitude": 73.832922,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f8cf8f99",
-    "name": "Essar",
-    "latitude": 20.506341,
-    "longitude": 77.462416,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-930eb0ce",
-    "name": "Essar Petrol Pump",
-    "latitude": 18.790891,
-    "longitude": 73.340272,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-de9cd35a",
-    "name": "Essar Petrol Pump",
-    "latitude": 20.212544,
-    "longitude": 78.997968,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6e9f5498",
-    "name": "Fuel",
-    "latitude": 19.369922,
-    "longitude": 73.187243,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-00c8f8ac",
-    "name": "Fuel",
-    "latitude": 19.362805,
-    "longitude": 73.167075,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-9c5d8906",
-    "name": "Fuel",
-    "latitude": 19.359015,
-    "longitude": 73.163199,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-621d59e1",
-    "name": "Fuel",
-    "latitude": 19.249859,
-    "longitude": 73.054057,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-f6988fac",
-    "name": "Fuel",
-    "latitude": 19.322244,
-    "longitude": 73.107898,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-c6fe4b98",
-    "name": "Fuel",
-    "latitude": 19.349269,
-    "longitude": 73.14218,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-0dfc7e5c",
-    "name": "H. K. Automobiles",
-    "latitude": 20.785602,
-    "longitude": 79.481149,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a978b6e9",
-    "name": "Hindustan Petroleum",
-    "latitude": 19.022418,
-    "longitude": 73.099505,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-6974ae41",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.608967,
-    "longitude": 74.014932,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-efd68b53",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.749164,
-    "longitude": 73.097215,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-32f9be68",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.696839,
-    "longitude": 73.021558,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ca8b1490",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.246553,
-    "longitude": 73.868563,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b0dd1e1c",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.289733,
-    "longitude": 73.873825,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ea39076d",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.652273,
-    "longitude": 72.881243,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-380c021e",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.739542,
-    "longitude": 73.088839,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-02743e36",
     "name": "Hp",
     "latitude": 19.128147,
     "longitude": 72.832216,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-cf861e7a",
@@ -1211,8 +228,7 @@
     "longitude": 73.142262,
     "city": "",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-ef3034a8",
@@ -1221,7 +237,7 @@
     "longitude": 72.832141,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-7c89718a",
@@ -1230,7 +246,16 @@
     "longitude": 72.919607,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
+  },
+  {
+    "id": "cng-15ff687d",
+    "name": "Indian Oil",
+    "latitude": 15.605548,
+    "longitude": 80.027706,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-cb617702",
@@ -1296,895 +321,13 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3f6e930f",
-    "name": "Indian Oil",
-    "latitude": 19.713554,
-    "longitude": 77.142775,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ed2fcc99",
-    "name": "Indian Oil",
-    "latitude": 18.790474,
-    "longitude": 73.299729,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b0fe9ea7",
-    "name": "Indian Oil",
-    "latitude": 18.702532,
-    "longitude": 74.150857,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a86cd35c",
-    "name": "Indian Oil",
-    "latitude": 17.291007,
-    "longitude": 73.22057,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f93cbc7d",
-    "name": "Indian Oil",
-    "latitude": 18.955869,
-    "longitude": 72.832581,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9ef20b60",
-    "name": "Indian Oil",
-    "latitude": 18.739441,
-    "longitude": 73.748021,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-35cfbe5e",
-    "name": "Indian Oil",
-    "latitude": 18.74791,
-    "longitude": 73.859532,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-42cb1ad4",
-    "name": "Indian Oil",
-    "latitude": 17.971646,
-    "longitude": 73.987043,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-47d9765b",
-    "name": "Indian Oil",
-    "latitude": 18.540515,
-    "longitude": 73.669844,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-dc0cc93b",
-    "name": "Indian Oil",
-    "latitude": 18.957316,
-    "longitude": 72.842872,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bc15fefc",
-    "name": "Indian Oil",
-    "latitude": 18.774449,
-    "longitude": 73.869956,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0b5c1040",
-    "name": "Indian Oil",
-    "latitude": 18.756569,
-    "longitude": 73.594971,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d36c127f",
-    "name": "Indian Oil",
-    "latitude": 18.705579,
-    "longitude": 73.03792,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e0a55b3b",
-    "name": "Indian Oil",
-    "latitude": 18.735778,
-    "longitude": 73.115761,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-79b0c89e",
-    "name": "Indian Oil",
-    "latitude": 18.992254,
-    "longitude": 72.814386,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f203cdee",
-    "name": "Indian Oil",
-    "latitude": 18.641988,
-    "longitude": 74.375925,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-83e81034",
-    "name": "Indian Oil",
-    "latitude": 18.698354,
-    "longitude": 73.697005,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2eeb7691",
-    "name": "Indian Oil",
-    "latitude": 18.793606,
-    "longitude": 73.295795,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ea57f7c4",
-    "name": "Indian Oil",
-    "latitude": 20.02048,
-    "longitude": 73.996383,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-10d51235",
-    "name": "Indian Oil",
-    "latitude": 19.101025,
-    "longitude": 72.839243,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7210df4e",
-    "name": "Indian Oil",
-    "latitude": 19.096785,
-    "longitude": 72.839396,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d64b7165",
-    "name": "Indian Oil",
-    "latitude": 19.124254,
-    "longitude": 72.915074,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6dd4bd87",
-    "name": "Indian Oil",
-    "latitude": 20.988905,
-    "longitude": 76.290693,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1ff0a7a3",
-    "name": "Indian Oil",
-    "latitude": 19.26208,
-    "longitude": 73.946087,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9584cd9f",
-    "name": "Indian Oil",
-    "latitude": 19.104995,
-    "longitude": 72.886362,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a2441b9b",
-    "name": "Indian Oil",
-    "latitude": 19.269093,
-    "longitude": 72.878012,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-361a9eff",
-    "name": "Indian Oil",
-    "latitude": 20.046842,
-    "longitude": 76.370719,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-72230568",
-    "name": "Indian Oil",
-    "latitude": 19.285219,
-    "longitude": 72.901578,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-11d61e04",
-    "name": "Indian Oil",
-    "latitude": 19.643451,
-    "longitude": 72.725004,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d537ad1d",
-    "name": "Indian Oil",
-    "latitude": 19.869427,
-    "longitude": 75.691471,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-70acd43c",
-    "name": "Indian Oil",
-    "latitude": 19.934853,
-    "longitude": 76.084441,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7a4e43aa",
-    "name": "Indian Oil",
-    "latitude": 19.955688,
-    "longitude": 76.13052,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d37089df",
-    "name": "Indian Oil",
-    "latitude": 19.868565,
-    "longitude": 75.595215,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f0186cb2",
-    "name": "Indian Oil",
-    "latitude": 19.987541,
-    "longitude": 76.260792,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8d577cc7",
-    "name": "Indian Oil",
-    "latitude": 19.866542,
-    "longitude": 75.529904,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2e8296bc",
-    "name": "Indian Oil",
-    "latitude": 19.866741,
-    "longitude": 75.488949,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a7aa80ad",
-    "name": "Indian Oil",
-    "latitude": 19.971876,
-    "longitude": 75.991011,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e199a3ee",
-    "name": "Indian Oil",
-    "latitude": 19.956888,
-    "longitude": 75.969651,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-397a5382",
-    "name": "Indian Oil",
-    "latitude": 20.1784,
-    "longitude": 75.524648,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a01a8a35",
-    "name": "Indian Oil",
-    "latitude": 19.869142,
-    "longitude": 75.553087,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8aafe9d9",
-    "name": "Indian Oil",
-    "latitude": 19.867395,
-    "longitude": 75.485152,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d9bb853a",
-    "name": "Indian Oil",
-    "latitude": 19.871216,
-    "longitude": 75.812566,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bd302a0e",
-    "name": "Indian Oil",
-    "latitude": 20.092349,
-    "longitude": 75.429486,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-abb52d0b",
-    "name": "Indian Oil",
-    "latitude": 20.100133,
-    "longitude": 75.441814,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-961c2aa5",
-    "name": "Indian Oil",
-    "latitude": 19.886748,
-    "longitude": 75.908553,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a724329b",
-    "name": "Indian Oil",
-    "latitude": 19.051496,
-    "longitude": 72.837943,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f4c2d7b8",
-    "name": "Indian Oil",
-    "latitude": 19.060173,
-    "longitude": 72.864644,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0f8d951a",
-    "name": "Indian Oil",
-    "latitude": 19.160032,
-    "longitude": 72.858407,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8858a338",
-    "name": "Indian Oil",
-    "latitude": 19.171663,
-    "longitude": 72.941035,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-57306f9a",
-    "name": "Indian Oil",
-    "latitude": 19.063788,
-    "longitude": 72.913804,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-adc35a23",
-    "name": "Indian Oil",
-    "latitude": 19.104029,
-    "longitude": 72.826994,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-755fd15b",
-    "name": "Indian Oil",
-    "latitude": 19.109814,
-    "longitude": 72.873886,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-17868be4",
-    "name": "Indian Oil",
-    "latitude": 19.300253,
-    "longitude": 74.170153,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e0cd98bd",
-    "name": "Indian Oil",
-    "latitude": 21.090063,
-    "longitude": 79.054171,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-701199ca",
-    "name": "Indian Oil",
-    "latitude": 20.847402,
-    "longitude": 79.313685,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-412afa53",
-    "name": "Indian Oil",
-    "latitude": 21.018506,
-    "longitude": 79.180834,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fd845574",
-    "name": "Indian Oil",
-    "latitude": 21.093211,
-    "longitude": 79.06588,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7c763a06",
-    "name": "Indian Oil",
-    "latitude": 21.002698,
-    "longitude": 79.040324,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-72806770",
-    "name": "Indian Oil",
-    "latitude": 20.922649,
-    "longitude": 78.999761,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d9397a7e",
-    "name": "Indian Oil",
-    "latitude": 20.739525,
-    "longitude": 79.552388,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a0a2b4c8",
-    "name": "Indian Oil",
-    "latitude": 20.473365,
-    "longitude": 79.980446,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-02fefeff",
-    "name": "Indian Oil",
-    "latitude": 20.110423,
-    "longitude": 79.117718,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-263009f2",
-    "name": "Indian Oil",
-    "latitude": 20.933767,
-    "longitude": 79.00554,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f3ae4c59",
-    "name": "Indian Oil",
-    "latitude": 20.434779,
-    "longitude": 78.990878,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bf1b4c32",
-    "name": "Indian Oil",
-    "latitude": 21.085969,
-    "longitude": 79.092996,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-43f77546",
-    "name": "Indian Oil",
-    "latitude": 20.722817,
-    "longitude": 77.364244,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f6226f08",
-    "name": "Indian Oil",
-    "latitude": 20.077365,
-    "longitude": 78.923055,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c83c70db",
-    "name": "Indian Oil",
-    "latitude": 21.067258,
-    "longitude": 78.953754,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-77a9c3e0",
-    "name": "Indian Oil",
-    "latitude": 20.526443,
-    "longitude": 77.556583,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-642b4353",
-    "name": "Indian Oil",
-    "latitude": 20.162044,
-    "longitude": 77.966821,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f177f962",
-    "name": "Indian Oil",
-    "latitude": 21.062531,
-    "longitude": 78.01747,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d417d6a0",
-    "name": "Indian Oil",
-    "latitude": 21.064451,
-    "longitude": 78.01898,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-807e1f8b",
-    "name": "Indian Oil",
-    "latitude": 20.790087,
-    "longitude": 78.95752,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f472fca4",
-    "name": "Indian Oil",
-    "latitude": 20.634356,
-    "longitude": 78.92718,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-002f2754",
-    "name": "Indian Oil",
-    "latitude": 20.662067,
-    "longitude": 78.925105,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-25f18496",
-    "name": "Indian Oil",
-    "latitude": 20.691844,
-    "longitude": 78.925237,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b4d6ca25",
-    "name": "Indian Oil",
-    "latitude": 20.094988,
-    "longitude": 77.952725,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b9c65dfa",
-    "name": "Indian Oil",
-    "latitude": 20.096835,
-    "longitude": 77.953856,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4052abff",
-    "name": "Indian Oil",
-    "latitude": 20.034596,
-    "longitude": 77.937786,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e1507766",
-    "name": "Indian Oil",
-    "latitude": 20.253335,
-    "longitude": 78.033018,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8a5268fb",
-    "name": "Indian Oil",
-    "latitude": 21.094901,
-    "longitude": 77.751587,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-33b8337d",
-    "name": "Indian Oil",
-    "latitude": 20.805626,
-    "longitude": 78.681971,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-60cc666d",
-    "name": "Indian Oil",
-    "latitude": 20.527292,
-    "longitude": 77.554002,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a2459361",
-    "name": "Indian Oil",
-    "latitude": 20.84106,
-    "longitude": 78.777443,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4228e14a",
-    "name": "Indian Oil",
-    "latitude": 20.071257,
-    "longitude": 77.144413,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-48036a0f",
-    "name": "Indian Oil",
-    "latitude": 20.53662,
-    "longitude": 78.387549,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d985b1d9",
-    "name": "Indian Oil",
-    "latitude": 19.960026,
-    "longitude": 77.925503,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-35417f88",
-    "name": "Indian Oil",
-    "latitude": 21.032584,
-    "longitude": 79.052244,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4b156d1f",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 16.112711,
-    "longitude": 73.708586,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b217fd97",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.002313,
-    "longitude": 74.440622,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a96b2e71",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.139392,
-    "longitude": 72.864971,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-39035891",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 20.753419,
-    "longitude": 78.612671,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f76453a1",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 20.943598,
-    "longitude": 77.770077,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-74ddba4c",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 20.626709,
-    "longitude": 79.96421,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d078db42",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 20.064811,
-    "longitude": 78.965312,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-faa8725e",
-    "name": "Indianoil",
-    "latitude": 18.965611,
-    "longitude": 72.803365,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1cc3704f",
-    "name": "Indianoil",
-    "latitude": 20.255062,
-    "longitude": 79.015686,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-2d7614ed",
     "name": "Lotus Petrol Pump",
     "latitude": 19.142679,
     "longitude": 72.831771,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-d64c27b2",
-    "name": "M/S Uganda Service Station",
-    "latitude": 19.013998,
-    "longitude": 72.855365,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-10e98894",
@@ -2193,7 +336,7 @@
     "longitude": 73.028686,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-190d47d6",
@@ -2202,16 +345,25 @@
     "longitude": 73.023107,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
-    "id": "cng-543f9907",
+    "id": "cng-96b03cd0",
     "name": "Mahanagar Gas",
-    "latitude": 19.235073,
-    "longitude": 72.976589,
+    "latitude": 18.985254,
+    "longitude": 72.830855,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
+  },
+  {
+    "id": "cng-bfab9ae3",
+    "name": "Mahanagar Gas",
+    "latitude": 19.011981,
+    "longitude": 73.035811,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm_allstations"
   },
   {
     "id": "cng-65b61621",
@@ -2220,7 +372,7 @@
     "longitude": 72.864375,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-16a02d22",
@@ -2229,7 +381,7 @@
     "longitude": 73.002309,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-db8eac06",
@@ -2238,7 +390,7 @@
     "longitude": 72.878713,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-bda16e61",
@@ -2247,25 +399,7 @@
     "longitude": 72.864608,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-579b51f8",
-    "name": "Manesh Gandhi Petro Servo",
-    "latitude": 19.937255,
-    "longitude": 79.886291,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-79e0cb1b",
-    "name": "Mauli Petroleum",
-    "latitude": 19.03715,
-    "longitude": 74.484292,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-1a02ed2c",
@@ -2274,7 +408,7 @@
     "longitude": 72.900328,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-ce6f5ced",
@@ -2295,238 +429,13 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-4bd59aaf",
-    "name": "Nayara",
-    "latitude": 20.002202,
-    "longitude": 75.131709,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-927bb2a1",
-    "name": "Nayara",
-    "latitude": 19.868499,
-    "longitude": 75.947455,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9fd8eb35",
-    "name": "Nayara",
-    "latitude": 19.288502,
-    "longitude": 75.736618,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fea71b71",
-    "name": "Nayara",
-    "latitude": 20.838216,
-    "longitude": 78.767931,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6a5d060c",
-    "name": "Nayara",
-    "latitude": 19.938105,
-    "longitude": 79.320547,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f4a82196",
-    "name": "Nayara",
-    "latitude": 20.010495,
-    "longitude": 77.935242,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a6e68d16",
-    "name": "Nayara",
-    "latitude": 20.62521,
-    "longitude": 78.460088,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-949e9170",
-    "name": "Nayara",
-    "latitude": 20.969696,
-    "longitude": 77.75592,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a705670c",
-    "name": "Nayara",
-    "latitude": 20.778752,
-    "longitude": 78.658959,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-001429cc",
-    "name": "Nayara",
-    "latitude": 20.030361,
-    "longitude": 77.137266,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-67bc465e",
-    "name": "Nayara",
-    "latitude": 20.95271,
-    "longitude": 77.738732,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ab33b8a0",
-    "name": "Nayara",
-    "latitude": 20.065031,
-    "longitude": 77.925919,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1fefae40",
-    "name": "Nayara",
-    "latitude": 21.013713,
-    "longitude": 79.046507,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-14993dd0",
-    "name": "Nayara Petrol Pump",
-    "latitude": 19.163953,
-    "longitude": 73.252249,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4bda879e",
-    "name": "Nayara Petrol Pump",
-    "latitude": 20.249088,
-    "longitude": 79.015953,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2d0c1bf8",
-    "name": "Padmavati Fuel Station",
-    "latitude": 18.938559,
-    "longitude": 74.712232,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e8b93899",
-    "name": "Patil Brothers Petroleum",
-    "latitude": 20.761451,
-    "longitude": 79.529293,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f2f6aec2",
-    "name": "Petrol Pump",
-    "latitude": 20.060775,
-    "longitude": 78.950017,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-653eef8a",
-    "name": "Premsai Petrol Pump",
-    "latitude": 20.63212,
-    "longitude": 79.839552,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-626601b6",
-    "name": "Rajgad Petroleum",
-    "latitude": 18.322444,
-    "longitude": 73.857087,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2248128d",
-    "name": "Shell",
-    "latitude": 18.598882,
-    "longitude": 74.005116,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b1466fbf",
-    "name": "Shell",
-    "latitude": 18.310336,
-    "longitude": 73.867527,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7559fc53",
-    "name": "Shell",
-    "latitude": 18.656361,
-    "longitude": 73.7326,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0d4e9694",
-    "name": "Shell",
-    "latitude": 19.126521,
-    "longitude": 72.921196,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-91d14f23",
-    "name": "Shell",
-    "latitude": 19.106154,
-    "longitude": 72.888223,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-2862e2ee",
     "name": "Sk Cng Gas Station",
     "latitude": 19.149027,
     "longitude": 72.839974,
     "city": "",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c9683e2f",
@@ -2534,60 +443,6 @@
     "latitude": 15.754665,
     "longitude": 79.672607,
     "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9ef44cde",
-    "name": "Worliway Service Station",
-    "latitude": 18.997908,
-    "longitude": 72.817372,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-dac1916c",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.038402,
-    "longitude": 74.656474,
-    "city": "Ahmednagar",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9b42b1e5",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.039908,
-    "longitude": 74.660858,
-    "city": "Ahmednagar",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e63abeb7",
-    "name": "Indian Oil",
-    "latitude": 20.680207,
-    "longitude": 77.013963,
-    "city": "Akola",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0f1b29ec",
-    "name": "Indian Oil",
-    "latitude": 20.696871,
-    "longitude": 77.002073,
-    "city": "Akola",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b49252f4",
-    "name": "Indian Oil",
-    "latitude": 20.67143,
-    "longitude": 77.018146,
-    "city": "Akola",
     "state": "Maharashtra",
     "source": "all_india_fuel"
   },
@@ -2637,294 +492,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-efd47f53",
-    "name": "Bharat Petroleum",
-    "latitude": 21.001483,
-    "longitude": 77.80564,
-    "city": "Amravati",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5f7712f5",
-    "name": "Himmat, Indian Oil Petrol Pump",
-    "latitude": 20.900363,
-    "longitude": 77.76261,
-    "city": "Amravati",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7ae15e3b",
-    "name": "Indian Oil",
-    "latitude": 20.99087,
-    "longitude": 77.755273,
-    "city": "Amravati",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3c7106cc",
-    "name": "Abbas Petroleum",
-    "latitude": 19.84016,
-    "longitude": 75.256599,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-458c65e7",
-    "name": "Baba Petrol Pump",
-    "latitude": 19.874075,
-    "longitude": 75.315842,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a18cbb06",
-    "name": "Bharat Petroleum",
-    "latitude": 19.873111,
-    "longitude": 75.369969,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f6ecb308",
-    "name": "Bharat Petroleum",
-    "latitude": 19.862198,
-    "longitude": 75.44538,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a1ecf4a6",
-    "name": "Bharat Petroleum",
-    "latitude": 19.865406,
-    "longitude": 75.421105,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e86b09cb",
-    "name": "Cng Station",
-    "latitude": 19.829638,
-    "longitude": 75.248701,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3331c50b",
-    "name": "Cng Station",
-    "latitude": 19.927691,
-    "longitude": 75.203882,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a59cd196",
-    "name": "Cng Station",
-    "latitude": 19.884115,
-    "longitude": 75.201298,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e6dafd84",
-    "name": "Cng Station",
-    "latitude": 19.866137,
-    "longitude": 75.415852,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-10581ef7",
-    "name": "Cng Station",
-    "latitude": 19.861875,
-    "longitude": 75.441544,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6baa623a",
-    "name": "Cng Station",
-    "latitude": 19.865136,
-    "longitude": 75.41818,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3bd72645",
-    "name": "Cunnilal Protrol Pump",
-    "latitude": 19.871895,
-    "longitude": 75.325427,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c52c0707",
-    "name": "Hindustan Petroleum",
-    "latitude": 19.872359,
-    "longitude": 75.335187,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bb80b5fd",
-    "name": "Hp",
-    "latitude": 19.911012,
-    "longitude": 75.238166,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-32c105c7",
-    "name": "Hp",
-    "latitude": 19.900204,
-    "longitude": 75.264308,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-aa67a480",
-    "name": "Hp",
-    "latitude": 19.863351,
-    "longitude": 75.436654,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-15523feb",
-    "name": "Hp",
-    "latitude": 19.913581,
-    "longitude": 75.35225,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8c637f61",
-    "name": "Indian Oil",
-    "latitude": 19.947686,
-    "longitude": 75.389539,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1cf9cc97",
-    "name": "Indian Oil",
-    "latitude": 19.872424,
-    "longitude": 75.37328,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b7a2c560",
-    "name": "Indian Oil",
-    "latitude": 19.908165,
-    "longitude": 75.245768,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6bf2ee67",
-    "name": "Indian Oil",
-    "latitude": 19.919539,
-    "longitude": 75.219787,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b47f1b93",
-    "name": "Indian Oil",
-    "latitude": 19.869155,
-    "longitude": 75.39951,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8a48621d",
-    "name": "Indian Oil",
-    "latitude": 19.863147,
-    "longitude": 75.340893,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dcbd0590",
-    "name": "Indian Oil",
-    "latitude": 19.841049,
-    "longitude": 75.416447,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fed10b6b",
-    "name": "Indian Oil",
-    "latitude": 19.875125,
-    "longitude": 75.356786,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7bde8726",
-    "name": "Indian Oil",
-    "latitude": 19.908998,
-    "longitude": 75.354434,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-31c8b855",
-    "name": "Jio Bp",
-    "latitude": 19.893381,
-    "longitude": 75.364981,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cd60d99f",
-    "name": "Reliance",
-    "latitude": 19.876722,
-    "longitude": 75.316886,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-196c862a",
-    "name": "Totalenergies",
-    "latitude": 19.874343,
-    "longitude": 75.352555,
-    "city": "Aurangabad/Sambhajinagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-421afd48",
     "name": "Mngl -Balewadi Cng",
     "latitude": 18.574131,
@@ -2932,15 +499,6 @@
     "city": "Balewadi",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-2344ecff",
-    "name": "Bharat Petroleum",
-    "latitude": 19.061532,
-    "longitude": 72.835751,
-    "city": "Bandra, Mumbai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-b4a9301f",
@@ -2959,33 +517,6 @@
     "city": "Bavdhan",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-435f4107",
-    "name": "Hp Petrol Station",
-    "latitude": 18.99054,
-    "longitude": 75.752983,
-    "city": "Beed",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3cf80555",
-    "name": "Nayara",
-    "latitude": 18.967606,
-    "longitude": 75.764662,
-    "city": "Beed",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2bdbc5d9",
-    "name": "Bharat Petroleum",
-    "latitude": 17.720961,
-    "longitude": 73.4194,
-    "city": "Bharne Naka, Khed",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-3ba61452",
@@ -3051,15 +582,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-4938e1f9",
-    "name": "Indian Oil",
-    "latitude": 20.997305,
-    "longitude": 77.803169,
-    "city": "Borgaon Dharmale",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-0734b6f2",
     "name": "Shree Swamy Samarth Auto Center",
     "latitude": 18.759444,
@@ -3085,15 +607,6 @@
     "city": "Chakan",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-db73c23e",
-    "name": "Bharat Petroleum",
-    "latitude": 18.743339,
-    "longitude": 73.828122,
-    "city": "Chakan",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-b0903c74",
@@ -3132,60 +645,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-ef17d670",
-    "name": "Cng Station",
-    "latitude": 20.000282,
-    "longitude": 79.247715,
-    "city": "Chandrapur",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-40bf1479",
-    "name": "Cng Station",
-    "latitude": 20.032549,
-    "longitude": 79.183943,
-    "city": "Chandrapur",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-631df8ca",
-    "name": "Cng Station",
-    "latitude": 20.029924,
-    "longitude": 79.185724,
-    "city": "Chandrapur",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-14853d4a",
-    "name": "Cng Station",
-    "latitude": 20.004573,
-    "longitude": 79.23821,
-    "city": "Chandrapur",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e47808ae",
-    "name": "Hp",
-    "latitude": 20.023539,
-    "longitude": 79.200599,
-    "city": "Chandrapur",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2a4e05f1",
-    "name": "Indian Oil",
-    "latitude": 20.053871,
-    "longitude": 79.175243,
-    "city": "Chandrapur",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-24fa002c",
     "name": "Popatrao Kalje Petroleum",
     "latitude": 18.658164,
@@ -3193,15 +652,6 @@
     "city": "Charholi",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-0c3ef726",
-    "name": "Bharat Petroleum",
-    "latitude": 19.88389,
-    "longitude": 75.291121,
-    "city": "Chhatrapati Sambhajinagar (Aurangabad)",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-b2fe50ec",
@@ -3294,15 +744,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-40580a81",
-    "name": "Bharat Petroleum",
-    "latitude": 20.899106,
-    "longitude": 74.786139,
-    "city": "Dhule",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-a9cd1366",
     "name": "Vitthal Petroleum",
     "latitude": 18.481,
@@ -3393,15 +834,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-8c0d9fc7",
-    "name": "Nayara Petrol Pump (Pitty)",
-    "latitude": 19.841838,
-    "longitude": 75.890354,
-    "city": "Jalna",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-337b9fe6",
     "name": "Mngl - Ganesh Enterprises Cng",
     "latitude": 18.468692,
@@ -3418,15 +850,6 @@
     "city": "Kadachiwadi, Chakan",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-c11b633a",
-    "name": "Bharat Petroleum",
-    "latitude": 18.555839,
-    "longitude": 75.008498,
-    "city": "Karjat",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-77165864",
@@ -3474,15 +897,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-ef3c1877",
-    "name": "Hp",
-    "latitude": 19.04157,
-    "longitude": 73.071478,
-    "city": "Kharghar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-e33db308",
     "name": "Shinde Petroleum",
     "latitude": 18.668278,
@@ -3499,15 +913,6 @@
     "city": "Kondhwa",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-dda32d8c",
-    "name": "Petrol Station",
-    "latitude": 19.891136,
-    "longitude": 74.480062,
-    "city": "Kopargaon",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-061e2d02",
@@ -3552,8 +957,7 @@
     "longitude": 74.031235,
     "city": "Loni kand",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "Gat no.11, Loni kand, Maharashtra"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-15dbb8d6",
@@ -3634,7 +1038,7 @@
     "longitude": 72.887167,
     "city": "Mira Road East, Thane",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-d0bafc52",
@@ -3643,16 +1047,7 @@
     "longitude": 72.881271,
     "city": "Mira Road East, Thane",
     "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-d969a4c6",
-    "name": "Indian Oil",
-    "latitude": 19.285328,
-    "longitude": 72.870035,
-    "city": "Mira road",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c103fd40",
@@ -3709,40 +1104,13 @@
     "source": "mngl"
   },
   {
-    "id": "cng-23af2324",
-    "name": "Mahanagar Gas",
-    "latitude": 19.169822,
-    "longitude": 72.93973,
-    "city": "Mulund (West)",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-c4aa66b9",
-    "name": "Guru Nanak Petrol Pump",
-    "latitude": 19.116142,
-    "longitude": 72.856355,
+    "id": "cng-a978b6e9",
+    "name": "Cng Pump",
+    "latitude": 19.022418,
+    "longitude": 73.099505,
     "city": "Mumbai",
     "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7e0cd1e2",
-    "name": "Indian Oil",
-    "latitude": 18.944021,
-    "longitude": 72.823261,
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d9983305",
-    "name": "Satguru Automobiles",
-    "latitude": 19.016183,
-    "longitude": 72.851919,
-    "city": "Mumbai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
+    "source": "nominatim_grid"
   },
   {
     "id": "cng-8af3bc93",
@@ -3770,15 +1138,6 @@
     "city": "Mundhwa",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-c0dab29a",
-    "name": "Bharat Petroleum",
-    "latitude": 19.418097,
-    "longitude": 72.808548,
-    "city": "Nallasopara (west)",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-bbfeda41",
@@ -3902,15 +1261,6 @@
     "name": "Fuel",
     "latitude": 19.918099,
     "longitude": 73.712907,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2a940e71",
-    "name": "Hindustan Petroleum Corporation Limited",
-    "latitude": 20.002195,
-    "longitude": 73.740739,
     "city": "Nashik",
     "state": "Maharashtra",
     "source": "cgd_inferred"
@@ -4042,15 +1392,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-39c807e8",
-    "name": "Jio-Bp",
-    "latitude": 20.004589,
-    "longitude": 73.740916,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-2250f94f",
     "name": "Nayara",
     "latitude": 19.980154,
@@ -4105,222 +1446,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-22164b70",
-    "name": "Bharat Petroleum",
-    "latitude": 19.114558,
-    "longitude": 73.016148,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6da3a610",
-    "name": "Bharat Petroleum",
-    "latitude": 19.052181,
-    "longitude": 73.078949,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9ff3fc31",
-    "name": "Bharat Petroleum Pump",
-    "latitude": 19.029319,
-    "longitude": 73.065303,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1f82fe0e",
-    "name": "Bp",
-    "latitude": 19.021207,
-    "longitude": 73.102951,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-876c2840",
-    "name": "Cng Station",
-    "latitude": 19.096086,
-    "longitude": 73.006168,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2bd9b805",
-    "name": "Cng Station",
-    "latitude": 19.068037,
-    "longitude": 73.011949,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-930eaed1",
-    "name": "Cng Station",
-    "latitude": 19.114106,
-    "longitude": 73.013294,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b9ff84c7",
-    "name": "Cng Station",
-    "latitude": 19.014602,
-    "longitude": 73.105892,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-30453717",
-    "name": "Cng Station",
-    "latitude": 19.012773,
-    "longitude": 73.107476,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0772fa8e",
-    "name": "Cng Station",
-    "latitude": 19.077171,
-    "longitude": 73.003201,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6872b6d1",
-    "name": "Hindustan Petroleum",
-    "latitude": 19.020272,
-    "longitude": 73.028491,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e220a546",
-    "name": "Hp",
-    "latitude": 19.144395,
-    "longitude": 73.038453,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-063ed08f",
-    "name": "Hp",
-    "latitude": 19.013241,
-    "longitude": 73.013366,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-aeeab3c9",
-    "name": "Hp Petrol Pump",
-    "latitude": 19.111003,
-    "longitude": 73.032548,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4c074ad4",
-    "name": "Hp Petrol Pump",
-    "latitude": 19.024085,
-    "longitude": 73.021967,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-96862f9d",
-    "name": "Indian Oil",
-    "latitude": 19.04548,
-    "longitude": 73.064613,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-12e2f1e0",
-    "name": "Indian Oil",
-    "latitude": 19.04646,
-    "longitude": 73.074917,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fd1a39ac",
-    "name": "Indian Oil",
-    "latitude": 19.032817,
-    "longitude": 73.086874,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c26dd3b5",
-    "name": "Indian Oil",
-    "latitude": 19.079825,
-    "longitude": 73.017812,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bc24e755",
-    "name": "Indian Oil",
-    "latitude": 18.998204,
-    "longitude": 73.123664,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d3d66051",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.045714,
-    "longitude": 73.023971,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3634e58f",
-    "name": "Indian Oil Petrol Pump Kk",
-    "latitude": 19.108078,
-    "longitude": 73.001879,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ecef7172",
-    "name": "Reliance Petrol Pump",
-    "latitude": 19.087183,
-    "longitude": 73.079723,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-98d2bac6",
-    "name": "Shell",
-    "latitude": 19.145476,
-    "longitude": 73.001483,
-    "city": "Navi Mumbai",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-52429a33",
     "name": "Shitole Petroleum",
     "latitude": 18.578807,
@@ -4366,86 +1491,13 @@
     "source": "mngl"
   },
   {
-    "id": "cng-c2780c8a",
-    "name": "Bharat Petroleum",
-    "latitude": 20.078482,
-    "longitude": 74.109915,
-    "city": "Niphad",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ce149f3a",
-    "name": "Indian Oil",
-    "latitude": 20.074794,
-    "longitude": 74.116066,
-    "city": "Niphad",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-412adb0b",
-    "name": "Cng Station",
-    "latitude": 15.635901,
-    "longitude": 80.1093,
-    "city": "Ongole",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5d59aceb",
-    "name": "Cng Station",
-    "latitude": 15.629879,
-    "longitude": 80.018211,
-    "city": "Ongole",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bccc5f38",
-    "name": "Cng Station",
-    "latitude": 15.605335,
-    "longitude": 80.092627,
-    "city": "Ongole",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dc962ed3",
-    "name": "Essar",
-    "latitude": 15.648676,
-    "longitude": 80.015838,
-    "city": "Ongole",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d4a79242",
-    "name": "Hp",
-    "latitude": 15.624387,
-    "longitude": 80.020578,
-    "city": "Ongole",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-15ff687d",
-    "name": "Indian Oil",
-    "latitude": 15.605548,
-    "longitude": 80.027706,
-    "city": "Ongole",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-0b94548f",
     "name": "Cng",
     "latitude": 19.252359,
     "longitude": 74.00155,
     "city": "Otur",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "College Road, Otur, Maharashtra"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-57696b3b",
@@ -4538,274 +1590,13 @@
     "source": "mngl"
   },
   {
-    "id": "cng-9c704867",
-    "name": "Amrapali Service Station",
-    "latitude": 18.469372,
-    "longitude": 73.863647,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-beadc049",
-    "name": "Autolines Petrol Pump",
-    "latitude": 18.531629,
-    "longitude": 73.843329,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8ae3f03a",
-    "name": "Bharat Petrol",
-    "latitude": 18.53449,
-    "longitude": 73.87919,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-602a9850",
-    "name": "Bharat Petrol Pump",
-    "latitude": 18.57297,
-    "longitude": 73.834831,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c288090f",
-    "name": "Bharat Petroleum",
-    "latitude": 18.582501,
-    "longitude": 73.987329,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c13c2650",
-    "name": "Bharat Petroleum",
-    "latitude": 18.54196,
-    "longitude": 73.824467,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-79b41887",
-    "name": "Bharat Petroleum",
-    "latitude": 18.512793,
-    "longitude": 73.880118,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-32b85a2c",
-    "name": "Bharat Petroleum",
-    "latitude": 18.49777,
-    "longitude": 73.714187,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-aea682b1",
-    "name": "Bharat Petroleum",
-    "latitude": 18.526574,
-    "longitude": 73.850815,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1a5f7001",
-    "name": "Bharat Petroleum",
-    "latitude": 18.502584,
-    "longitude": 73.856616,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c4a80026",
-    "name": "Bharat Petroleum",
-    "latitude": 18.594789,
-    "longitude": 73.722972,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-05387018",
-    "name": "Bharat Petroleum",
-    "latitude": 18.603163,
-    "longitude": 73.927323,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-201cbd1e",
-    "name": "Bharat Petroleum",
-    "latitude": 18.621739,
-    "longitude": 73.759588,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-17955900",
-    "name": "Bharat Petroleum",
-    "latitude": 18.53738,
-    "longitude": 73.850783,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7d684630",
-    "name": "Bharat Petroleum",
-    "latitude": 18.441795,
-    "longitude": 73.779386,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0ac80523",
-    "name": "Bharat Petroleum",
-    "latitude": 18.451839,
-    "longitude": 73.844369,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d2a86aae",
-    "name": "Bharat Petroleum",
-    "latitude": 18.626965,
-    "longitude": 73.752636,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ce71e894",
-    "name": "Bpcl",
-    "latitude": 18.507832,
-    "longitude": 73.843936,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-7233b7ef",
     "name": "Chandere Cng Station",
     "latitude": 18.552645,
     "longitude": 73.75749,
     "city": "Pune",
     "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-b342032b",
-    "name": "Cng Station",
-    "latitude": 18.506784,
-    "longitude": 73.897958,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1c7db37a",
-    "name": "Cng Station",
-    "latitude": 18.575281,
-    "longitude": 73.876509,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4f7c85fd",
-    "name": "Cng Station",
-    "latitude": 18.525712,
-    "longitude": 73.876906,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1d9f5e78",
-    "name": "Cng Station",
-    "latitude": 18.463841,
-    "longitude": 73.858418,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-40d6d42f",
-    "name": "Cng Station",
-    "latitude": 18.600544,
-    "longitude": 73.802896,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b166c6ef",
-    "name": "Cng Station",
-    "latitude": 18.507778,
-    "longitude": 73.80473,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9f227e3b",
-    "name": "Cng Station",
-    "latitude": 18.60918,
-    "longitude": 73.782216,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2a26e807",
-    "name": "Cng Station",
-    "latitude": 18.488404,
-    "longitude": 73.857183,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a5e79daf",
-    "name": "Cng Station",
-    "latitude": 18.501676,
-    "longitude": 73.757679,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fde3b673",
-    "name": "Cng Station",
-    "latitude": 18.508803,
-    "longitude": 73.811118,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0cb44d4a",
-    "name": "Cng Station",
-    "latitude": 18.522686,
-    "longitude": 73.90663,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-89965449",
@@ -4817,697 +1608,13 @@
     "source": "nominatim_grid"
   },
   {
-    "id": "cng-c08e4b33",
-    "name": "D.J. Petroleum",
-    "latitude": 18.450029,
-    "longitude": 73.892237,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4ea84e3e",
-    "name": "Dudhane Petrol",
-    "latitude": 18.46866,
-    "longitude": 73.785145,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-0cad6fe5",
-    "name": "Essar",
-    "latitude": 18.621409,
-    "longitude": 73.838501,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-443bc32f",
-    "name": "Gayakwad Service Station",
-    "latitude": 18.557873,
-    "longitude": 73.804268,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3eb52634",
-    "name": "Gogate Petrol Pump",
-    "latitude": 18.510061,
-    "longitude": 73.833518,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-efa1d0f3",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.593937,
-    "longitude": 73.735536,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a834fdbf",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.441993,
-    "longitude": 73.812324,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-50786642",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.537928,
-    "longitude": 73.934427,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-efcf58a1",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.536667,
-    "longitude": 73.830439,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4a977405",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.501463,
-    "longitude": 73.85831,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4672e210",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.523552,
-    "longitude": 73.917981,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-86fafc76",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.542787,
-    "longitude": 73.790271,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-14360f52",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.580513,
-    "longitude": 73.721984,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1e23cff8",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.598627,
-    "longitude": 73.729167,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-550292d4",
-    "name": "Hindustan Petroleum",
-    "latitude": 18.573839,
-    "longitude": 73.700163,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ebf32a4b",
-    "name": "Hp",
-    "latitude": 18.517035,
-    "longitude": 73.841969,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dbff722e",
-    "name": "Hp",
-    "latitude": 18.519756,
-    "longitude": 73.876097,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ad3c8049",
-    "name": "Hp",
-    "latitude": 18.615947,
-    "longitude": 73.747798,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c0465568",
-    "name": "Hp",
-    "latitude": 18.518727,
-    "longitude": 73.844945,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-10043e49",
-    "name": "Hp",
-    "latitude": 18.563807,
-    "longitude": 73.839263,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7f0a994c",
-    "name": "Hp",
-    "latitude": 18.562529,
-    "longitude": 73.701718,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2cbbf328",
-    "name": "Hp Fuel Station",
-    "latitude": 18.611218,
-    "longitude": 73.760438,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0328c9ec",
-    "name": "Hp Mata Shitaladevi Petrol Pump",
-    "latitude": 18.582053,
-    "longitude": 73.829259,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-31cd77cb",
-    "name": "Hp Petrol Pump",
-    "latitude": 18.590308,
-    "longitude": 73.889101,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-834506ea",
-    "name": "Hp Petrol Pump",
-    "latitude": 18.455295,
-    "longitude": 73.767757,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8013a989",
-    "name": "Hp Petrol Pump - Sarita Services",
-    "latitude": 18.620127,
-    "longitude": 73.770209,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-abe48f77",
-    "name": "Hpcl",
-    "latitude": 18.504985,
-    "longitude": 73.853838,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6f941eae",
-    "name": "Indian Oil",
-    "latitude": 18.573664,
-    "longitude": 73.884952,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-567878a7",
-    "name": "Indian Oil",
-    "latitude": 18.501032,
-    "longitude": 73.846303,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e2a46e55",
-    "name": "Indian Oil",
-    "latitude": 18.59206,
-    "longitude": 73.761106,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5e3399f2",
-    "name": "Indian Oil",
-    "latitude": 18.501956,
-    "longitude": 73.870044,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0171be68",
-    "name": "Indian Oil",
-    "latitude": 18.522528,
-    "longitude": 73.866657,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-595c3304",
-    "name": "Indian Oil",
-    "latitude": 18.611504,
-    "longitude": 73.798962,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-779115c5",
-    "name": "Indian Oil",
-    "latitude": 18.628491,
-    "longitude": 73.819733,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f03b8558",
-    "name": "Indian Oil",
-    "latitude": 18.601934,
-    "longitude": 73.826623,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1b16e525",
-    "name": "Indian Oil",
-    "latitude": 18.494181,
-    "longitude": 73.835671,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d68a22dd",
-    "name": "Indian Oil",
-    "latitude": 18.509093,
-    "longitude": 73.855228,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-08b57053",
-    "name": "Indian Oil",
-    "latitude": 18.545962,
-    "longitude": 73.888089,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f20398d8",
-    "name": "Indian Oil",
-    "latitude": 18.526735,
-    "longitude": 73.86576,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d523e705",
-    "name": "Indian Oil",
-    "latitude": 18.554731,
-    "longitude": 73.72322,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a41b737d",
-    "name": "Indian Oil",
-    "latitude": 19.195925,
-    "longitude": 73.835324,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-848147f8",
-    "name": "Indian Oil (Iocl)",
-    "latitude": 18.471311,
-    "longitude": 73.821112,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-58e9151e",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 18.56522,
-    "longitude": 73.944362,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-33bc127a",
-    "name": "Kadu Patil Bharat Petroleum Petrol Pump",
-    "latitude": 18.456451,
-    "longitude": 73.798958,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a8377733",
-    "name": "Kasat Petroleum",
-    "latitude": 18.50453,
-    "longitude": 73.822377,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fc554f93",
-    "name": "Kaspte Bharat Gas Agency",
-    "latitude": 18.591703,
-    "longitude": 73.756187,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-1997222e",
     "name": "Kedari Petrol Pump",
     "latitude": 18.486548,
     "longitude": 73.898661,
     "city": "Pune",
     "state": "Maharashtra",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-2ecd3aa3",
-    "name": "Kekan Petrol Pump (Hp)",
-    "latitude": 18.575103,
-    "longitude": 73.89708,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-eba6ec27",
-    "name": "Koteshwar Petroleum",
-    "latitude": 18.616229,
-    "longitude": 73.786743,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1728643f",
-    "name": "Kothrud Petrol Circle",
-    "latitude": 18.502366,
-    "longitude": 73.815151,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a0d2fdd0",
-    "name": "Kulkarni Petrol Pump",
-    "latitude": 18.513091,
-    "longitude": 73.84474,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-09b59754",
-    "name": "Magar Petrol Pump",
-    "latitude": 18.515253,
-    "longitude": 73.933013,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-70345997",
-    "name": "Mauli Petrol Pump",
-    "latitude": 18.555359,
-    "longitude": 73.799987,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e84057d0",
-    "name": "Nakhate Petrol Pump",
-    "latitude": 18.604541,
-    "longitude": 73.788664,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b82a7f37",
-    "name": "Petrol Pump Saswad Road",
-    "latitude": 18.487441,
-    "longitude": 73.952488,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-da5e124b",
-    "name": "Petrol Stations",
-    "latitude": 18.577361,
-    "longitude": 73.876303,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1fd1c49c",
-    "name": "Roshini Petrol Pump",
-    "latitude": 18.539254,
-    "longitude": 73.885693,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fc077c78",
-    "name": "Sambhaji Chowk Indian Oil",
-    "latitude": 18.647249,
-    "longitude": 73.770139,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bb7f4e60",
-    "name": "Sathe Petroleum Pump",
-    "latitude": 18.577725,
-    "longitude": 73.787488,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b49bbaa4",
-    "name": "Shell",
-    "latitude": 18.488053,
-    "longitude": 73.795528,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ebc9fe26",
-    "name": "Shell",
-    "latitude": 18.585882,
-    "longitude": 73.781717,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5c6707c1",
-    "name": "Shell",
-    "latitude": 18.53095,
-    "longitude": 73.854049,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dc09a462",
-    "name": "Shell",
-    "latitude": 18.531054,
-    "longitude": 73.85204,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4f1004e0",
-    "name": "Shell",
-    "latitude": 18.613551,
-    "longitude": 73.748671,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ba459375",
-    "name": "Shell",
-    "latitude": 18.613008,
-    "longitude": 73.817637,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-080d9487",
-    "name": "Shell",
-    "latitude": 18.59055,
-    "longitude": 73.741133,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-08b2bdf9",
-    "name": "Shell",
-    "latitude": 18.558677,
-    "longitude": 73.938562,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cd179d98",
-    "name": "Shell",
-    "latitude": 18.457137,
-    "longitude": 73.805549,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-124c4f1d",
-    "name": "Shell",
-    "latitude": 18.586983,
-    "longitude": 73.701358,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1955b261",
-    "name": "Shell",
-    "latitude": 18.551623,
-    "longitude": 73.76096,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c042aea0",
-    "name": "Shell Express",
-    "latitude": 18.45115,
-    "longitude": 73.846534,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a9a909ea",
-    "name": "Shell Petrol Pump",
-    "latitude": 18.501459,
-    "longitude": 73.95268,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-697957da",
-    "name": "Shell Petrol Station",
-    "latitude": 18.526697,
-    "longitude": 73.829566,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2884d772",
-    "name": "Shell Petroleum",
-    "latitude": 18.500525,
-    "longitude": 73.726498,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2823edef",
-    "name": "Shiddhivinayk Pump",
-    "latitude": 18.497338,
-    "longitude": 73.96741,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-67350088",
-    "name": "Shinde Petrol",
-    "latitude": 18.51127,
-    "longitude": 73.782301,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cea43b04",
-    "name": "Shri Seva Petrol Pump",
-    "latitude": 18.537233,
-    "longitude": 73.835329,
-    "city": "Pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-d8d9392c",
@@ -5564,60 +1671,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-d6dfd10f",
-    "name": "Bazar Samiti Petrol Pump",
-    "latitude": 17.501478,
-    "longitude": 73.970082,
-    "city": "Satara",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d62eddfe",
-    "name": "Bharat Petroleum",
-    "latitude": 17.557915,
-    "longitude": 74.051735,
-    "city": "Satara",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-74ec275a",
-    "name": "Cng Station",
-    "latitude": 17.614432,
-    "longitude": 74.024466,
-    "city": "Satara",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b18f09a1",
-    "name": "Hp",
-    "latitude": 17.708555,
-    "longitude": 74.026099,
-    "city": "Satara",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0cbce379",
-    "name": "Indian Oil",
-    "latitude": 17.607792,
-    "longitude": 74.029092,
-    "city": "Satara",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4b0c0104",
-    "name": "Tarkeshwar Petrol Pump",
-    "latitude": 17.515481,
-    "longitude": 73.979558,
-    "city": "Satara",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-d8ed6b46",
     "name": "M/S B B Kolpe Petroleum Cng Pump",
     "latitude": 19.88672,
@@ -5635,15 +1688,6 @@
     "city": "Shelgaon",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-37267e09",
-    "name": "Bharat Petroleum",
-    "latitude": 18.692134,
-    "longitude": 74.131402,
-    "city": "Shikrapur",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-4fc50949",
@@ -5700,15 +1744,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-41f58ebb",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.716085,
-    "longitude": 74.137463,
-    "city": "Sinnar",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-d4b9c79f",
     "name": "Rahee Petroleum",
     "latitude": 18.66648,
@@ -5725,33 +1760,6 @@
     "city": "Somatane",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-2a152381",
-    "name": "Champalal Chengediya Petro Station",
-    "latitude": 19.389695,
-    "longitude": 74.822578,
-    "city": "Sonai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ea1776e5",
-    "name": "Indian Oil",
-    "latitude": 19.391349,
-    "longitude": 74.826199,
-    "city": "Sonai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-acec3b62",
-    "name": "M.S.S.K. Petro Station",
-    "latitude": 19.378665,
-    "longitude": 74.836032,
-    "city": "Sonai",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-fa757134",
@@ -5808,184 +1816,22 @@
     "source": "mngl"
   },
   {
-    "id": "cng-ab8a324a",
-    "name": "Bharat Petroleum",
-    "latitude": 19.279667,
-    "longitude": 73.144419,
+    "id": "cng-1a8f82aa",
+    "name": "Bharat Petroleum & Cng Pump",
+    "latitude": 19.290763,
+    "longitude": 72.862833,
     "city": "Thane",
     "state": "Maharashtra",
-    "source": "cgd_inferred"
+    "source": "nominatim_grid"
   },
   {
-    "id": "cng-e39f083b",
-    "name": "Cng Station",
-    "latitude": 19.337567,
-    "longitude": 73.112426,
+    "id": "cng-914f5885",
+    "name": "Mahanagar Gas Cng Pump",
+    "latitude": 19.121827,
+    "longitude": 72.998894,
     "city": "Thane",
     "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4a6bc61d",
-    "name": "Cng Station",
-    "latitude": 19.236731,
-    "longitude": 73.126433,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7561f786",
-    "name": "Cng Station",
-    "latitude": 19.195078,
-    "longitude": 72.970895,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1c9768d4",
-    "name": "Cng Station",
-    "latitude": 19.19272,
-    "longitude": 72.970155,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e1ad397c",
-    "name": "Cng Station",
-    "latitude": 19.202693,
-    "longitude": 72.976008,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7e485d32",
-    "name": "H P Katai Petrol Pump",
-    "latitude": 19.17189,
-    "longitude": 73.082873,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4d527361",
-    "name": "Hindustan Petroleum",
-    "latitude": 19.16865,
-    "longitude": 73.11572,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bf5684a9",
-    "name": "Hp",
-    "latitude": 19.219675,
-    "longitude": 72.978344,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6868e2b5",
-    "name": "Hp",
-    "latitude": 19.193808,
-    "longitude": 72.953583,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0f3e9962",
-    "name": "Hp",
-    "latitude": 19.217719,
-    "longitude": 72.982249,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fbd4be1e",
-    "name": "Indian Oil",
-    "latitude": 19.223836,
-    "longitude": 72.976969,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7852fb28",
-    "name": "Indian Oil",
-    "latitude": 19.253401,
-    "longitude": 73.097753,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-aece7ef9",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.280137,
-    "longitude": 72.926163,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7c15ae71",
-    "name": "Indianoil Petrol Pump",
-    "latitude": 19.267783,
-    "longitude": 73.1318,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-486fe483",
-    "name": "Shree Gajanan",
-    "latitude": 19.242534,
-    "longitude": 73.04199,
-    "city": "Thane",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-609e4370",
-    "name": "Cng Station",
-    "latitude": 19.187525,
-    "longitude": 72.961726,
-    "city": "Thane (West)",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a33f68ad",
-    "name": "Cng Station",
-    "latitude": 19.180828,
-    "longitude": 73.222274,
-    "city": "Thane/Ulhasnagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-055ef2fb",
-    "name": "Hp",
-    "latitude": 19.172967,
-    "longitude": 73.226575,
-    "city": "Thane/Ulhasnagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-199ca928",
-    "name": "Reliance",
-    "latitude": 19.219589,
-    "longitude": 73.173473,
-    "city": "Thane/Ulhasnagar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
+    "source": "nominatim_grid"
   },
   {
     "id": "cng-6c00c737",
@@ -5997,15 +1843,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-58cc53bf",
-    "name": "Bharat Petroleum",
-    "latitude": 19.849509,
-    "longitude": 75.268644,
-    "city": "Tisgaon",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-417e0a4a",
     "name": "Tilakraj Cng Station",
     "latitude": 18.464306,
@@ -6015,77 +1852,13 @@
     "source": "mngl"
   },
   {
-    "id": "cng-3831efad",
-    "name": "Bp Autocare Bpcl Petrol Pump बीपी ऑटो केअर पंप",
-    "latitude": 19.478067,
-    "longitude": 72.89433,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-abbdcccd",
-    "name": "Cng Station",
-    "latitude": 19.429296,
-    "longitude": 72.872008,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-353bb9aa",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 19.442538,
-    "longitude": 72.879193,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b96ed326",
-    "name": "Indian Oil Petrol Pump इंडियन ऑईल पेटरोल पंप",
-    "latitude": 19.480388,
-    "longitude": 72.895628,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-557105e8",
-    "name": "Reliance Petroleum",
-    "latitude": 19.447472,
-    "longitude": 72.882274,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-82ba375c",
-    "name": "Shree Nityanand Auto Service Indian Oil Petrol Pump",
-    "latitude": 19.459735,
-    "longitude": 72.88518,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5caa7e6d",
-    "name": "Sneh Petrol Station Bharat Petroleum",
-    "latitude": 19.44403,
-    "longitude": 72.88137,
-    "city": "Vasai-Virar",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-913f93a1",
     "name": "Hp",
     "latitude": 15.871067,
     "longitude": 73.646079,
     "city": "Vengurla",
     "state": "Maharashtra",
-    "source": "osm",
-    "address": "Vengurla, Maharashtra"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-153fb568",
@@ -6103,7 +1876,7 @@
     "longitude": 73.975254,
     "city": "Wagholi",
     "state": "Maharashtra",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-00731d74",
@@ -6142,69 +1915,6 @@
     "source": "mngl"
   },
   {
-    "id": "cng-e6c55692",
-    "name": "Bajoriya Petrol Pump",
-    "latitude": 20.366441,
-    "longitude": 78.097774,
-    "city": "Yavatmal",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ff50338e",
-    "name": "Chintamani Petrol Pump",
-    "latitude": 20.389137,
-    "longitude": 78.123258,
-    "city": "Yavatmal",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2155317e",
-    "name": "Cng Station",
-    "latitude": 20.35892,
-    "longitude": 78.102061,
-    "city": "Yavatmal",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a47dbaff",
-    "name": "Cng Station",
-    "latitude": 20.365771,
-    "longitude": 78.208386,
-    "city": "Yavatmal",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6d76258f",
-    "name": "Hp Petrol Pump - M.K.Motors",
-    "latitude": 20.398827,
-    "longitude": 78.124583,
-    "city": "Yavatmal",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6410f625",
-    "name": "Indian Oil",
-    "latitude": 20.395721,
-    "longitude": 78.179197,
-    "city": "Yavatmal",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f3934b3d",
-    "name": "Bharat Petroleum, Petrol Pump",
-    "latitude": 20.037735,
-    "longitude": 74.487742,
-    "city": "Yeola",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-046ee638",
     "name": "Mngl - Kamthe Patil Cng",
     "latitude": 18.442268,
@@ -6212,42 +1922,6 @@
     "city": "Yewalewadi",
     "state": "Maharashtra",
     "source": "mngl"
-  },
-  {
-    "id": "cng-1f72e06f",
-    "name": "Nayara Petrol Pump",
-    "latitude": 18.55239,
-    "longitude": 74.995823,
-    "city": "karjat",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8cd9d986",
-    "name": "Indian Oil",
-    "latitude": 20.440384,
-    "longitude": 77.915957,
-    "city": "malkhed bk",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e7ab2d64",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 18.620299,
-    "longitude": 73.811378,
-    "city": "pimpri",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e8aa70fc",
-    "name": "Bharat Petrol Pump",
-    "latitude": 18.640702,
-    "longitude": 73.850066,
-    "city": "pune",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-daad90fc",

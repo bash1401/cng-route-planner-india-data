@@ -54,6 +54,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-05143561",
+    "name": "Indian Oil",
+    "latitude": 23.845124,
+    "longitude": 91.28375,
+    "city": "",
+    "state": "Tripura",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-4e5e3f50",
     "name": "Indian Oil",
     "latitude": 23.608671,
@@ -141,7 +150,7 @@
     "longitude": 91.69322,
     "city": "",
     "state": "Tripura",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-5b99784c",
@@ -171,37 +180,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-ca916192",
-    "name": "Cng Station",
-    "latitude": 23.830847,
-    "longitude": 91.373528,
-    "city": "Agartala",
-    "state": "Tripura",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-05143561",
-    "name": "Indian Oil",
-    "latitude": 23.845124,
-    "longitude": 91.28375,
-    "city": "Agartala",
-    "state": "Tripura",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2af9ee2a",
-    "name": "Nabarun Petrol Pump",
-    "latitude": 23.834121,
-    "longitude": 91.282029,
-    "city": "Agartala",
-    "state": "Tripura",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-2f00bcaf",
     "name": "Al-Amin Cng Station And Petrol Pump",
-    "latitude": 24.190328,
-    "longitude": 91.350334,
+    "latitude": 24.190341,
+    "longitude": 91.350338,
     "city": "Dhaka - Sylhet Hwy",
     "state": "Tripura",
     "source": "all_india_fuel"

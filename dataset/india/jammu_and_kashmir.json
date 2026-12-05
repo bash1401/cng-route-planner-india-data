@@ -1,14 +1,5 @@
 [
   {
-    "id": "cng-65fee9cf",
-    "name": "A1 Filling Station Hayan",
-    "latitude": 34.522602,
-    "longitude": 74.187413,
-    "city": "",
-    "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-9c95b04a",
     "name": "Admore Cng",
     "latitude": 32.603444,
@@ -243,6 +234,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-9d268d9f",
+    "name": "K. N. Filling Station",
+    "latitude": 32.778034,
+    "longitude": 74.825335,
+    "city": "",
+    "state": "Jammu and Kashmir",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-e745f2c2",
     "name": "Mahfooz Cng",
     "latitude": 32.948544,
@@ -256,6 +256,15 @@
     "name": "Mario Cng",
     "latitude": 32.90438,
     "longitude": 73.735253,
+    "city": "",
+    "state": "Jammu and Kashmir",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0224e3f7",
+    "name": "Petrol Pump",
+    "latitude": 32.755344,
+    "longitude": 74.849451,
     "city": "",
     "state": "Jammu and Kashmir",
     "source": "all_india_fuel"
@@ -294,7 +303,7 @@
     "longitude": 74.189363,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-7ebb0de9",
@@ -303,7 +312,7 @@
     "longitude": 73.862893,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-8a35c899",
@@ -312,7 +321,7 @@
     "longitude": 74.194175,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-745dd540",
@@ -321,7 +330,7 @@
     "longitude": 74.067975,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-177a1c5a",
@@ -330,7 +339,7 @@
     "longitude": 73.680701,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-aa658f09",
@@ -339,7 +348,7 @@
     "longitude": 74.042086,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-2c22d73c",
@@ -348,7 +357,7 @@
     "longitude": 74.063413,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-208575ca",
@@ -357,16 +366,7 @@
     "longitude": 74.06412,
     "city": "",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5e7bdfad",
-    "name": "Indian Oil",
-    "latitude": 34.528354,
-    "longitude": 74.213491,
-    "city": "BATERGAM",
-    "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-f1786d3c",
@@ -378,164 +378,11 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-2d943b1b",
-    "name": "Amar Filling Station",
-    "latitude": 32.73756,
-    "longitude": 74.863156,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9f0d40fd",
-    "name": "Bharat Petroleum",
-    "latitude": 32.701748,
-    "longitude": 74.870132,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5718a3a2",
-    "name": "Bharat Petroleum",
-    "latitude": 32.832475,
-    "longitude": 74.937211,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e6744908",
-    "name": "Bharat Petroleum",
-    "latitude": 32.673325,
-    "longitude": 74.888176,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c9a871aa",
-    "name": "Cng Station",
-    "latitude": 32.748416,
-    "longitude": 74.843367,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0efc6659",
-    "name": "H P",
-    "latitude": 32.810375,
-    "longitude": 74.896503,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1cfaef12",
-    "name": "H P",
-    "latitude": 32.662907,
-    "longitude": 74.881775,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f7833478",
-    "name": "Hindustan Petroleum",
-    "latitude": 32.746132,
-    "longitude": 74.862485,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c9d8ac51",
-    "name": "Hp Gas Station",
-    "latitude": 32.691004,
-    "longitude": 74.884074,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-102f8e17",
-    "name": "Indian Oil",
-    "latitude": 32.703185,
-    "longitude": 74.85563,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-801b64fd",
-    "name": "Indian Oil",
-    "latitude": 32.780218,
-    "longitude": 74.885252,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9d268d9f",
-    "name": "K. N. Filling Station",
-    "latitude": 32.778034,
-    "longitude": 74.825335,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3e22af5b",
-    "name": "Petrol Pump",
-    "latitude": 32.712507,
-    "longitude": 74.860199,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0224e3f7",
-    "name": "Petrol Pump",
-    "latitude": 32.755344,
-    "longitude": 74.849451,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-db42851a",
-    "name": "Petrol Pump",
-    "latitude": 32.66862,
-    "longitude": 74.87348,
-    "city": "Jammu",
-    "state": "Jammu and Kashmir",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9a53a396",
-    "name": "Indian Oil",
-    "latitude": 34.539765,
-    "longitude": 74.299138,
-    "city": "Khumriyal",
-    "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-3ce2eed4",
     "name": "Evergreen Filling Station",
     "latitude": 34.497242,
     "longitude": 74.122912,
     "city": "Kralpora",
-    "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f2c56585",
-    "name": "Marazi Filling Station",
-    "latitude": 34.520849,
-    "longitude": 74.260012,
-    "city": "Kupwara",
     "state": "Jammu and Kashmir",
     "source": "all_india_fuel"
   },
@@ -564,7 +411,7 @@
     "longitude": 74.063107,
     "city": "gujrat",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-f39ab594",
@@ -573,6 +420,6 @@
     "longitude": 74.054488,
     "city": "gujrat",
     "state": "Jammu and Kashmir",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   }
 ]
