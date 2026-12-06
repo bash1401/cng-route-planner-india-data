@@ -6,52 +6,51 @@
     "longitude": 77.600462,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
-    "id": "cng-7020f496",
-    "name": "Gail",
-    "latitude": 13.057551,
-    "longitude": 77.546644,
+    "id": "cng-33d92ae8",
+    "name": "Cng Station",
+    "latitude": 13.165368,
+    "longitude": 77.628968,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-beef8f1f",
-    "name": "Gail",
-    "latitude": 12.871422,
-    "longitude": 77.58346,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-3e095180",
     "name": "Gail Cng",
-    "latitude": 12.873364,
-    "longitude": 77.540414,
+    "latitude": 12.873365,
+    "longitude": 77.540406,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
-    "id": "cng-e6d271b0",
-    "name": "Gail Cng",
-    "latitude": 12.921416,
-    "longitude": 77.494366,
+    "id": "cng-7020f496",
+    "name": "Gail Cng Station",
+    "latitude": 13.057551,
+    "longitude": 77.546644,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
-    "id": "cng-28a4ca32",
-    "name": "Gail Cng",
-    "latitude": 12.907666,
-    "longitude": 77.47547,
+    "id": "cng-beef8f1f",
+    "name": "Gail Cng Station",
+    "latitude": 12.871422,
+    "longitude": 77.58346,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
     "id": "cng-4cde4465",
@@ -76,11 +75,13 @@
   {
     "id": "cng-458c4548",
     "name": "Gail Gas",
-    "latitude": 13.040566,
-    "longitude": 77.618612,
+    "latitude": 13.040554,
+    "longitude": 77.61859,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
     "id": "cng-b1562bdd",
@@ -89,7 +90,9 @@
     "longitude": 77.746957,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
     "id": "cng-ef96edf1",
@@ -109,7 +112,9 @@
     "longitude": 77.641431,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
     "id": "cng-8a7bd1e2",
@@ -118,7 +123,8 @@
     "longitude": 77.596215,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-6f5139e8",
@@ -127,16 +133,8 @@
     "longitude": 80.138717,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-1ade6916",
-    "name": "Hindustan Petroleum",
-    "latitude": 12.831553,
-    "longitude": 80.047347,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-e3f064f7",
@@ -145,7 +143,8 @@
     "longitude": 77.745369,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-37051d52",
@@ -154,7 +153,8 @@
     "longitude": 77.618989,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-3368ef63",
@@ -163,7 +163,8 @@
     "longitude": 78.681486,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-65531870",
@@ -172,25 +173,8 @@
     "longitude": 78.099966,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-7384a65b",
-    "name": "Indian Oil",
-    "latitude": 12.265055,
-    "longitude": 79.683598,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-33d92ae8",
-    "name": "Jio Bp",
-    "latitude": 13.165368,
-    "longitude": 77.628968,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-2a0bdb4b",
@@ -199,7 +183,8 @@
     "longitude": 77.640766,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-78484eff",
@@ -208,7 +193,8 @@
     "longitude": 77.600434,
     "city": "",
     "state": "Tamil Nadu",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Tamil Nadu"
   },
   {
     "id": "cng-43f04475",
@@ -481,10 +467,28 @@
     "source": "gail_pdf"
   },
   {
+    "id": "cng-105ed724",
+    "name": "Gail Cng",
+    "latitude": 12.907751,
+    "longitude": 77.47557,
+    "city": "Bengaluru",
+    "state": "Tamil Nadu",
+    "source": "nominatim_grid"
+  },
+  {
     "id": "cng-53565195",
     "name": "Gail Cng",
     "latitude": 12.783504,
     "longitude": 77.754577,
+    "city": "Bengaluru",
+    "state": "Tamil Nadu",
+    "source": "nominatim_grid"
+  },
+  {
+    "id": "cng-e6d271b0",
+    "name": "Gail Cng",
+    "latitude": 12.921399,
+    "longitude": 77.494364,
     "city": "Bengaluru",
     "state": "Tamil Nadu",
     "source": "nominatim_grid"
@@ -895,24 +899,6 @@
     "source": "nominatim_grid"
   },
   {
-    "id": "cng-2a8184ab",
-    "name": "Bharat Petroleum",
-    "latitude": 13.118484,
-    "longitude": 80.14989,
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-69428303",
-    "name": "Bharat Petroleum",
-    "latitude": 13.082056,
-    "longitude": 80.167735,
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-a1f34aa5",
     "name": "Gcc Bio-Cng Plant, Chetpet",
     "latitude": 13.074932,
@@ -922,924 +908,6 @@
     "source": "nominatim_grid"
   },
   {
-    "id": "cng-0bb9d12a",
-    "name": "Hp Petrol Bunk",
-    "latitude": 13.027746,
-    "longitude": 80.251288,
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2f4c15af",
-    "name": "B G Agencies",
-    "latitude": 13.027852,
-    "longitude": 80.170878,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6c655361",
-    "name": "Bharat Petroleum",
-    "latitude": 12.994324,
-    "longitude": 80.187077,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-22afb8a3",
-    "name": "Bharat Petroleum",
-    "latitude": 12.964035,
-    "longitude": 80.214439,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bf855b4c",
-    "name": "Bharat Petroleum",
-    "latitude": 13.00735,
-    "longitude": 80.200283,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5c4cad98",
-    "name": "Bharat Petroleum",
-    "latitude": 12.982387,
-    "longitude": 80.218057,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7e376a4b",
-    "name": "Bharat Petroleum",
-    "latitude": 13.064996,
-    "longitude": 80.243291,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a1ef7410",
-    "name": "Bharat Petroleum",
-    "latitude": 13.037865,
-    "longitude": 80.191897,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-04b56526",
-    "name": "Bharat Petroleum",
-    "latitude": 13.015466,
-    "longitude": 80.18405,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2341168f",
-    "name": "Bharat Petroleum",
-    "latitude": 13.088524,
-    "longitude": 80.16972,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7c1ac50a",
-    "name": "Bharat Petroleum",
-    "latitude": 13.010343,
-    "longitude": 80.258884,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-24b830ea",
-    "name": "Bharat Petroleum",
-    "latitude": 13.069942,
-    "longitude": 80.272512,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-560707e4",
-    "name": "Bharat Petroleum",
-    "latitude": 13.068795,
-    "longitude": 80.255849,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8c225e32",
-    "name": "Bharat Petroleum",
-    "latitude": 13.079094,
-    "longitude": 80.249908,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9446ddc7",
-    "name": "Bharat Petroleum",
-    "latitude": 12.974697,
-    "longitude": 80.192065,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4aa37ce5",
-    "name": "Bharat Petroleum",
-    "latitude": 13.077383,
-    "longitude": 80.208043,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9cb7f3a2",
-    "name": "Bharat Petroleum",
-    "latitude": 13.093653,
-    "longitude": 80.241295,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-97f7cc36",
-    "name": "Bharat Petroleum",
-    "latitude": 13.08054,
-    "longitude": 80.266583,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d4ccaa46",
-    "name": "Bharat Petroleum Bunk",
-    "latitude": 13.072324,
-    "longitude": 80.260265,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4340727e",
-    "name": "Bharat Petroleum Petrol Station",
-    "latitude": 13.050456,
-    "longitude": 80.25642,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c9784c18",
-    "name": "Bp",
-    "latitude": 13.011626,
-    "longitude": 80.218518,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9123cdaf",
-    "name": "Bp",
-    "latitude": 13.01278,
-    "longitude": 80.222277,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d87bbac8",
-    "name": "Bp",
-    "latitude": 13.042114,
-    "longitude": 80.259281,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-43f459cf",
-    "name": "Bp Petrol Pump",
-    "latitude": 13.046608,
-    "longitude": 80.191034,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4fb858bf",
-    "name": "Cng Station",
-    "latitude": 13.049334,
-    "longitude": 80.25305,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-96169336",
-    "name": "Cng Station",
-    "latitude": 13.085162,
-    "longitude": 80.283554,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c28beba0",
-    "name": "Cng Station",
-    "latitude": 13.086222,
-    "longitude": 80.281247,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-50150380",
-    "name": "Cng Station",
-    "latitude": 13.033722,
-    "longitude": 80.238299,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ff51e335",
-    "name": "Cng Station",
-    "latitude": 13.045953,
-    "longitude": 80.256241,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1a01672d",
-    "name": "Cng Station",
-    "latitude": 13.067455,
-    "longitude": 80.252446,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bb1e1e63",
-    "name": "Cng Station",
-    "latitude": 13.08675,
-    "longitude": 80.258684,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fb49b164",
-    "name": "Cng Station",
-    "latitude": 12.977159,
-    "longitude": 80.251161,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ef6ac78e",
-    "name": "Cng Station",
-    "latitude": 12.950907,
-    "longitude": 80.17416,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e768086a",
-    "name": "Cng Station",
-    "latitude": 12.967495,
-    "longitude": 80.248548,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e354362b",
-    "name": "Cng Station",
-    "latitude": 13.04528,
-    "longitude": 80.218272,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0b5b2b93",
-    "name": "Cng Station",
-    "latitude": 13.029129,
-    "longitude": 80.253871,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e21de19e",
-    "name": "Cng Station",
-    "latitude": 13.033828,
-    "longitude": 80.244821,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-acb43656",
-    "name": "Cng Station",
-    "latitude": 13.045181,
-    "longitude": 80.240003,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-480745e7",
-    "name": "Cng Station",
-    "latitude": 13.053607,
-    "longitude": 80.226358,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3b8f64b4",
-    "name": "Cng Station",
-    "latitude": 13.053921,
-    "longitude": 80.234525,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b7caf4db",
-    "name": "Cng Station",
-    "latitude": 13.082421,
-    "longitude": 80.209183,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a86b3827",
-    "name": "Cng Station",
-    "latitude": 13.092051,
-    "longitude": 80.251265,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-31299812",
-    "name": "Cng Station",
-    "latitude": 13.058428,
-    "longitude": 80.242566,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-364d8483",
-    "name": "Cng Station",
-    "latitude": 13.072892,
-    "longitude": 80.182264,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-af68fb18",
-    "name": "Cng Station",
-    "latitude": 13.072504,
-    "longitude": 80.221026,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b7b0e170",
-    "name": "Cng Station",
-    "latitude": 13.083908,
-    "longitude": 80.244294,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-da0a2657",
-    "name": "Essar Fuel Pump",
-    "latitude": 12.97932,
-    "longitude": 80.204407,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7f3d9996",
-    "name": "Go Gas",
-    "latitude": 13.06211,
-    "longitude": 80.150749,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e738f6e7",
-    "name": "Hindustan Petroleum",
-    "latitude": 13.02602,
-    "longitude": 80.266117,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-24f80a34",
-    "name": "Hp",
-    "latitude": 13.036873,
-    "longitude": 80.25556,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8fa58599",
-    "name": "Hp",
-    "latitude": 13.039167,
-    "longitude": 80.257335,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-84d37f94",
-    "name": "Hp",
-    "latitude": 13.04024,
-    "longitude": 80.246856,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-10921a6a",
-    "name": "Hp",
-    "latitude": 12.979661,
-    "longitude": 80.218483,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0b2b4cb2",
-    "name": "Hp",
-    "latitude": 13.031128,
-    "longitude": 80.239441,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7df6384b",
-    "name": "Hp",
-    "latitude": 13.053417,
-    "longitude": 80.252032,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a01c64c8",
-    "name": "Hp",
-    "latitude": 13.042777,
-    "longitude": 80.267755,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a45dc3f5",
-    "name": "Hp",
-    "latitude": 13.018473,
-    "longitude": 80.261403,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d615eae8",
-    "name": "Hp",
-    "latitude": 13.020092,
-    "longitude": 80.185389,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-475ae522",
-    "name": "Hp",
-    "latitude": 13.015886,
-    "longitude": 80.204865,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2a6e3502",
-    "name": "Hp",
-    "latitude": 13.026554,
-    "longitude": 80.232461,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7adfefc6",
-    "name": "Hp",
-    "latitude": 13.094995,
-    "longitude": 80.292784,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c8b83407",
-    "name": "Hp",
-    "latitude": 13.07286,
-    "longitude": 80.188893,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b481cffc",
-    "name": "Hp",
-    "latitude": 13.040153,
-    "longitude": 80.240075,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-292a1605",
-    "name": "Hp",
-    "latitude": 13.048826,
-    "longitude": 80.166189,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ab67db3b",
-    "name": "Hp",
-    "latitude": 13.088715,
-    "longitude": 80.17443,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e6ca0620",
-    "name": "Hp Fuel Station",
-    "latitude": 13.087562,
-    "longitude": 80.194793,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9c919d7c",
-    "name": "Ibp Petrol Station",
-    "latitude": 12.965581,
-    "longitude": 80.200389,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f4a0d6bb",
-    "name": "Indainoil",
-    "latitude": 13.025934,
-    "longitude": 80.175303,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1cdb8680",
-    "name": "Indian Oil",
-    "latitude": 13.069624,
-    "longitude": 80.199661,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ac5b8596",
-    "name": "Indian Oil",
-    "latitude": 13.034771,
-    "longitude": 80.210956,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0ed19e00",
-    "name": "Indian Oil",
-    "latitude": 13.044528,
-    "longitude": 80.263402,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9ccb82a0",
-    "name": "Indian Oil",
-    "latitude": 12.959401,
-    "longitude": 80.213955,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-61998932",
-    "name": "Indian Oil",
-    "latitude": 12.968647,
-    "longitude": 80.257132,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2a1759db",
-    "name": "Indian Oil",
-    "latitude": 13.072289,
-    "longitude": 80.251701,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7c841955",
-    "name": "Indian Oil",
-    "latitude": 13.047247,
-    "longitude": 80.199567,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-42916cdf",
-    "name": "Indian Oil",
-    "latitude": 13.068923,
-    "longitude": 80.262441,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-10089e86",
-    "name": "Indian Oil",
-    "latitude": 13.07591,
-    "longitude": 80.264084,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b3c01910",
-    "name": "Indian Oil",
-    "latitude": 13.06469,
-    "longitude": 80.197772,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e416ea4a",
-    "name": "Indian Oil",
-    "latitude": 13.056643,
-    "longitude": 80.264406,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0a109041",
-    "name": "Indian Oil",
-    "latitude": 13.021039,
-    "longitude": 80.225194,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d97a5ce1",
-    "name": "Indian Oil",
-    "latitude": 13.024286,
-    "longitude": 80.264359,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b8cd5fb8",
-    "name": "Indian Oil",
-    "latitude": 13.066529,
-    "longitude": 80.210301,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ba6487a2",
-    "name": "Indian Oil",
-    "latitude": 13.032024,
-    "longitude": 80.219449,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fb238510",
-    "name": "Indian Oil",
-    "latitude": 12.978371,
-    "longitude": 80.194138,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5314146c",
-    "name": "Indian Oil",
-    "latitude": 12.983049,
-    "longitude": 80.190457,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c5a1b228",
-    "name": "Indian Oil Petrol Bunk",
-    "latitude": 13.037018,
-    "longitude": 80.201671,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0bc41ffb",
-    "name": "Indianoil",
-    "latitude": 13.040274,
-    "longitude": 80.242301,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8cde3b3e",
-    "name": "Indianoil",
-    "latitude": 13.055855,
-    "longitude": 80.248766,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f2608003",
-    "name": "Ioc",
-    "latitude": 12.989878,
-    "longitude": 80.221175,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2ecc9eb8",
-    "name": "Ioc",
-    "latitude": 13.024805,
-    "longitude": 80.228603,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d6e57aa6",
-    "name": "Iocl",
-    "latitude": 12.999717,
-    "longitude": 80.255955,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b674a55e",
-    "name": "K. R. Fuels",
-    "latitude": 12.96995,
-    "longitude": 80.218018,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f8a1326e",
-    "name": "Kousalya Fuels Velachery",
-    "latitude": 12.997151,
-    "longitude": 80.216326,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-de9e83cc",
-    "name": "Shanthi Petrol Station",
-    "latitude": 12.993549,
-    "longitude": 80.185087,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e295f47a",
-    "name": "Shell",
-    "latitude": 13.024705,
-    "longitude": 80.206528,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2626dc39",
-    "name": "Shell",
-    "latitude": 13.031045,
-    "longitude": 80.165126,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-60b0d83b",
-    "name": "Shell",
-    "latitude": 13.048455,
-    "longitude": 80.206628,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b06d4efb",
-    "name": "Shell",
-    "latitude": 12.952478,
-    "longitude": 80.170226,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e25bd1f2",
-    "name": "Shell",
-    "latitude": 13.069937,
-    "longitude": 80.180985,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ee973bea",
-    "name": "Shell",
-    "latitude": 12.96412,
-    "longitude": 80.187622,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4d5b1400",
-    "name": "Total",
-    "latitude": 13.077386,
-    "longitude": 80.210712,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-777b8070",
-    "name": "Total Gas Station",
-    "latitude": 12.964264,
-    "longitude": 80.211501,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-cb468b5b",
     "name": "Rai Service Station",
     "latitude": 12.97667,
@@ -1847,311 +915,5 @@
     "city": "Dakshina Kannada",
     "state": "Tamil Nadu",
     "source": "gail_pdf"
-  },
-  {
-    "id": "cng-048e9cc6",
-    "name": "Bharat Petroleum",
-    "latitude": 10.960302,
-    "longitude": 79.383213,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8603c212",
-    "name": "Cng Station",
-    "latitude": 10.948943,
-    "longitude": 79.397922,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6c5d80df",
-    "name": "Cng Station",
-    "latitude": 10.974211,
-    "longitude": 79.399094,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0b295d0b",
-    "name": "Hp",
-    "latitude": 11.020553,
-    "longitude": 79.40811,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5f04b025",
-    "name": "Hp",
-    "latitude": 10.946503,
-    "longitude": 79.337318,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-58c93e69",
-    "name": "Hp",
-    "latitude": 10.971896,
-    "longitude": 79.380342,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8650c686",
-    "name": "Indian Oil",
-    "latitude": 10.94289,
-    "longitude": 79.324,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1825e071",
-    "name": "Indian Oil",
-    "latitude": 10.960175,
-    "longitude": 79.421818,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-217c5267",
-    "name": "Indian Oil",
-    "latitude": 10.971798,
-    "longitude": 79.401296,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-78931cc2",
-    "name": "Indian Oil",
-    "latitude": 10.905973,
-    "longitude": 79.331957,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-27264319",
-    "name": "Indian Oil",
-    "latitude": 11.038163,
-    "longitude": 79.41044,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7bf08e39",
-    "name": "Indian Oil",
-    "latitude": 10.988808,
-    "longitude": 79.430886,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5265cac8",
-    "name": "Raman & Raman",
-    "latitude": 10.961585,
-    "longitude": 79.387648,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2a7b884a",
-    "name": "Chinthamani Cooperative Petrol Bunk",
-    "latitude": 13.041006,
-    "longitude": 80.237374,
-    "city": "T.Nagar, Chennai",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4d8e5b58",
-    "name": "Bharat Petroleum",
-    "latitude": 12.965147,
-    "longitude": 79.137578,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f5716ed7",
-    "name": "Bharat Petroleum",
-    "latitude": 12.929828,
-    "longitude": 79.133802,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ca4700dc",
-    "name": "Cng Station",
-    "latitude": 12.926645,
-    "longitude": 79.264488,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ef242318",
-    "name": "Cng Station",
-    "latitude": 12.914761,
-    "longitude": 79.291368,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7e1fbf57",
-    "name": "Cng Station",
-    "latitude": 12.954832,
-    "longitude": 79.136806,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bb770792",
-    "name": "Cng Station",
-    "latitude": 12.929196,
-    "longitude": 79.129831,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-33549cb8",
-    "name": "Cng Station",
-    "latitude": 12.968365,
-    "longitude": 79.154118,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c938954c",
-    "name": "Cng Station",
-    "latitude": 12.968887,
-    "longitude": 79.184982,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0a4ee332",
-    "name": "Cng Station",
-    "latitude": 12.981509,
-    "longitude": 79.235309,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e2c330f2",
-    "name": "Cng Station",
-    "latitude": 12.864384,
-    "longitude": 79.133182,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a67bd886",
-    "name": "Cng Station",
-    "latitude": 12.969784,
-    "longitude": 79.063823,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f506a860",
-    "name": "Hp",
-    "latitude": 13.022425,
-    "longitude": 79.217077,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e6d9dc0e",
-    "name": "Hp",
-    "latitude": 12.927079,
-    "longitude": 79.128919,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-47bf4526",
-    "name": "Hp",
-    "latitude": 12.970056,
-    "longitude": 79.28778,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-243c1617",
-    "name": "Hp",
-    "latitude": 12.982336,
-    "longitude": 79.274519,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-95d8eb91",
-    "name": "Indian Oil",
-    "latitude": 12.960989,
-    "longitude": 79.137565,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-87fc33b8",
-    "name": "Indian Oil",
-    "latitude": 12.941359,
-    "longitude": 79.176747,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a4b4e92e",
-    "name": "Indian Oil",
-    "latitude": 12.995828,
-    "longitude": 79.248512,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bc65d8fb",
-    "name": "Nayara",
-    "latitude": 12.99105,
-    "longitude": 79.13336,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2590d937",
-    "name": "Propel",
-    "latitude": 12.941883,
-    "longitude": 79.135354,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
   }
 ]

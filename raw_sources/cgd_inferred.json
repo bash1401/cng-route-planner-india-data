@@ -1,4610 +1,2330 @@
 [
   {
-    "name": "Indian Oil",
-    "latitude": 28.489238,
-    "longitude": 77.090988,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "Fuel",
+    "latitude": 21.342423,
+    "longitude": 72.958692,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharat Petroleum",
-    "latitude": 28.432401,
-    "longitude": 77.047867,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "Fuel",
+    "latitude": 21.375825,
+    "longitude": 72.958313,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Cng Petrol Pump",
+    "latitude": 21.298809,
+    "longitude": 72.953897,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 21.204769,
+    "longitude": 72.839447,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Gitanjali Petrol Pump",
+    "latitude": 21.209261,
+    "longitude": 72.8478,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 28.425517,
-    "longitude": 77.03737,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 21.199581,
+    "longitude": 72.805685,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.16907,
+    "longitude": 72.786673,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.19831,
+    "longitude": 72.783567,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.1409,
+    "longitude": 72.802237,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.160538,
+    "longitude": 72.797353,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.171242,
+    "longitude": 72.840088,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.180096,
+    "longitude": 72.833608,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.130942,
+    "longitude": 72.852738,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.112162,
+    "longitude": 72.860334,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.173633,
+    "longitude": 72.82731,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.133683,
+    "longitude": 72.889065,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.11089,
+    "longitude": 72.838125,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.203772,
+    "longitude": 72.839015,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.193955,
+    "longitude": 72.853853,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.190903,
+    "longitude": 72.87174,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.211559,
+    "longitude": 72.94007,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.217435,
+    "longitude": 72.868037,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.15616,
+    "longitude": 72.742069,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.227046,
+    "longitude": 72.893796,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.142277,
+    "longitude": 72.790896,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.142207,
+    "longitude": 72.792173,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.18929,
+    "longitude": 72.721315,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.203048,
+    "longitude": 72.827552,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.170883,
+    "longitude": 72.850699,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.175755,
+    "longitude": 72.815412,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.194545,
+    "longitude": 72.842535,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.178766,
+    "longitude": 72.843983,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.194882,
+    "longitude": 72.797024,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.197295,
+    "longitude": 72.843769,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.220858,
+    "longitude": 72.873292,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.349474,
+    "longitude": 72.957831,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Puna Kumbhariya Petrol Pump",
+    "latitude": 21.191359,
+    "longitude": 72.858186,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 21.132892,
+    "longitude": 72.852508,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Reliance",
+    "latitude": 21.170439,
+    "longitude": 72.827152,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 28.437489,
-    "longitude": 77.035141,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 21.188514,
+    "longitude": 72.79051,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 21.204143,
+    "longitude": 72.88858,
+    "city": "surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hpcl Petrol Pump",
+    "latitude": 21.169096,
+    "longitude": 72.794779,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 28.465521,
-    "longitude": 77.055711,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 21.196251,
+    "longitude": 72.82004,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 28.464963,
-    "longitude": 77.037508,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 21.197932,
+    "longitude": 72.819286,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 28.467253,
-    "longitude": 77.037157,
-    "city": "Gurugram",
-    "state": "Delhi",
+    "name": "CNG Station",
+    "latitude": 21.220773,
+    "longitude": 72.875913,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
-    "name": "Ibp Petrol Station",
-    "latitude": 28.455489,
-    "longitude": 77.028538,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "CNG Station",
+    "latitude": 21.221868,
+    "longitude": 72.881471,
+    "city": "Surat",
+    "state": "Gujarat",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 28.381893,
-    "longitude": 76.967266,
-    "city": "Gurgaon",
+    "name": "Petrol Pump Ring Road",
+    "latitude": 21.184464,
+    "longitude": 72.834742,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 21.188581,
+    "longitude": 72.882871,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 21.221498,
+    "longitude": 72.77495,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 21.198077,
+    "longitude": 72.730081,
+    "city": "Surat",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.156471,
+    "longitude": 72.553114,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 23.176802,
+    "longitude": 72.573793,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.209738,
+    "longitude": 72.636055,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Ioc",
+    "latitude": 23.161452,
+    "longitude": 72.697352,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hi Petrol Pump",
+    "latitude": 23.216517,
+    "longitude": 72.639378,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Cng Station",
+    "latitude": 23.161916,
+    "longitude": 72.588276,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.234272,
+    "longitude": 72.624186,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Kishan Petroleum",
+    "latitude": 23.174821,
+    "longitude": 72.627171,
+    "city": "Kudasan",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.166947,
+    "longitude": 72.637143,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.234753,
+    "longitude": 72.651682,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Kalpataru Filling Station",
+    "latitude": 23.233114,
+    "longitude": 72.669437,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 23.2152,
+    "longitude": 72.648607,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.196681,
+    "longitude": 72.630169,
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 28.892055,
+    "longitude": 76.618823,
+    "city": "Rohtak",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "name": "Petrol Pump Indian Oil",
-    "latitude": 28.392661,
-    "longitude": 76.978319,
-    "city": "Gurgaon",
+    "name": "CNG Station",
+    "latitude": 28.83593,
+    "longitude": 76.60238,
+    "city": "Rohtak",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "name": "Petrol Pump Indian Oil",
-    "latitude": 28.40981,
-    "longitude": 76.992914,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "CNG Station",
+    "latitude": 19.180828,
+    "longitude": 73.222274,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
-    "name": "Petrol Pump Ibp",
-    "latitude": 28.419222,
-    "longitude": 76.997265,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "Fuel",
+    "latitude": 19.249859,
+    "longitude": 73.054057,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Fuel",
+    "latitude": 19.322244,
+    "longitude": 73.107898,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 28.47291,
-    "longitude": 76.959267,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 19.337567,
+    "longitude": 73.112426,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Fuel",
+    "latitude": 19.349269,
+    "longitude": 73.14218,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "H P Katai Petrol Pump",
+    "latitude": 19.17189,
+    "longitude": 73.082873,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp Petrol Pump - Sai Petroleum एचपी पेटरोल पंप - साई पेटरोलियम",
+    "latitude": 19.17071,
+    "longitude": 73.081956,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 28.472546,
-    "longitude": 76.939198,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 28.522936,
-    "longitude": 77.099676,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.463932,
-    "longitude": 77.072615,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 28.451811,
-    "longitude": 77.075201,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.365193,
-    "longitude": 77.059622,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.454169,
-    "longitude": 77.029431,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.438379,
-    "longitude": 77.089616,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.4809,
-    "longitude": 77.024794,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.543616,
-    "longitude": 77.066807,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 19.236731,
+    "longitude": 73.126433,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 28.520944,
-    "longitude": 77.08227,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 19.349057,
+    "longitude": 73.144046,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 28.522617,
-    "longitude": 77.023083,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.47981,
-    "longitude": 77.015166,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.47224,
-    "longitude": 77.071975,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Heera Fuel Station",
-    "latitude": 28.431894,
-    "longitude": 77.099404,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump Maitri Motors",
-    "latitude": 28.367599,
-    "longitude": 76.942313,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump",
-    "latitude": 28.376215,
-    "longitude": 76.956786,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.416249,
-    "longitude": 77.089171,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.417404,
-    "longitude": 77.041565,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.418094,
-    "longitude": 77.042657,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ibp Petrol Pump",
-    "latitude": 28.45579,
-    "longitude": 77.046332,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.457829,
-    "longitude": 77.046778,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 28.375398,
-    "longitude": 76.954846,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 28.522227,
-    "longitude": 77.081992,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "Indian Oil",
+    "latitude": 19.253401,
+    "longitude": 73.097753,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
     "name": "Hindustan Petroleum",
-    "latitude": 28.472709,
-    "longitude": 77.030936,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "latitude": 19.16865,
+    "longitude": 73.11572,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
-    "name": "Hcg",
-    "latitude": 28.450267,
-    "longitude": 77.039658,
-    "city": "Gurgaon",
-    "state": "Delhi",
+    "name": "Reliance",
+    "latitude": 19.219589,
+    "longitude": 73.173473,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 28.397792,
-    "longitude": 76.932488,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Vijay Petrol Pump",
-    "latitude": 28.398625,
-    "longitude": 76.929525,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 28.422638,
-    "longitude": 76.92326,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.424145,
-    "longitude": 76.930396,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Boxer Fuel Point",
-    "latitude": 28.443955,
-    "longitude": 76.987137,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.449574,
-    "longitude": 76.999433,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.430078,
-    "longitude": 77.081686,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 28.47051,
-    "longitude": 77.094527,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 28.410866,
-    "longitude": 77.072409,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.461418,
-    "longitude": 77.08437,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.466452,
-    "longitude": 77.054945,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Nayara",
-    "latitude": 28.422138,
-    "longitude": 77.075323,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 28.44239,
-    "longitude": 77.000629,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 28.427666,
-    "longitude": 77.033567,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.408806,
-    "longitude": 77.066511,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Rama Petrol Pump",
-    "latitude": 28.402806,
-    "longitude": 77.000806,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Coco",
-    "latitude": 28.504581,
-    "longitude": 77.054353,
-    "city": "gurugram",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 28.47669,
-    "longitude": 77.066465,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Sector 9A Patrol Pump",
-    "latitude": 28.468836,
-    "longitude": 77.004474,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hcg",
-    "latitude": 28.449699,
-    "longitude": 77.091059,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 28.448671,
-    "longitude": 77.077712,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indraprastha Gas",
-    "latitude": 28.425844,
-    "longitude": 77.025872,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hcg",
-    "latitude": 28.427369,
-    "longitude": 77.023342,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hcg",
-    "latitude": 28.428086,
-    "longitude": 77.021113,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hcg",
-    "latitude": 28.439833,
-    "longitude": 77.00361,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hcg",
-    "latitude": 28.449793,
-    "longitude": 76.99687,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Igl",
-    "latitude": 28.406072,
-    "longitude": 77.043148,
-    "city": "Gurgaon",
-    "state": "Delhi",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Fuel Hp",
-    "latitude": 22.33425,
-    "longitude": 70.887418,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 22.325079,
-    "longitude": 70.853262,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petroleum",
-    "latitude": 22.355453,
-    "longitude": 70.934793,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol Pump",
-    "latitude": 22.340592,
-    "longitude": 70.908267,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol",
-    "latitude": 22.297837,
-    "longitude": 70.801305,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Indian Oil Petrol Pump",
-    "latitude": 22.284186,
-    "longitude": 70.769197,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Indian Oil Petrol Pump",
-    "latitude": 22.258577,
-    "longitude": 70.704029,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 22.269921,
-    "longitude": 70.741599,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 20.545811,
-    "longitude": 72.958113,
-    "city": "Valsad",
-    "state": "Daman and Diu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 20.699381,
-    "longitude": 72.982705,
-    "city": "Valsad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Gas Station",
-    "latitude": 20.511241,
-    "longitude": 72.944923,
-    "city": "Valsad",
-    "state": "Daman and Diu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump",
-    "latitude": 20.625729,
-    "longitude": 72.997421,
-    "city": "Valsad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol Pump",
-    "latitude": 20.626418,
-    "longitude": 73.01322,
-    "city": "Valsad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 20.589926,
-    "longitude": 72.952037,
-    "city": "Valsad",
-    "state": "Daman and Diu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.105399,
-    "longitude": 72.630863,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Fuel Station",
-    "latitude": 23.033111,
-    "longitude": 72.513951,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ansh Petrol Pump",
-    "latitude": 23.004526,
-    "longitude": 72.564488,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Akhbarnagar Petrol Pump",
-    "latitude": 23.0685,
-    "longitude": 72.561999,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.02632,
-    "longitude": 72.584129,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum Station",
-    "latitude": 23.012049,
-    "longitude": 72.563852,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 23.004918,
-    "longitude": 72.552983,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 23.039652,
-    "longitude": 72.595576,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Adani Cng Gas Station",
-    "latitude": 23.011445,
-    "longitude": 72.586437,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 23.012117,
-    "longitude": 72.512478,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Adani",
-    "latitude": 23.013519,
-    "longitude": 72.564403,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.057951,
-    "longitude": 72.643162,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Petrol Pump",
-    "latitude": 23.052345,
-    "longitude": 72.631946,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Cng Pump",
-    "latitude": 23.021968,
-    "longitude": 72.650824,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump Nava Naroda",
-    "latitude": 23.079709,
-    "longitude": 72.667859,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Bharat Petroleum",
-    "latitude": 23.040089,
-    "longitude": 72.57813,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 23.076537,
-    "longitude": 72.523473,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Gas Station",
-    "latitude": 23.084673,
-    "longitude": 72.686259,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Stattion",
-    "latitude": 22.935932,
-    "longitude": 72.49878,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng And Petrol Pump",
-    "latitude": 23.028945,
-    "longitude": 72.673433,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 23.014006,
-    "longitude": 72.565808,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Cng N Petrol",
-    "latitude": 23.029281,
-    "longitude": 72.475028,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 22.865553,
-    "longitude": 72.745644,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 22.987141,
-    "longitude": 72.626945,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 22.867179,
-    "longitude": 72.457682,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 23.057505,
-    "longitude": 72.556256,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell Pump",
-    "latitude": 23.05737,
-    "longitude": 72.510208,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Associated Petrol Pump",
-    "latitude": 23.025778,
-    "longitude": 72.556789,
-    "city": "Ahmedabad, Gujarat. India",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.021748,
-    "longitude": 72.551086,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 23.052685,
-    "longitude": 72.59028,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 23.038354,
-    "longitude": 72.513379,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol Pump",
-    "latitude": 23.031964,
-    "longitude": 72.524468,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Cng Petrol Pump",
-    "latitude": 23.026704,
-    "longitude": 72.526047,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell Petrol Pump",
-    "latitude": 23.028116,
-    "longitude": 72.485227,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "name": "Hp",
+    "latitude": 19.172967,
+    "longitude": 73.226575,
+    "city": "Thane/Ulhasnagar",
+    "state": "Maharashtra",
     "source": "cgd_inferred"
   },
   {
     "name": "Bp",
-    "latitude": 23.045506,
-    "longitude": 72.539581,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "latitude": 16.652601,
+    "longitude": 74.271331,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Shetkari Sangh Petrol Pump",
+    "latitude": 16.70104,
+    "longitude": 74.25297,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 23.0462,
-    "longitude": 72.538742,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "latitude": 16.70465,
+    "longitude": 74.244152,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 23.012955,
-    "longitude": 72.523838,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "latitude": 16.704575,
+    "longitude": 74.241121,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.705365,
+    "longitude": 74.244975,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Mahadev Shivram & Co.",
+    "latitude": 16.737122,
+    "longitude": 74.243931,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Lpg Gas Station",
+    "latitude": 16.665069,
+    "longitude": 74.246411,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.799466,
+    "longitude": 74.284544,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Gas Stasion",
+    "latitude": 16.690738,
+    "longitude": 74.283197,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.692043,
+    "longitude": 74.18109,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.689701,
+    "longitude": 74.174219,
+    "city": "Kolhapur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.691675,
+    "longitude": 74.243779,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil Petrol Pump",
-    "latitude": 23.019538,
-    "longitude": 72.529747,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
+    "latitude": 16.7282,
+    "longitude": 74.282087,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Adani Cng Station",
-    "latitude": 22.999159,
-    "longitude": 72.603628,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "name": "Korgaonkar Petrol Pump",
+    "latitude": 16.72866,
+    "longitude": 74.283136,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Nayara",
-    "latitude": 23.111645,
-    "longitude": 72.50221,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
+    "name": "Bp Petrol Pump",
+    "latitude": 16.742639,
+    "longitude": 74.282227,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 23.089352,
-    "longitude": 72.59048,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "name": "Bharat Gas Agency",
+    "latitude": 16.671335,
+    "longitude": 74.278669,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 23.088418,
-    "longitude": 72.590799,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.083585,
-    "longitude": 72.592174,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "name": "Gangavesh Petrol Pump",
+    "latitude": 16.693355,
+    "longitude": 74.20407,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 23.079266,
-    "longitude": 72.595185,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
+    "latitude": 16.800344,
+    "longitude": 74.199033,
+    "city": "Kolhapur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 23.066877,
-    "longitude": 72.572103,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.037761,
-    "longitude": 72.558896,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.010916,
-    "longitude": 72.618621,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.008007,
-    "longitude": 72.615124,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.108819,
-    "longitude": 72.605136,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 23.047449,
-    "longitude": 72.555102,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 23.051486,
-    "longitude": 72.589842,
-    "city": "Ahmedabad ATGL",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 23.014881,
-    "longitude": 72.47889,
-    "city": "AHMEDABDA",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Nayara Fule",
-    "latitude": 20.042816,
-    "longitude": 73.805671,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Aakash Petrol Pump",
-    "latitude": 20.038998,
-    "longitude": 73.80485,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Fuel",
-    "latitude": 20.034506,
-    "longitude": 73.803157,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Fuel",
-    "latitude": 19.994083,
-    "longitude": 73.795914,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Fuel",
-    "latitude": 19.918099,
-    "longitude": 73.712907,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump",
-    "latitude": 19.983513,
-    "longitude": 73.782206,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump",
-    "latitude": 19.976903,
-    "longitude": 73.776868,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Kayamkhani Petrol Pump",
+    "latitude": 18.40322,
+    "longitude": 76.565532,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil Petrol Pump",
-    "latitude": 19.971656,
-    "longitude": 73.773497,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "latitude": 18.402613,
+    "longitude": 76.558816,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Petrol Pump",
-    "latitude": 20.061704,
-    "longitude": 73.890934,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "latitude": 18.408788,
+    "longitude": 76.546462,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Shivanjali Reliance Petrol Pump",
-    "latitude": 20.035601,
-    "longitude": 73.803408,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 20.009496,
-    "longitude": 73.791254,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 20.009961,
-    "longitude": 73.792424,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Nayara",
-    "latitude": 19.980154,
-    "longitude": 73.724987,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 20.002607,
-    "longitude": 73.711102,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Jio Bp",
-    "latitude": 20.019277,
-    "longitude": 73.718558,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 19.984777,
-    "longitude": 73.72248,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 19.925265,
-    "longitude": 73.878144,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Reliance Petrol Pump",
+    "latitude": 18.407101,
+    "longitude": 76.550716,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 19.919385,
-    "longitude": 73.888259,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "latitude": 18.399108,
+    "longitude": 76.575801,
+    "city": "Latur",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Go Gas Station (Lpg)",
+    "latitude": 18.415995,
+    "longitude": 76.569572,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 19.994591,
-    "longitude": 73.799154,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 19.991105,
-    "longitude": 73.732592,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 19.94731,
-    "longitude": 73.847128,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "latitude": 18.410483,
+    "longitude": 76.605669,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 19.948524,
-    "longitude": 73.840575,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "latitude": 18.389738,
+    "longitude": 76.617616,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharat Petroleum",
-    "latitude": 19.933925,
-    "longitude": 73.730966,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Khubba Petroleum",
+    "latitude": 18.384124,
+    "longitude": 76.586776,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 19.972886,
-    "longitude": 73.728218,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Mankari Petrol Pump",
+    "latitude": 18.385263,
+    "longitude": 76.57724,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 19.903851,
-    "longitude": 73.831651,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Bharat Petroleum Kamdar Petrol Pump",
+    "latitude": 18.385493,
+    "longitude": 76.575606,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 19.941981,
-    "longitude": 73.803533,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Tulja Bhavani Petrol Pump",
-    "latitude": 19.942807,
-    "longitude": 73.797734,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Ashoka Cng Pump",
+    "latitude": 18.376871,
+    "longitude": 76.558271,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 19.943129,
-    "longitude": 73.791603,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "latitude": 18.378813,
+    "longitude": 76.55815,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "name": "Hp Laxmi Petroleum",
-    "latitude": 19.943076,
-    "longitude": 73.775358,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 19.945196,
-    "longitude": 73.77354,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 19.948923,
-    "longitude": 73.770741,
-    "city": "Nashik",
-    "state": "Maharashtra",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 19.952527,
-    "longitude": 73.768355,
-    "city": "Nashik",
-    "state": "Maharashtra",
+    "name": "Ashoka Cng",
+    "latitude": 18.385962,
+    "longitude": 76.550967,
+    "city": "Latur",
+    "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 29.418435,
-    "longitude": 76.933341,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 29.495958,
-    "longitude": 76.971809,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Essar",
-    "latitude": 29.306693,
-    "longitude": 76.993431,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Assam Oil;Indian Oil",
-    "latitude": 29.329509,
-    "longitude": 76.985534,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 29.438072,
-    "longitude": 76.969859,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 29.485656,
-    "longitude": 76.972403,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "India Oil",
-    "latitude": 29.455626,
-    "longitude": 76.971509,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 31.612658,
-    "longitude": 74.920576,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 31.598414,
-    "longitude": 74.94855,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Essar",
-    "latitude": 31.689715,
-    "longitude": 74.908511,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 31.601602,
-    "longitude": 74.86481,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 31.634399,
-    "longitude": 74.858574,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 31.638605,
-    "longitude": 74.883057,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 31.643615,
-    "longitude": 74.897111,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 31.633414,
-    "longitude": 74.872427,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 31.641998,
-    "longitude": 74.86175,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 31.637648,
-    "longitude": 74.870602,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Pump",
-    "latitude": 31.634484,
-    "longitude": 74.861582,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petrol Corporation Ltd",
-    "latitude": 31.645843,
-    "longitude": 74.902089,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Jio-Bp",
-    "latitude": 31.590829,
-    "longitude": 74.964616,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 31.621732,
-    "longitude": 74.865773,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 31.612265,
-    "longitude": 74.878741,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 31.634869,
-    "longitude": 74.871317,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Coco Petrol Pump",
-    "latitude": 31.67365,
-    "longitude": 74.839679,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Plaza",
-    "latitude": 31.642424,
-    "longitude": 74.860452,
-    "city": "Amritsar",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Sri Prabhudeva Service Station",
-    "latitude": 12.392753,
-    "longitude": 76.666958,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.299309,
-    "longitude": 76.642985,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Aravind Service Station",
-    "latitude": 12.31112,
-    "longitude": 76.64473,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.29325,
-    "longitude": 76.659017,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ganesh Petrol Bunk",
-    "latitude": 12.31285,
-    "longitude": 76.647475,
-    "city": "Mysuru",
+    "latitude": 8.824296,
+    "longitude": 76.677072,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 12.268522,
-    "longitude": 76.63716,
-    "city": "Mysuru",
+    "latitude": 8.886687,
+    "longitude": 76.591005,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.282906,
-    "longitude": 76.64159,
-    "city": "Mysuru",
+    "latitude": 8.8396,
+    "longitude": 76.737255,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 8.883448,
+    "longitude": 76.595549,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Devi Mulamkadakom Fuels",
+    "latitude": 8.891521,
+    "longitude": 76.575669,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bp",
+    "latitude": 8.889189,
+    "longitude": 76.599853,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 8.902643,
+    "longitude": 76.620781,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Ioc",
+    "latitude": 8.913292,
+    "longitude": 76.62923,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 8.875215,
+    "longitude": 76.626742,
+    "city": "kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.293333,
-    "longitude": 76.645303,
-    "city": "Mysuru",
+    "latitude": 8.892371,
+    "longitude": 76.578295,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharath Petroleum",
-    "latitude": 12.291156,
-    "longitude": 76.646861,
-    "city": "Mysuru",
+    "name": "Hindustan Petroleum Surafi Fuels",
+    "latitude": 8.925625,
+    "longitude": 76.735769,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 8.893229,
+    "longitude": 76.680643,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 8.865127,
+    "longitude": 76.677198,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Reliance",
+    "latitude": 8.928344,
+    "longitude": 76.640103,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Hindustan Petroleum",
-    "latitude": 12.287235,
-    "longitude": 76.650584,
-    "city": "Mysuru",
+    "latitude": 8.87968,
+    "longitude": 76.606217,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 8.894545,
+    "longitude": 76.606497,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 12.313106,
-    "longitude": 76.644656,
-    "city": "Mysuru",
+    "latitude": 8.947944,
+    "longitude": 76.661778,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Nandi Petrol Bunk",
-    "latitude": 12.315748,
-    "longitude": 76.632528,
-    "city": "Mysuru",
+    "name": "Hindustan Petroleum Holy Star Fuels",
+    "latitude": 8.930764,
+    "longitude": 76.559062,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 12.296437,
-    "longitude": 76.633582,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petrol",
-    "latitude": 12.33897,
-    "longitude": 76.616456,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Devaru Fuel Center",
-    "latitude": 12.298595,
-    "longitude": 76.626227,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharath Pertol",
-    "latitude": 12.295242,
-    "longitude": 76.625848,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Bunk",
-    "latitude": 12.286446,
-    "longitude": 76.62949,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol Bunk",
-    "latitude": 12.323249,
-    "longitude": 76.635686,
-    "city": "Mysuru",
+    "name": "Lkshmanan Fuels",
+    "latitude": 8.864987,
+    "longitude": 76.622242,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.303996,
-    "longitude": 76.692822,
-    "city": "Mysuru",
+    "latitude": 8.904805,
+    "longitude": 76.683255,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Petrol Bunk",
-    "latitude": 12.295369,
-    "longitude": 76.607759,
-    "city": "Mysuru",
+    "name": "Essar Pump",
+    "latitude": 8.931308,
+    "longitude": 76.644344,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Acme Auto Gas",
-    "latitude": 12.318195,
-    "longitude": 76.663362,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shree Ss Petrol / Gas Station",
-    "latitude": 12.301642,
-    "longitude": 76.635416,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Prema Petrol / Gas Station",
-    "latitude": 12.353813,
-    "longitude": 76.617062,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hoysala Auto Gas",
-    "latitude": 12.28587,
-    "longitude": 76.654886,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hare Krishna Petrol / Gas Station",
-    "latitude": 12.306702,
-    "longitude": 76.689082,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.31842,
-    "longitude": 76.648779,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.298681,
-    "longitude": 76.63332,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.31282,
-    "longitude": 76.646277,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Fuel Station",
-    "latitude": 12.325226,
-    "longitude": 76.658237,
-    "city": "Mysuru",
+    "name": "Ksrtc Pump",
+    "latitude": 8.857084,
+    "longitude": 76.722424,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.331067,
-    "longitude": 76.645712,
-    "city": "Mysuru",
+    "latitude": 8.89498,
+    "longitude": 76.573303,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 12.416623,
-    "longitude": 76.685163,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.332721,
-    "longitude": 76.632753,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.427904,
-    "longitude": 76.69639,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.345711,
-    "longitude": 76.57406,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.333284,
-    "longitude": 76.596937,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.353939,
-    "longitude": 76.612617,
-    "city": "Mysuru",
+    "name": "Hindustan Petroleum",
+    "latitude": 8.882322,
+    "longitude": 76.591409,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.264193,
-    "longitude": 76.65756,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Jagadamba Petrol Bunk",
-    "latitude": 12.293489,
-    "longitude": 76.624539,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.319364,
-    "longitude": 76.64802,
-    "city": "Mysuru",
+    "latitude": 8.886491,
+    "longitude": 76.571342,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Essar Fuels",
-    "latitude": 12.392024,
-    "longitude": 76.617481,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.430753,
-    "longitude": 76.703038,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.265553,
-    "longitude": 76.632992,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "S A R A Fuel Station",
-    "latitude": 12.274435,
-    "longitude": 76.623094,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.301275,
-    "longitude": 76.652158,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.364371,
-    "longitude": 76.609774,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.334304,
-    "longitude": 76.632822,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.41916,
-    "longitude": 76.667762,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.390541,
-    "longitude": 76.590479,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.390405,
-    "longitude": 76.592939,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.429227,
-    "longitude": 76.697753,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.44173,
-    "longitude": 76.726813,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.366424,
-    "longitude": 76.662189,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.322516,
-    "longitude": 76.672889,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Nayara",
-    "latitude": 12.329265,
-    "longitude": 76.686571,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.2626,
-    "longitude": 76.60564,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.446549,
-    "longitude": 76.589466,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.44807,
-    "longitude": 76.592111,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.412854,
-    "longitude": 76.579584,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.317034,
-    "longitude": 76.625554,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.312202,
-    "longitude": 76.63973,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Mrpl",
-    "latitude": 12.356911,
-    "longitude": 76.580779,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.395733,
-    "longitude": 76.582331,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Nayara",
-    "latitude": 12.41889,
-    "longitude": 76.724841,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.334478,
-    "longitude": 76.593663,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.348424,
-    "longitude": 76.579823,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.34709,
-    "longitude": 76.580163,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.349725,
-    "longitude": 76.579273,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.302632,
-    "longitude": 76.616218,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.294906,
-    "longitude": 76.705055,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bpcl Petrol Bunk",
-    "latitude": 12.308575,
-    "longitude": 76.669012,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.267727,
-    "longitude": 76.635734,
-    "city": "Mysuru",
+    "latitude": 8.886579,
+    "longitude": 76.575435,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Hindustan Petroleum",
-    "latitude": 12.392074,
-    "longitude": 76.626497,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petrol",
-    "latitude": 12.357057,
-    "longitude": 76.661393,
-    "city": "Mysuru",
+    "latitude": 8.888585,
+    "longitude": 76.632519,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.363316,
-    "longitude": 76.6612,
-    "city": "Mysuru",
+    "latitude": 8.895884,
+    "longitude": 76.63942,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharath Petroleum",
-    "latitude": 12.367587,
-    "longitude": 76.661434,
-    "city": "Mysuru",
+    "name": "CNG Station",
+    "latitude": 8.907945,
+    "longitude": 76.682499,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum Petrol Station",
+    "latitude": 8.928846,
+    "longitude": 76.601525,
+    "city": "KOLLAM",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.372182,
-    "longitude": 76.663594,
-    "city": "Mysuru",
+    "latitude": 8.957702,
+    "longitude": 76.673394,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Hp",
-    "latitude": 12.330182,
-    "longitude": 76.65701,
-    "city": "Mysuru",
+    "name": "CNG Station",
+    "latitude": 8.890141,
+    "longitude": 76.600517,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Shell",
-    "latitude": 12.320058,
-    "longitude": 76.661852,
-    "city": "Mysuru",
+    "name": "Indian Oil",
+    "latitude": 8.890209,
+    "longitude": 76.618779,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 8.894252,
+    "longitude": 76.680189,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Aswathy Fuels",
+    "latitude": 8.981826,
+    "longitude": 76.677667,
+    "city": "KOLLAM",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 8.896878,
+    "longitude": 76.567553,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "A G Fuels Perumpuzha",
+    "latitude": 8.947745,
+    "longitude": 76.679032,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 12.350299,
-    "longitude": 76.638933,
-    "city": "Mysuru",
+    "latitude": 8.961655,
+    "longitude": 76.683464,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 12.262111,
-    "longitude": 76.656476,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.350274,
-    "longitude": 76.657288,
-    "city": "Mysuru",
+    "name": "Essar Fuels",
+    "latitude": 8.952034,
+    "longitude": 76.706153,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.305054,
-    "longitude": 76.601632,
-    "city": "Mysuru",
+    "latitude": 8.862248,
+    "longitude": 76.634041,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 12.31156,
-    "longitude": 76.596376,
-    "city": "Mysuru",
+    "name": "Hindustan Petroleum Petrol Pump",
+    "latitude": 8.960382,
+    "longitude": 76.678956,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 12.326664,
-    "longitude": 76.609827,
-    "city": "Mysuru",
+    "name": "Essar Fuels",
+    "latitude": 8.8878,
+    "longitude": 76.700406,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Shell",
-    "latitude": 12.327884,
-    "longitude": 76.608311,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Aishwarya Petrol Bunk",
-    "latitude": 12.32386,
-    "longitude": 76.613008,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.307397,
-    "longitude": 76.601473,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.423272,
-    "longitude": 76.707164,
-    "city": "Mysuru",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 9.935476,
-    "longitude": 76.422119,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.995209,
-    "longitude": 76.292673,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.937901,
-    "longitude": 76.31843,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "India Oil",
-    "latitude": 9.94313,
-    "longitude": 76.31862,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum Pump",
-    "latitude": 9.945078,
-    "longitude": 76.259507,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.944884,
-    "longitude": 76.372193,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.96866,
-    "longitude": 76.422275,
-    "city": "Puthencruz",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.987415,
-    "longitude": 76.285341,
-    "city": "Ernakulam",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Chalappuram Fuels - Indianoil Retail Outlet",
-    "latitude": 9.900402,
-    "longitude": 76.388342,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.933289,
-    "longitude": 76.385906,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.978955,
-    "longitude": 76.353022,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.935408,
-    "longitude": 76.257868,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.946001,
-    "longitude": 76.254074,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 9.919151,
-    "longitude": 76.361871,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Thathanattu Petrol Pump",
-    "latitude": 9.950834,
-    "longitude": 76.330812,
-    "city": "Cochin",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrol/Diesel Bunk",
-    "latitude": 10.012456,
-    "longitude": 76.302932,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petron",
-    "latitude": 9.960606,
-    "longitude": 76.322908,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.035531,
-    "longitude": 76.314341,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.952247,
-    "longitude": 76.337673,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol Pump",
-    "latitude": 10.048641,
-    "longitude": 76.369264,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Edayar Gas Station",
-    "latitude": 10.084141,
-    "longitude": 76.313964,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ioc",
-    "latitude": 10.073812,
-    "longitude": 76.304086,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ioc Fuel Station",
-    "latitude": 10.068696,
-    "longitude": 76.363673,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum Bava Sons Fuels",
-    "latitude": 10.026315,
-    "longitude": 76.446945,
-    "city": "Kochi",
+    "name": "Plavinmoodu",
+    "latitude": 8.813031,
+    "longitude": 76.727611,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Hindustan Petroleum",
-    "latitude": 9.913468,
-    "longitude": 76.411706,
-    "city": "Kochi",
+    "latitude": 8.98056,
+    "longitude": 76.71385,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 9.937509,
-    "longitude": 76.321303,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.981526,
-    "longitude": 76.41408,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.989966,
-    "longitude": 76.400924,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.086821,
-    "longitude": 76.382925,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Gas Warehouse",
-    "latitude": 10.025821,
-    "longitude": 76.349919,
-    "city": "Kochi",
+    "latitude": 8.887465,
+    "longitude": 76.59536,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 9.937054,
-    "longitude": 76.261263,
-    "city": "Kochi",
+    "latitude": 8.863883,
+    "longitude": 76.711373,
+    "city": "Chathanoor",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 10.086905,
-    "longitude": 76.267866,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.95743,
-    "longitude": 76.257899,
-    "city": "Kochi",
+    "name": "CNG Station",
+    "latitude": 8.963244,
+    "longitude": 76.560759,
+    "city": "Kollam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 9.936911,
-    "longitude": 76.272311,
-    "city": "Kochi",
+    "latitude": 8.862188,
+    "longitude": 76.705204,
+    "city": "Chathanoor",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 9.935637,
-    "longitude": 76.251075,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Corporation Limited",
-    "latitude": 10.016148,
-    "longitude": 76.360197,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ioc",
-    "latitude": 10.066749,
-    "longitude": 76.286716,
-    "city": "Kochi",
+    "latitude": 8.801347,
+    "longitude": 76.744896,
+    "city": "Parippally",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 9.967596,
-    "longitude": 76.282281,
-    "city": "Kochi",
+    "latitude": 8.879881,
+    "longitude": 76.724026,
+    "city": "Adichanalloor",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "name": "Hp",
-    "latitude": 9.985743,
-    "longitude": 76.315888,
-    "city": "Kochi",
+    "name": "Indian Oil",
+    "latitude": 8.922825,
+    "longitude": 76.558009,
+    "city": "Kollam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 8.865994,
+    "longitude": 76.663603,
+    "city": "KOLLAM",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 8.866899,
+    "longitude": 76.66511,
+    "city": "KOLLAM",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 9.938052,
-    "longitude": 76.272231,
-    "city": "Kochi",
-    "state": "Kerala",
+    "latitude": 16.978189,
+    "longitude": 81.784287,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "Bpcl",
-    "latitude": 10.015302,
-    "longitude": 76.355323,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.021887,
-    "longitude": 76.448384,
-    "city": "Kochi",
-    "state": "Kerala",
+    "name": "H P Petrol Bunk",
+    "latitude": 16.985602,
+    "longitude": 81.782452,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 9.91053,
-    "longitude": 76.364996,
-    "city": "Kochi",
-    "state": "Kerala",
+    "latitude": 16.993043,
+    "longitude": 81.776772,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 9.952283,
-    "longitude": 76.358755,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum Petrol Pump",
-    "latitude": 10.025735,
-    "longitude": 76.338086,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.062077,
-    "longitude": 76.323312,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Fuel Station",
-    "latitude": 10.023723,
-    "longitude": 76.339797,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Fuel Station",
-    "latitude": 10.091503,
-    "longitude": 76.345557,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petrol & Cng Pump",
-    "latitude": 10.068315,
-    "longitude": 76.32123,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 10.087575,
-    "longitude": 76.429594,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.011563,
-    "longitude": 76.322806,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Kadavil Petroleum Agencies(Petrol Pump Pattipara)",
-    "latitude": 10.089457,
-    "longitude": 76.435853,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil United Fuels",
-    "latitude": 10.054983,
-    "longitude": 76.395274,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum Miladh Auto Fuels",
-    "latitude": 10.029333,
-    "longitude": 76.406895,
-    "city": "Kochi",
-    "state": "Kerala",
+    "name": "Petrol Bunk",
+    "latitude": 16.997007,
+    "longitude": 81.800734,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 9.948551,
-    "longitude": 76.291448,
-    "city": "Kochi",
-    "state": "Kerala",
+    "latitude": 17.00024,
+    "longitude": 81.768396,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 9.956958,
-    "longitude": 76.274804,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.956932,
-    "longitude": 76.269223,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 9.938914,
-    "longitude": 76.270343,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Aviation Fuel",
-    "latitude": 9.937179,
-    "longitude": 76.2778,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.990348,
-    "longitude": 76.271444,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.975335,
-    "longitude": 76.284784,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.977524,
-    "longitude": 76.288752,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.967598,
-    "longitude": 76.30405,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.905275,
-    "longitude": 76.3877,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.069899,
-    "longitude": 76.33074,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "City Fuels Iocl",
-    "latitude": 10.083892,
-    "longitude": 76.340596,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.952119,
-    "longitude": 76.257495,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 10.021715,
-    "longitude": 76.306555,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Mookken Devassy Palarivattom And Co",
-    "latitude": 10.003825,
-    "longitude": 76.305238,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.010737,
-    "longitude": 76.287374,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.014662,
-    "longitude": 76.334971,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum Rani",
-    "latitude": 10.015707,
-    "longitude": 76.276508,
-    "city": "Vaduthala Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum, Petrol Pump -Kandathil Fuels",
-    "latitude": 10.02609,
-    "longitude": 76.404914,
-    "city": "Pallikkara",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.028694,
-    "longitude": 76.275102,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Jio Bp Petrol Pump",
-    "latitude": 10.006709,
-    "longitude": 76.345132,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petrol Pump Sree Narayana",
-    "latitude": 10.032765,
-    "longitude": 76.312344,
-    "city": "Edappally",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.963946,
-    "longitude": 76.318772,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.010843,
-    "longitude": 76.311756,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Amrita Fuels Indianoil Petrol Pump And Cng Station",
-    "latitude": 10.050351,
-    "longitude": 76.294488,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Seethees Fuels",
-    "latitude": 10.054062,
-    "longitude": 76.292871,
-    "city": "Ernakulam",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Petrom",
-    "latitude": 9.965711,
-    "longitude": 76.37726,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.946317,
-    "longitude": 76.348594,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.092073,
-    "longitude": 76.361248,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 9.96839,
-    "longitude": 76.312893,
-    "city": "Cochin",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petrolium Pump Irumpanam",
-    "latitude": 9.986857,
-    "longitude": 76.352322,
-    "city": "Ernakulam",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Pump, Irumpanam",
-    "latitude": 9.980705,
-    "longitude": 76.353131,
-    "city": "Ernakulam",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 10.02867,
-    "longitude": 76.393072,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 9.941555,
-    "longitude": 76.401983,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.943439,
-    "longitude": 76.294833,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 9.937416,
-    "longitude": 76.270601,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 9.962269,
-    "longitude": 76.288682,
-    "city": "Ernakulam",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.99813,
-    "longitude": 76.423389,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.965026,
-    "longitude": 76.289934,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 9.971077,
-    "longitude": 76.298599,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 9.965204,
-    "longitude": 76.413267,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.036792,
-    "longitude": 76.345347,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 9.965951,
-    "longitude": 76.296666,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.031404,
-    "longitude": 76.336338,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 10.071651,
-    "longitude": 76.363804,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 10.014766,
-    "longitude": 76.336638,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.097571,
-    "longitude": 76.265372,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 10.042334,
-    "longitude": 76.338419,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.026981,
-    "longitude": 76.309729,
-    "city": "Kochi",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.036873,
-    "longitude": 80.25556,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ioc",
-    "latitude": 13.037841,
-    "longitude": 80.256297,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.994324,
-    "longitude": 80.187077,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.039167,
-    "longitude": 80.257335,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.04024,
-    "longitude": 80.246856,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.049334,
-    "longitude": 80.25305,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.085162,
-    "longitude": 80.283554,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.086222,
-    "longitude": 80.281247,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.979661,
-    "longitude": 80.218483,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.031128,
-    "longitude": 80.239441,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.033722,
-    "longitude": 80.238299,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.045953,
-    "longitude": 80.256241,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hindustan Petroleum",
-    "latitude": 13.02602,
-    "longitude": 80.266117,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shanthi Petrol Station",
-    "latitude": 12.993549,
-    "longitude": 80.185087,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.053417,
-    "longitude": 80.252032,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.054076,
-    "longitude": 80.253046,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.042777,
-    "longitude": 80.267755,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.018473,
-    "longitude": 80.261403,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.042122,
-    "longitude": 80.26842,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.067455,
-    "longitude": 80.252446,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 13.024705,
-    "longitude": 80.206528,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.020092,
-    "longitude": 80.185389,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bp",
-    "latitude": 13.011626,
-    "longitude": 80.218518,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.012022,
-    "longitude": 80.219765,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.069624,
-    "longitude": 80.199661,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.015886,
-    "longitude": 80.204865,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.034771,
-    "longitude": 80.210956,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.023111,
-    "longitude": 80.206358,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bp",
-    "latitude": 13.01278,
-    "longitude": 80.222277,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bp",
-    "latitude": 13.011274,
-    "longitude": 80.222923,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indainoil",
-    "latitude": 13.025934,
-    "longitude": 80.175303,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 13.031045,
-    "longitude": 80.165126,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.026554,
-    "longitude": 80.232461,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.044528,
-    "longitude": 80.263402,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol Bunk",
-    "latitude": 13.027746,
-    "longitude": 80.251288,
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.094995,
-    "longitude": 80.292784,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 13.048455,
-    "longitude": 80.206628,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.08675,
-    "longitude": 80.258684,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.07286,
-    "longitude": 80.188893,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.071888,
-    "longitude": 80.187959,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ibp Petrol Station",
-    "latitude": 12.965581,
-    "longitude": 80.200389,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.964035,
-    "longitude": 80.214439,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.00735,
-    "longitude": 80.200283,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.959401,
-    "longitude": 80.213955,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.977159,
-    "longitude": 80.251161,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.968647,
-    "longitude": 80.257132,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.967223,
-    "longitude": 80.257358,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bp Petrol Pump",
-    "latitude": 13.046608,
-    "longitude": 80.191034,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bp",
-    "latitude": 13.042114,
-    "longitude": 80.259281,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 12.952478,
-    "longitude": 80.170226,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.950907,
-    "longitude": 80.17416,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.994958,
-    "longitude": 80.187945,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.967495,
-    "longitude": 80.248548,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.04528,
-    "longitude": 80.218272,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 13.040153,
-    "longitude": 80.240075,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indianoil",
-    "latitude": 13.040274,
-    "longitude": 80.242301,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.029129,
-    "longitude": 80.253871,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.033828,
-    "longitude": 80.244821,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.045181,
-    "longitude": 80.240003,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.053607,
-    "longitude": 80.226358,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.053921,
-    "longitude": 80.234525,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.982387,
-    "longitude": 80.218057,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum Bunk",
-    "latitude": 13.072324,
-    "longitude": 80.260265,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.064996,
-    "longitude": 80.243291,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.037865,
-    "longitude": 80.191897,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.082421,
-    "longitude": 80.209183,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.092051,
-    "longitude": 80.251265,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.082056,
-    "longitude": 80.167735,
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.015466,
-    "longitude": 80.18405,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Fuel Station",
-    "latitude": 13.087562,
-    "longitude": 80.194793,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.072289,
-    "longitude": 80.251701,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum Petrol Station",
-    "latitude": 13.050456,
-    "longitude": 80.25642,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.088524,
-    "longitude": 80.16972,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.058428,
-    "longitude": 80.242566,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indianoil",
-    "latitude": 13.055855,
-    "longitude": 80.248766,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.047247,
-    "longitude": 80.199567,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "name": "Sri Satya Krishna Petrol Bunk",
+    "latitude": 17.007869,
+    "longitude": 81.785931,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil Petrol Bunk",
-    "latitude": 13.037018,
-    "longitude": 80.201671,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "latitude": 17.009009,
+    "longitude": 81.780423,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petrol Bunk",
+    "latitude": 17.00952,
+    "longitude": 81.771665,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hpcl Petrol Bunk",
+    "latitude": 17.010915,
+    "longitude": 81.796404,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bpcl Petrol Bunk",
+    "latitude": 17.012022,
+    "longitude": 81.779287,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hpcl Petrol Bunk",
+    "latitude": 17.012114,
+    "longitude": 81.782335,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.068923,
-    "longitude": 80.262441,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "latitude": 17.013438,
+    "longitude": 81.778154,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Iocl Petrol Bunk",
+    "latitude": 17.018401,
+    "longitude": 81.79066,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "I.B.M Petrol Bunk",
+    "latitude": 17.018946,
+    "longitude": 81.781793,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hpcl Petrol Bunk",
+    "latitude": 17.025902,
+    "longitude": 81.806798,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hpcl Petrol Bunk",
+    "latitude": 17.025903,
+    "longitude": 81.784303,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 17.026895,
+    "longitude": 81.807912,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.07591,
-    "longitude": 80.264084,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "latitude": 17.030604,
+    "longitude": 81.775301,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharat Petroleum",
-    "latitude": 13.010343,
-    "longitude": 80.258884,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.054303,
-    "longitude": 80.249657,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.069942,
-    "longitude": 80.272512,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Kousalya Fuels Velachery",
-    "latitude": 12.997151,
-    "longitude": 80.216326,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.06469,
-    "longitude": 80.197772,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.068795,
-    "longitude": 80.255849,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.079094,
-    "longitude": 80.249908,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Go Gas",
-    "latitude": 13.06211,
-    "longitude": 80.150749,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.056643,
-    "longitude": 80.264406,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.974697,
-    "longitude": 80.192065,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "name": "Indian Oil Petrol Bunk",
+    "latitude": 17.03694,
+    "longitude": 81.790872,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 13.048826,
-    "longitude": 80.166189,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "latitude": 17.076604,
+    "longitude": 81.769884,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "Total",
-    "latitude": 13.077386,
-    "longitude": 80.210712,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.077383,
-    "longitude": 80.208043,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.093653,
-    "longitude": 80.241295,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 13.069937,
-    "longitude": 80.180985,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.021039,
-    "longitude": 80.225194,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.08054,
-    "longitude": 80.266583,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "name": "Essar",
+    "latitude": 17.052241,
+    "longitude": 81.774189,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 13.072892,
-    "longitude": 80.182264,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "K. R. Fuels",
-    "latitude": 12.96995,
-    "longitude": 80.218018,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.024286,
-    "longitude": 80.264359,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ioc",
-    "latitude": 12.989878,
-    "longitude": 80.221175,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Iocl",
-    "latitude": 12.999717,
-    "longitude": 80.255955,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.066529,
-    "longitude": 80.210301,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.072504,
-    "longitude": 80.221026,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Ioc",
-    "latitude": 13.024805,
-    "longitude": 80.228603,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.032024,
-    "longitude": 80.219449,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
+    "latitude": 16.999582,
+    "longitude": 81.785039,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 13.088715,
-    "longitude": 80.17443,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Essar Fuel Pump",
-    "latitude": 12.97932,
-    "longitude": 80.204407,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.975666,
-    "longitude": 80.192909,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.978371,
-    "longitude": 80.194138,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.083908,
-    "longitude": 80.244294,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Total Gas Station",
-    "latitude": 12.964264,
-    "longitude": 80.211501,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Shell",
-    "latitude": 12.96412,
-    "longitude": 80.187622,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.983049,
-    "longitude": 80.190457,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "B G Agencies",
-    "latitude": 13.027852,
-    "longitude": 80.170878,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Chinthamani Cooperative Petrol Bunk",
-    "latitude": 13.041006,
-    "longitude": 80.237374,
-    "city": "T.Nagar, Chennai",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.926645,
-    "longitude": 79.264488,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.009749,
+    "longitude": 81.794981,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 13.022425,
-    "longitude": 79.217077,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.965147,
-    "longitude": 79.137578,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.019266,
+    "longitude": 81.775728,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.914761,
-    "longitude": 79.291368,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 16.974205,
+    "longitude": 81.798789,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 12.954832,
-    "longitude": 79.136806,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "name": "Essar",
+    "latitude": 16.970944,
+    "longitude": 81.797931,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 12.960989,
-    "longitude": 79.137565,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.929196,
-    "longitude": 79.129831,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.968365,
-    "longitude": 79.154118,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.968887,
-    "longitude": 79.184982,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 12.981509,
-    "longitude": 79.235309,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "name": "Jio Bp",
+    "latitude": 17.027487,
+    "longitude": 81.652548,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 12.927079,
-    "longitude": 79.128919,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.061294,
+    "longitude": 81.806916,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 12.929828,
-    "longitude": 79.133802,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.08162,
+    "longitude": 81.819999,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 17.039474,
+    "longitude": 81.793534,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.130847,
+    "longitude": 81.660335,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.133991,
+    "longitude": 81.660443,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.979909,
+    "longitude": 81.666517,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.941359,
-    "longitude": 79.176747,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 16.999704,
+    "longitude": 81.66533,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Petrol Bunk",
+    "latitude": 17.022686,
+    "longitude": 81.724569,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Asian Paints Company Pvt",
+    "latitude": 17.021536,
+    "longitude": 81.702202,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.029553,
+    "longitude": 81.702299,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.006368,
+    "longitude": 81.777361,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.004676,
+    "longitude": 81.741409,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Hp",
-    "latitude": 12.970056,
-    "longitude": 79.28778,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.982336,
-    "longitude": 79.274519,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Nayara",
-    "latitude": 12.99105,
-    "longitude": 79.13336,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 12.992074,
-    "longitude": 79.133768,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Propel",
-    "latitude": 12.941883,
-    "longitude": 79.135354,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.026599,
+    "longitude": 81.810073,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.995828,
-    "longitude": 79.248512,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.018883,
+    "longitude": 81.807032,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.864384,
-    "longitude": 79.133182,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.02056,
+    "longitude": 81.665579,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 12.969784,
-    "longitude": 79.063823,
-    "city": "Vellore",
-    "state": "Tamil Nadu",
+    "latitude": 17.018464,
+    "longitude": 81.657884,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.028096,
+    "longitude": 81.699355,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.01895,
+    "longitude": 81.651819,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.12039,
+    "longitude": 81.666562,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.023382,
+    "longitude": 81.720339,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.067992,
+    "longitude": 81.664131,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 17.073989,
+    "longitude": 81.665081,
+    "city": "Rajahmundry",
+    "state": "Andhra Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 10.94289,
-    "longitude": 79.324,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 10.948943,
-    "longitude": 79.397922,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.950176,
-    "longitude": 79.398056,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Raman & Raman",
-    "latitude": 10.961585,
-    "longitude": 79.387648,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
+    "latitude": 16.752781,
+    "longitude": 78.026478,
+    "city": "Mahbubnagar",
+    "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 10.960175,
-    "longitude": 79.421818,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
+    "latitude": 16.737573,
+    "longitude": 77.988594,
+    "city": "Mahbubnagar",
+    "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
-    "name": "Hp",
-    "latitude": 11.020553,
-    "longitude": 79.40811,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 10.946503,
-    "longitude": 79.337318,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.971798,
-    "longitude": 79.401296,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 10.974211,
-    "longitude": 79.399094,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.972146,
-    "longitude": 79.402729,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.905973,
-    "longitude": 79.331957,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp",
-    "latitude": 10.971896,
-    "longitude": 79.380342,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 10.960302,
-    "longitude": 79.383213,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 11.038163,
-    "longitude": 79.41044,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 10.988808,
-    "longitude": 79.430886,
-    "city": "Kumbakonam",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 15.134456,
-    "longitude": 76.919372,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Petrol Bunk",
-    "latitude": 15.157141,
-    "longitude": 76.940995,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.122834,
-    "longitude": 76.929464,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.182799,
-    "longitude": 76.815974,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.183352,
-    "longitude": 76.814831,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.214366,
-    "longitude": 76.909659,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.177847,
-    "longitude": 76.913985,
-    "city": "Ballari/Bellary",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.843999,
-    "longitude": 78.00984,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Chowrastha",
-    "latitude": 15.824463,
-    "longitude": 78.020883,
-    "city": "kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.772914,
-    "longitude": 78.057958,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.782609,
-    "longitude": 78.125394,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Reliance Petroleum",
-    "latitude": 15.803303,
-    "longitude": 78.046772,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "P. Bcpl Bunk",
-    "latitude": 15.822693,
-    "longitude": 78.040033,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Gorantla Fuels-Essar Fuel Station",
-    "latitude": 15.773892,
-    "longitude": 78.028317,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 15.829283,
-    "longitude": 78.041727,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bcpl",
-    "latitude": 15.838973,
-    "longitude": 78.039315,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 15.794426,
-    "longitude": 78.053049,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.8417,
-    "longitude": 78.032587,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.833675,
-    "longitude": 78.04755,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.796373,
-    "longitude": 78.034761,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 15.795946,
-    "longitude": 78.065732,
-    "city": "kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 15.796953,
-    "longitude": 78.081466,
-    "city": "kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.784474,
-    "longitude": 78.033083,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 15.833491,
-    "longitude": 78.049395,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 15.789826,
-    "longitude": 78.053475,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 15.817371,
-    "longitude": 78.025392,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.752962,
-    "longitude": 78.015003,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.818001,
-    "longitude": 78.02398,
-    "city": "Kurnool",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 15.850717,
-    "longitude": 78.004567,
-    "city": "Kurnool",
+    "name": "Reliance Petrol Pump",
+    "latitude": 16.748236,
+    "longitude": 77.993446,
+    "city": "Mahbubnagar",
     "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 18.094891,
-    "longitude": 78.984718,
-    "city": "Siddipet",
+    "latitude": 16.679469,
+    "longitude": 77.906349,
+    "city": "Mahbubnagar",
     "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 18.108643,
-    "longitude": 78.81701,
-    "city": "Siddipet",
+    "latitude": 16.692033,
+    "longitude": 77.929704,
+    "city": "Mahbubnagar",
     "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
     "name": "CNG Station",
-    "latitude": 18.078983,
-    "longitude": 78.858865,
-    "city": "Siddipet",
+    "latitude": 16.699676,
+    "longitude": 77.944766,
+    "city": "Mahbubnagar",
     "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 18.122215,
-    "longitude": 78.881759,
-    "city": "Siddipet",
+    "name": "My Nation Petrol Pump",
+    "latitude": 16.736213,
+    "longitude": 77.991509,
+    "city": "Mahbubnagar",
     "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
-    "name": "CNG Station",
-    "latitude": 18.112985,
-    "longitude": 78.836087,
-    "city": "Siddipet",
+    "name": "Tsrtc Fuelling Station",
+    "latitude": 16.748405,
+    "longitude": 77.987901,
+    "city": "Mahbubnagar",
     "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 18.124736,
-    "longitude": 78.836658,
-    "city": "Siddipet",
-    "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Hp Filling Station",
-    "latitude": 18.10154,
-    "longitude": 78.852338,
-    "city": "Siddipet",
-    "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Bharath Petrol Station",
-    "latitude": 18.099126,
-    "longitude": 78.852307,
-    "city": "Siddipet",
-    "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 18.120796,
-    "longitude": 78.879863,
-    "city": "Siddipet",
-    "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 24.188258,
-    "longitude": 86.435759,
-    "city": "Giridih",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 24.179589,
-    "longitude": 86.469241,
-    "city": "Giridih",
-    "state": "Jharkhand",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 30.481938,
-    "longitude": 74.540112,
-    "city": "Sri Muktsar Sahib",
-    "state": "Punjab",
+    "latitude": 16.745953,
+    "longitude": 77.990725,
+    "city": "Mahbubnagar",
+    "state": "Telangana",
     "source": "cgd_inferred"
   },
   {
-    "name": "H P",
-    "latitude": 30.49238,
-    "longitude": 74.566709,
-    "city": "Sri Muktsar Sahib",
-    "state": "Punjab",
+    "name": "CNG Station",
+    "latitude": 25.456648,
+    "longitude": 81.859844,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 30.499077,
-    "longitude": 74.585096,
-    "city": "Sri Muktsar Sahib",
-    "state": "Punjab",
+    "latitude": 25.438879,
+    "longitude": 81.858263,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "तेलियरगंज पेटरोल पंप",
+    "latitude": 25.498262,
+    "longitude": 81.862893,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 25.443195,
+    "longitude": 81.824625,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 25.445768,
+    "longitude": 81.838647,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Gayatri",
+    "latitude": 25.377636,
+    "longitude": 81.844718,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 25.442863,
+    "longitude": 81.867085,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.426917,
+    "longitude": 81.836144,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 25.438597,
+    "longitude": 81.841458,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 25.448632,
+    "longitude": 81.863121,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.439902,
+    "longitude": 81.80782,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Petrol Pump",
-    "latitude": 30.413384,
-    "longitude": 74.522332,
-    "city": "Sri Muktsar Sahib",
-    "state": "Punjab",
+    "latitude": 25.444027,
+    "longitude": 81.858181,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petrolium",
+    "latitude": 25.430182,
+    "longitude": 81.831768,
+    "city": "Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 25.431067,
+    "longitude": 81.82721,
+    "city": "Allahabad",
+    "state": "Uttar Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 30.489095,
-    "longitude": 74.55941,
-    "city": "Sri Muktsar Sahib",
-    "state": "Punjab",
+    "latitude": 25.450101,
+    "longitude": 81.834301,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Petrol Pump",
+    "latitude": 25.455584,
+    "longitude": 81.828916,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 25.455252,
+    "longitude": 81.835436,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
     "source": "cgd_inferred"
   },
   {
     "name": "Indian Oil",
-    "latitude": 30.453559,
-    "longitude": 74.518945,
-    "city": "Sri Muktsar Sahib",
-    "state": "Punjab",
+    "latitude": 25.392568,
+    "longitude": 81.864005,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.452425,
+    "longitude": 81.834572,
+    "city": "Prayagraj",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.404092,
+    "longitude": 81.872973,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 25.414427,
+    "longitude": 81.856275,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 25.42911,
+    "longitude": 81.787889,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 25.356163,
+    "longitude": 81.833989,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.389291,
+    "longitude": 81.864697,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 25.535349,
+    "longitude": 81.952701,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.424946,
+    "longitude": 81.951831,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 25.412424,
+    "longitude": 81.843862,
+    "city": "Prayagraj/Allahabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 28.852474,
+    "longitude": 78.825717,
+    "city": "Moradabad",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 26.79939,
+    "longitude": 83.376402,
+    "city": "Gorakhpur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 26.803931,
+    "longitude": 83.352331,
+    "city": "Gorakhpur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 26.752905,
+    "longitude": 83.371228,
+    "city": "Gorakhpur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Petrol Pump",
+    "latitude": 25.71631,
+    "longitude": 85.205849,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hp",
+    "latitude": 25.696575,
+    "longitude": 85.212144,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Reliance Petrol Pump",
+    "latitude": 25.677672,
+    "longitude": 85.236226,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 25.690407,
+    "longitude": 85.230038,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Ujjwal Raj Petrol Pump",
+    "latitude": 25.777192,
+    "longitude": 85.334791,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Jan Seva Petrol Pump",
+    "latitude": 25.729507,
+    "longitude": 85.256931,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum Petrol Pump",
+    "latitude": 25.845975,
+    "longitude": 85.29373,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Essar Petrol Pump",
+    "latitude": 25.828961,
+    "longitude": 85.293418,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 25.789612,
+    "longitude": 85.27666,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum Petrol Pump",
+    "latitude": 25.733821,
+    "longitude": 85.245276,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum Petrol Pump",
+    "latitude": 25.693626,
+    "longitude": 85.227656,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 25.695639,
+    "longitude": 85.226757,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indane Petrol Pump",
+    "latitude": 25.703237,
+    "longitude": 85.217348,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Pump",
+    "latitude": 25.686969,
+    "longitude": 85.232223,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 25.679296,
+    "longitude": 85.23733,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Mini Petrol Pump",
+    "latitude": 25.691744,
+    "longitude": 85.25689,
+    "city": "Hajipur",
+    "state": "Bihar",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 26.091491,
+    "longitude": 76.363749,
+    "city": "Sawai Madhopur",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 26.060734,
+    "longitude": 76.365959,
+    "city": "Sawai Madhopur",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Siddhi Vinayak Filling Station",
+    "latitude": 26.016879,
+    "longitude": 76.366581,
+    "city": "Railway Colony",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 26.002301,
+    "longitude": 76.340023,
+    "city": "Sawai Madhopur",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 26.017485,
+    "longitude": 76.352919,
+    "city": "Sawai Madhopur",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 26.214132,
+    "longitude": 78.181998,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 26.218771,
+    "longitude": 78.187202,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 26.220345,
+    "longitude": 78.189176,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 26.210804,
+    "longitude": 78.187211,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 26.231108,
+    "longitude": 78.21912,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Petrom",
+    "latitude": 26.210574,
+    "longitude": 78.20257,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Nayara",
+    "latitude": 26.205583,
+    "longitude": 78.145589,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 26.234921,
+    "longitude": 78.146586,
+    "city": "Gwalior",
+    "state": "Uttar Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 23.522486,
+    "longitude": 77.812665,
+    "city": "Vidisha",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 23.787409,
+    "longitude": 80.352249,
+    "city": "Katni",
+    "state": "Chhattisgarh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 28.730503,
+    "longitude": 76.630463,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Raghav Fuels",
+    "latitude": 28.711324,
+    "longitude": 76.632829,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 28.677083,
+    "longitude": 76.636513,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Hindustan Petroleum",
+    "latitude": 28.66888,
+    "longitude": 76.637591,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 28.563811,
+    "longitude": 76.703198,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 28.56642,
+    "longitude": 76.694195,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 22.740579,
+    "longitude": 77.77346,
+    "city": "Hoshangabad",
+    "state": "Madhya Pradesh",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 22.664775,
+    "longitude": 77.783811,
+    "city": "Hoshangabad",
+    "state": "Madhya Pradesh",
     "source": "cgd_inferred"
   }
 ]

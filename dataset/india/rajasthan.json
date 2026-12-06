@@ -1,12 +1,31 @@
 [
   {
+    "id": "cng-85c4381c",
+    "name": "Bharat Petroleum",
+    "latitude": 26.690637,
+    "longitude": 72.323891,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-c6457c05",
+    "name": "Bharat Petroleum",
+    "latitude": 26.945228,
+    "longitude": 70.889514,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-61f2e1ff",
     "name": "Bps Cng Filling Station",
     "latitude": 26.951767,
     "longitude": 75.761222,
     "city": "",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Rajasthan"
   },
   {
     "id": "cng-b2fe1a6b",
@@ -15,7 +34,16 @@
     "longitude": 71.185168,
     "city": "",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-c1cc1d86",
+    "name": "Cng Filling Station",
+    "latitude": 30.10901,
+    "longitude": 71.210599,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-c6c99b9a",
@@ -28,13 +56,202 @@
     "address": "Rajasthan"
   },
   {
-    "id": "cng-32ba2baa",
-    "name": "سی این جی",
-    "latitude": 29.419273,
-    "longitude": 71.667772,
+    "id": "cng-279b5f0b",
+    "name": "Cng Station",
+    "latitude": 30.045805,
+    "longitude": 70.653977,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0f5ae381",
+    "name": "Essar",
+    "latitude": 26.825114,
+    "longitude": 72.250685,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-58939609",
+    "name": "Essar",
+    "latitude": 27.547088,
+    "longitude": 71.149161,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-3b8549fb",
+    "name": "Indian Oil",
+    "latitude": 27.379513,
+    "longitude": 72.348297,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-6301acd8",
+    "name": "Indian Oil",
+    "latitude": 27.48177,
+    "longitude": 73.50349,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4d41d017",
+    "name": "Indian Oil",
+    "latitude": 27.821115,
+    "longitude": 73.30237,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f13abc9d",
+    "name": "Indian Oil",
+    "latitude": 26.974947,
+    "longitude": 71.274112,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a80e1685",
+    "name": "Indian Oil",
+    "latitude": 26.938773,
+    "longitude": 71.159488,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-89dfecaa",
+    "name": "Indian Oil",
+    "latitude": 26.798176,
+    "longitude": 72.313548,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8adba597",
+    "name": "Indian Oil",
+    "latitude": 26.919682,
+    "longitude": 71.924162,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-54e513ea",
+    "name": "Indian Oil",
+    "latitude": 26.766872,
+    "longitude": 72.32921,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-66077677",
+    "name": "Indian Oil",
+    "latitude": 26.664695,
+    "longitude": 72.325046,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-92d90413",
+    "name": "Indian Oil",
+    "latitude": 28.011616,
+    "longitude": 73.322321,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-e96e34d1",
+    "name": "Indian Oil",
+    "latitude": 27.966551,
+    "longitude": 73.301153,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-1006a0b0",
+    "name": "Indian Oil",
+    "latitude": 27.138366,
+    "longitude": 72.639773,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-e66c6f7b",
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 27.309465,
+    "longitude": 71.214621,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-7fe01148",
+    "name": "Jetharam Dudi",
+    "latitude": 28.024177,
+    "longitude": 73.290799,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f47d8561",
+    "name": "Megar Group Cng Station",
+    "latitude": 30.075331,
+    "longitude": 71.312284,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4cf5aa5a",
+    "name": "Missri Cng",
+    "latitude": 29.386024,
+    "longitude": 71.662831,
+    "city": "BAHAWALPUR",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8407f80b",
+    "name": "Raceway Cng Systems",
+    "latitude": 29.420894,
+    "longitude": 71.666987,
     "city": "Bahawalpur",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-34e488f1",
+    "name": "Rehman Cng",
+    "latitude": 29.386835,
+    "longitude": 71.691223,
+    "city": "Bahawalpur",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8bdf2780",
+    "name": "Zam Zam Cng Station",
+    "latitude": 29.41872,
+    "longitude": 71.668107,
+    "city": "Bahawalpur",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-3ee87190",
@@ -52,7 +269,7 @@
     "longitude": 70.67967,
     "city": "Khanpur",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-e07659e9",
@@ -61,7 +278,16 @@
     "longitude": 70.293991,
     "city": "Rahim Yar Khan",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-74c48b29",
+    "name": "Bharat Petroleum",
+    "latitude": 27.281187,
+    "longitude": 71.237642,
+    "city": "Shri Mohangarh",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-58f08575",
@@ -70,7 +296,35 @@
     "longitude": 75.199165,
     "city": "Sikar",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Sikar, Rajasthan"
+  },
+  {
+    "id": "cng-815be7bd",
+    "name": "Apex Cng",
+    "latitude": 30.178928,
+    "longitude": 71.445873,
+    "city": "ملتان",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-6ec5d950",
+    "name": "Askari Cng",
+    "latitude": 30.181289,
+    "longitude": 71.439328,
+    "city": "ملتان",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-db2cf67f",
+    "name": "Tuman Cng Station Dera Adda",
+    "latitude": 30.18779,
+    "longitude": 71.448061,
+    "city": "ملتان",
+    "state": "Rajasthan",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-0b255681",
@@ -79,7 +333,7 @@
     "longitude": 71.483531,
     "city": "ملتان",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-7dd73c8b",
@@ -88,6 +342,6 @@
     "longitude": 71.470785,
     "city": "ملتان",
     "state": "Rajasthan",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   }
 ]

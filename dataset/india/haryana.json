@@ -28,7 +28,9 @@
     "longitude": 77.348444,
     "city": "",
     "state": "Haryana",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Haryana",
+    "operator": "Adani"
   },
   {
     "id": "cng-0481ead0",
@@ -108,310 +110,14 @@
     "operator": "Adani"
   },
   {
-    "id": "cng-9e6e40e7",
-    "name": "Apna Petrol Pump",
-    "latitude": 28.059008,
-    "longitude": 74.703681,
+    "id": "cng-0ad47272",
+    "name": "Cng Station",
+    "latitude": 28.397792,
+    "longitude": 76.932488,
     "city": "",
     "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-26aa3caf",
-    "name": "Bharat Petroleum",
-    "latitude": 28.309998,
-    "longitude": 77.50109,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-496b44a3",
-    "name": "Bharat Petroleum",
-    "latitude": 28.358066,
-    "longitude": 75.606834,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-16e2981e",
-    "name": "Bharat Petroleum",
-    "latitude": 28.636873,
-    "longitude": 77.36045,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-31b654cc",
-    "name": "Bharat Petroleum",
-    "latitude": 29.128561,
-    "longitude": 77.044383,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-68a8c65c",
-    "name": "Bharat Petroleum",
-    "latitude": 29.148397,
-    "longitude": 75.721584,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-14738828",
-    "name": "Bharat Petroleum",
-    "latitude": 29.711861,
-    "longitude": 77.508697,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-36d78997",
-    "name": "Bharat Petroleum",
-    "latitude": 27.786751,
-    "longitude": 77.441235,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9e62cf2a",
-    "name": "Bharat Petroleum",
-    "latitude": 27.86353,
-    "longitude": 77.396807,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-422f3181",
-    "name": "Bharat Petroleum",
-    "latitude": 27.989956,
-    "longitude": 77.332912,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-65ffaf24",
-    "name": "Bharat Petroleum",
-    "latitude": 27.99536,
-    "longitude": 77.330451,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5e7878ea",
-    "name": "Bharat Petroleum",
-    "latitude": 27.998619,
-    "longitude": 77.329964,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b5435051",
-    "name": "Bharat Petroleum",
-    "latitude": 28.047282,
-    "longitude": 77.341982,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ad75dbca",
-    "name": "Bharat Petroleum",
-    "latitude": 28.114232,
-    "longitude": 77.332414,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b64035c3",
-    "name": "Bharat Petroleum",
-    "latitude": 28.138557,
-    "longitude": 77.32832,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-403f1115",
-    "name": "Bharat Petroleum",
-    "latitude": 28.222828,
-    "longitude": 77.299543,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d8c1c671",
-    "name": "Bharat Petroleum",
-    "latitude": 28.242069,
-    "longitude": 77.072127,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7197ba90",
-    "name": "Bharat Petroleum",
-    "latitude": 28.339505,
-    "longitude": 77.068238,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e9be3039",
-    "name": "Bharat Petroleum",
-    "latitude": 28.632408,
-    "longitude": 75.385736,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5aca8cfc",
-    "name": "Bharat Petroleum",
-    "latitude": 28.225056,
-    "longitude": 75.648242,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1af4b3a3",
-    "name": "Bharat Petroleum",
-    "latitude": 29.950962,
-    "longitude": 77.547227,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7860cc40",
-    "name": "Bharat Petroleum",
-    "latitude": 27.654772,
-    "longitude": 77.275956,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0ea32711",
-    "name": "Bharat Petroleum",
-    "latitude": 27.797822,
-    "longitude": 75.038973,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9a23c908",
-    "name": "Bharat Petroleum",
-    "latitude": 29.503191,
-    "longitude": 74.884071,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d95236ba",
-    "name": "Bharat Petroleum",
-    "latitude": 29.538119,
-    "longitude": 75.032174,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4ac43aa2",
-    "name": "Bharat Petroleum",
-    "latitude": 29.098321,
-    "longitude": 77.256146,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1bccb44c",
-    "name": "Bharat Petroleum",
-    "latitude": 28.956467,
-    "longitude": 77.093239,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1db03109",
-    "name": "Bharat Petroleum",
-    "latitude": 27.667352,
-    "longitude": 77.291477,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3f4940cd",
-    "name": "Bharat Petroleum",
-    "latitude": 28.460883,
-    "longitude": 77.554806,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3f40b50b",
-    "name": "Bharat Petroleum",
-    "latitude": 28.688399,
-    "longitude": 77.434566,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b715b246",
-    "name": "Bharat Petroleum",
-    "latitude": 28.746654,
-    "longitude": 77.486991,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-12156838",
-    "name": "Bharat Petroleum",
-    "latitude": 28.799533,
-    "longitude": 77.537856,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2897d6ec",
-    "name": "Bharat Petroleum",
-    "latitude": 28.443202,
-    "longitude": 77.479796,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-231f2964",
-    "name": "Bharat Petroleum Pump",
-    "latitude": 28.647414,
-    "longitude": 77.378524,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-868658bf",
@@ -420,34 +126,8 @@
     "longitude": 77.558978,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-6b553a34",
-    "name": "Cng Station",
-    "latitude": 29.485656,
-    "longitude": 76.972403,
-    "city": "",
-    "state": "Haryana",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-0ad47272",
-    "name": "Cng Station",
-    "latitude": 28.397792,
-    "longitude": 76.932488,
-    "city": "",
-    "state": "Haryana",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-a1e0ef4f",
-    "name": "Cng Station",
-    "latitude": 28.784087,
-    "longitude": 76.12276,
-    "city": "",
-    "state": "Haryana",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-12f91e4f",
@@ -456,16 +136,8 @@
     "longitude": 76.993431,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-3174d9f8",
-    "name": "Essar",
-    "latitude": 28.21509,
-    "longitude": 77.303105,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-6749a9a9",
@@ -474,7 +146,7 @@
     "longitude": 77.372681,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-d788af5c",
@@ -483,7 +155,7 @@
     "longitude": 77.485078,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-1f44bfa7",
@@ -495,796 +167,14 @@
     "source": "osm_allstations"
   },
   {
-    "id": "cng-e7731d4e",
-    "name": "Igl",
-    "latitude": 27.768944,
-    "longitude": 77.465862,
-    "city": "",
-    "state": "Haryana",
-    "source": "osm_allstations"
-  },
-  {
     "id": "cng-cf6d22be",
     "name": "Indian Oil",
     "latitude": 28.632859,
     "longitude": 77.351153,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-cdaa733f",
-    "name": "Indian Oil",
-    "latitude": 28.659564,
-    "longitude": 77.355082,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-213e2bbd",
-    "name": "Indian Oil",
-    "latitude": 28.639483,
-    "longitude": 77.424981,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b7a665e2",
-    "name": "Indian Oil",
-    "latitude": 28.373266,
-    "longitude": 75.58819,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2cc81606",
-    "name": "Indian Oil",
-    "latitude": 28.244435,
-    "longitude": 77.072509,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-176a598b",
-    "name": "Indian Oil",
-    "latitude": 28.89013,
-    "longitude": 77.116084,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3f84619c",
-    "name": "Indian Oil",
-    "latitude": 29.044946,
-    "longitude": 77.067906,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-406b876f",
-    "name": "Indian Oil",
-    "latitude": 29.065507,
-    "longitude": 77.062942,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7e4bbcc6",
-    "name": "Indian Oil",
-    "latitude": 28.624333,
-    "longitude": 77.374946,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-65e6b61e",
-    "name": "Indian Oil",
-    "latitude": 28.419534,
-    "longitude": 74.529945,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ec003ca9",
-    "name": "Indian Oil",
-    "latitude": 28.709819,
-    "longitude": 77.455365,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-486e7ff1",
-    "name": "Indian Oil",
-    "latitude": 29.22985,
-    "longitude": 77.015373,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-52e39afc",
-    "name": "Indian Oil",
-    "latitude": 29.182591,
-    "longitude": 77.027694,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3e6fb4d3",
-    "name": "Indian Oil",
-    "latitude": 29.223408,
-    "longitude": 77.016323,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-aa66927c",
-    "name": "Indian Oil",
-    "latitude": 29.226726,
-    "longitude": 77.015211,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f0fb6594",
-    "name": "Indian Oil",
-    "latitude": 29.238771,
-    "longitude": 77.012838,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-419ed953",
-    "name": "Indian Oil",
-    "latitude": 29.253224,
-    "longitude": 77.007624,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c86dc1b9",
-    "name": "Indian Oil",
-    "latitude": 29.53724,
-    "longitude": 76.973425,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5e966fad",
-    "name": "Indian Oil",
-    "latitude": 29.149473,
-    "longitude": 77.036907,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1016a616",
-    "name": "Indian Oil",
-    "latitude": 29.143927,
-    "longitude": 75.729182,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-67216bbc",
-    "name": "Indian Oil",
-    "latitude": 29.166183,
-    "longitude": 75.719952,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-612a4d10",
-    "name": "Indian Oil",
-    "latitude": 28.794449,
-    "longitude": 76.616148,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f75bf6ea",
-    "name": "Indian Oil",
-    "latitude": 28.730503,
-    "longitude": 76.630463,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0b17ec9f",
-    "name": "Indian Oil",
-    "latitude": 28.677083,
-    "longitude": 76.636513,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-43d2117e",
-    "name": "Indian Oil",
-    "latitude": 29.707468,
-    "longitude": 77.544656,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-51f1fbbd",
-    "name": "Indian Oil",
-    "latitude": 29.708036,
-    "longitude": 77.53454,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ab038ab8",
-    "name": "Indian Oil",
-    "latitude": 29.710432,
-    "longitude": 77.460568,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5c76952f",
-    "name": "Indian Oil",
-    "latitude": 29.711238,
-    "longitude": 77.470776,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-477075a2",
-    "name": "Indian Oil",
-    "latitude": 27.717638,
-    "longitude": 77.505193,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-890948fd",
-    "name": "Indian Oil",
-    "latitude": 27.733614,
-    "longitude": 77.497287,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-dfadaa00",
-    "name": "Indian Oil",
-    "latitude": 27.781961,
-    "longitude": 77.451698,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c2e5f703",
-    "name": "Indian Oil",
-    "latitude": 27.787071,
-    "longitude": 77.436345,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d53ae61b",
-    "name": "Indian Oil",
-    "latitude": 27.847476,
-    "longitude": 77.408547,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bd1f3de2",
-    "name": "Indian Oil",
-    "latitude": 27.859928,
-    "longitude": 77.400046,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-629b9e53",
-    "name": "Indian Oil",
-    "latitude": 27.873018,
-    "longitude": 77.390443,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-58deaa2e",
-    "name": "Indian Oil",
-    "latitude": 27.874012,
-    "longitude": 77.388079,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-48c85e81",
-    "name": "Indian Oil",
-    "latitude": 27.980794,
-    "longitude": 77.336219,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-48a96116",
-    "name": "Indian Oil",
-    "latitude": 27.901736,
-    "longitude": 77.371608,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e59bbfbd",
-    "name": "Indian Oil",
-    "latitude": 27.905828,
-    "longitude": 77.36779,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b95ab7cd",
-    "name": "Indian Oil",
-    "latitude": 27.917759,
-    "longitude": 77.359985,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b921d6d4",
-    "name": "Indian Oil",
-    "latitude": 27.942241,
-    "longitude": 77.348947,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-180ce228",
-    "name": "Indian Oil",
-    "latitude": 27.953549,
-    "longitude": 77.347836,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9348cab0",
-    "name": "Indian Oil",
-    "latitude": 28.018561,
-    "longitude": 77.335503,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3e771c22",
-    "name": "Indian Oil",
-    "latitude": 28.084425,
-    "longitude": 77.340782,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c6422e0e",
-    "name": "Indian Oil",
-    "latitude": 28.050573,
-    "longitude": 77.344446,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5ca5a195",
-    "name": "Indian Oil",
-    "latitude": 28.181928,
-    "longitude": 77.316433,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2699d5d1",
-    "name": "Indian Oil",
-    "latitude": 28.205187,
-    "longitude": 77.305674,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ff9f3e40",
-    "name": "Indian Oil",
-    "latitude": 28.121247,
-    "longitude": 77.330702,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c82eedef",
-    "name": "Indian Oil",
-    "latitude": 28.217832,
-    "longitude": 77.301987,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-464391a4",
-    "name": "Indian Oil",
-    "latitude": 28.257491,
-    "longitude": 77.289464,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7818a947",
-    "name": "Indian Oil",
-    "latitude": 28.259201,
-    "longitude": 77.288004,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ed72be98",
-    "name": "Indian Oil",
-    "latitude": 28.262789,
-    "longitude": 77.288327,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0c1eb35f",
-    "name": "Indian Oil",
-    "latitude": 29.646258,
-    "longitude": 77.501828,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1a6d6319",
-    "name": "Indian Oil",
-    "latitude": 29.296739,
-    "longitude": 77.427521,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-700e8eb9",
-    "name": "Indian Oil",
-    "latitude": 28.297675,
-    "longitude": 77.067116,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b205b0f2",
-    "name": "Indian Oil",
-    "latitude": 28.264981,
-    "longitude": 77.066648,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-eb0ceb24",
-    "name": "Indian Oil",
-    "latitude": 27.806782,
-    "longitude": 75.034547,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-46119ac2",
-    "name": "Indian Oil",
-    "latitude": 28.796352,
-    "longitude": 76.147218,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a9071220",
-    "name": "Indian Oil",
-    "latitude": 28.267927,
-    "longitude": 76.14075,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6a157f68",
-    "name": "Indian Oil",
-    "latitude": 29.928697,
-    "longitude": 77.529182,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8eb6d134",
-    "name": "Indian Oil",
-    "latitude": 29.710646,
-    "longitude": 77.424187,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-52a67340",
-    "name": "Indian Oil",
-    "latitude": 29.720275,
-    "longitude": 77.425814,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fb5fac0b",
-    "name": "Indian Oil",
-    "latitude": 28.529277,
-    "longitude": 77.454361,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-40a726d9",
-    "name": "Indian Oil",
-    "latitude": 28.922564,
-    "longitude": 77.10381,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f2d6e289",
-    "name": "Indian Oil",
-    "latitude": 28.69428,
-    "longitude": 77.491038,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ecbd7e81",
-    "name": "Indian Oil",
-    "latitude": 27.764927,
-    "longitude": 77.439131,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6647d1e6",
-    "name": "Indian Oil",
-    "latitude": 27.923217,
-    "longitude": 74.982698,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6ecc690c",
-    "name": "Indian Oil",
-    "latitude": 29.535115,
-    "longitude": 74.743034,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-de464a07",
-    "name": "Indian Oil",
-    "latitude": 29.515548,
-    "longitude": 74.862644,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-34724d19",
-    "name": "Indian Oil",
-    "latitude": 29.548706,
-    "longitude": 75.026003,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-526b048e",
-    "name": "Indian Oil",
-    "latitude": 29.533302,
-    "longitude": 75.034427,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f9a9f04c",
-    "name": "Indian Oil",
-    "latitude": 28.607759,
-    "longitude": 77.440891,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0fce60e9",
-    "name": "Indian Oil",
-    "latitude": 29.017976,
-    "longitude": 77.076674,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-efc9becc",
-    "name": "Indian Oil",
-    "latitude": 29.198184,
-    "longitude": 77.407348,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-883bfff8",
-    "name": "Indian Oil",
-    "latitude": 29.170873,
-    "longitude": 77.380504,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-54f544e9",
-    "name": "Indian Oil",
-    "latitude": 29.150115,
-    "longitude": 77.360997,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e575cd08",
-    "name": "Indian Oil",
-    "latitude": 29.22152,
-    "longitude": 77.01779,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b19b2bd8",
-    "name": "Indian Oil",
-    "latitude": 27.805358,
-    "longitude": 77.430615,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1fc71990",
-    "name": "Indian Oil",
-    "latitude": 28.548181,
-    "longitude": 76.712923,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-149a51d4",
-    "name": "Indian Oil",
-    "latitude": 28.964079,
-    "longitude": 75.821203,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2ce0dc92",
-    "name": "Indian Oil",
-    "latitude": 28.785744,
-    "longitude": 76.124237,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-cf753ac5",
-    "name": "Indian Oil",
-    "latitude": 28.790852,
-    "longitude": 76.13067,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e9bf9e48",
-    "name": "Indian Oil",
-    "latitude": 28.769638,
-    "longitude": 77.510489,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-71120770",
-    "name": "Indian Oil",
-    "latitude": 28.819459,
-    "longitude": 77.558425,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-908723c6",
-    "name": "Indian Oil",
-    "latitude": 28.676497,
-    "longitude": 77.394703,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2b921dee",
-    "name": "Indian Oil",
-    "latitude": 28.764002,
-    "longitude": 77.50431,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-40b604de",
-    "name": "Indian Oil",
-    "latitude": 28.66698,
-    "longitude": 77.481348,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-175cfb03",
@@ -1293,7 +183,8 @@
     "longitude": 75.843046,
     "city": "",
     "state": "Haryana",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-5338e871",
@@ -1302,7 +193,8 @@
     "longitude": 77.37028,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-b0db9af5",
@@ -1311,70 +203,8 @@
     "longitude": 77.004395,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
-  },
-  {
-    "id": "cng-28edfc87",
-    "name": "Maa Karni Filling Station",
-    "latitude": 28.045421,
-    "longitude": 74.843208,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9a21968d",
-    "name": "Mr Filling Station",
-    "latitude": 27.763003,
-    "longitude": 75.060972,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-19ea5788",
-    "name": "Nayara",
-    "latitude": 29.28807,
-    "longitude": 77.434216,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e9d7521c",
-    "name": "Nayara",
-    "latitude": 29.199052,
-    "longitude": 77.410776,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d35354eb",
-    "name": "Nayara",
-    "latitude": 28.699418,
-    "longitude": 77.445093,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-31089487",
-    "name": "Om Siddha Filling Station",
-    "latitude": 28.524801,
-    "longitude": 77.589012,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-966171e9",
-    "name": "Raghav Fuels",
-    "latitude": 28.711324,
-    "longitude": 76.632829,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-d2f3fb36",
@@ -1383,16 +213,8 @@
     "longitude": 75.091213,
     "city": "",
     "state": "Haryana",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-6496a26b",
-    "name": "Shamgarh Filling Station",
-    "latitude": 29.777835,
-    "longitude": 76.960442,
-    "city": "",
-    "state": "Haryana",
-    "source": "all_india_fuel"
+    "source": "osm",
+    "address": "Haryana"
   },
   {
     "id": "cng-e3cd0902",
@@ -1401,7 +223,7 @@
     "longitude": 77.584251,
     "city": "",
     "state": "Haryana",
-    "source": "igl_mgl"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-d63dfac3",
@@ -1410,7 +232,8 @@
     "longitude": 77.572845,
     "city": "",
     "state": "Haryana",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "35 KM Stone Yamuna Expressway, Sabota Mustafabad, Noida, Uttar Pradesh, Haryana"
   },
   {
     "id": "cng-0fee728a",
@@ -1419,7 +242,8 @@
     "longitude": 77.444915,
     "city": "GREATER NOIDA",
     "state": "Haryana",
-    "source": "igl_mgl"
+    "source": "osm",
+    "address": "BISRAKH, GREATER NOIDA, Haryana"
   },
   {
     "id": "cng-c5aa6802",
@@ -1428,187 +252,89 @@
     "longitude": 77.520999,
     "city": "GREATER NOIDA",
     "state": "Haryana",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "4, GBU, GREATER NOIDA, Haryana"
   },
   {
-    "id": "cng-aeacd7e8",
-    "name": "Igl-Cng Station",
-    "latitude": 28.446122,
-    "longitude": 77.543288,
-    "city": "Gautam Buddha Nagar",
-    "state": "Haryana",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-231eb9ac",
+    "id": "cng-21fdd8ee",
     "name": "Cng Station",
-    "latitude": 28.375398,
-    "longitude": 76.954846,
-    "city": "Gurgaon",
+    "latitude": 28.563811,
+    "longitude": 76.703198,
+    "city": "Jhajjar",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-c7359a1f",
+    "id": "cng-057f96da",
+    "name": "Cng Station",
+    "latitude": 28.56642,
+    "longitude": 76.694195,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1a920dc0",
+    "name": "Hindustan Petroleum",
+    "latitude": 28.66888,
+    "longitude": 76.637591,
+    "city": "Jhajjar",
+    "state": "Haryana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f75bf6ea",
     "name": "Indian Oil",
-    "latitude": 28.381893,
-    "longitude": 76.967266,
-    "city": "Gurgaon",
+    "latitude": 28.730503,
+    "longitude": 76.630463,
+    "city": "Jhajjar",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-40fee9c1",
+    "id": "cng-0b17ec9f",
     "name": "Indian Oil",
-    "latitude": 28.365193,
-    "longitude": 77.059622,
-    "city": "Gurgaon",
+    "latitude": 28.677083,
+    "longitude": 76.636513,
+    "city": "Jhajjar",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-9f9de525",
-    "name": "Petrol Pump",
-    "latitude": 28.376215,
-    "longitude": 76.956786,
-    "city": "Gurgaon",
+    "id": "cng-966171e9",
+    "name": "Raghav Fuels",
+    "latitude": 28.711324,
+    "longitude": 76.632829,
+    "city": "Jhajjar",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-b9748c68",
-    "name": "Petrol Pump Indian Oil",
-    "latitude": 28.392661,
-    "longitude": 76.978319,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-823dc225",
-    "name": "Petrol Pump Maitri Motors",
-    "latitude": 28.367599,
-    "longitude": 76.942313,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-edcdfeb9",
-    "name": "Vijay Petrol Pump",
-    "latitude": 28.398625,
-    "longitude": 76.929525,
-    "city": "Gurgaon",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1df67311",
-    "name": "Kalayan Petrol Pump",
-    "latitude": 29.694382,
-    "longitude": 76.998395,
+    "id": "cng-6b553a34",
+    "name": "Igl Cng Pump Panipat",
+    "latitude": 29.485656,
+    "longitude": 76.972403,
     "city": "Karnal",
     "state": "Haryana",
-    "source": "all_india_fuel"
+    "source": "nominatim_grid"
   },
   {
-    "id": "cng-9f0919c1",
-    "name": "Ganesh Choudhary Filling Station",
-    "latitude": 28.140006,
-    "longitude": 74.607204,
-    "city": "Ladhasar",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d0d70216",
-    "name": "Chaudhary Petrol Pump",
-    "latitude": 27.819912,
-    "longitude": 75.013168,
-    "city": "Laxmangarh",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0b757fe7",
-    "name": "Indian Oil",
-    "latitude": 27.855506,
-    "longitude": 75.017791,
-    "city": "Laxmangarh",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2c40f52b",
-    "name": "Indian Oil",
-    "latitude": 27.796534,
-    "longitude": 75.041093,
-    "city": "Laxmangarh",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-994be9f6",
-    "name": "Assam Oil;Indian Oil",
-    "latitude": 29.329509,
-    "longitude": 76.985534,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a9d759e6",
+    "id": "cng-8e70743c",
     "name": "Cng Station",
-    "latitude": 29.418435,
-    "longitude": 76.933341,
-    "city": "Panipat",
+    "latitude": 28.83593,
+    "longitude": 76.60238,
+    "city": "Rohtak",
     "state": "Haryana",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-5d918f70",
-    "name": "Cng Station",
-    "latitude": 29.495958,
-    "longitude": 76.971809,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b0eef5cf",
+    "id": "cng-10c9a26e",
     "name": "Hindustan Petroleum",
-    "latitude": 29.438072,
-    "longitude": 76.969859,
-    "city": "Panipat",
+    "latitude": 28.892055,
+    "longitude": 76.618823,
+    "city": "Rohtak",
     "state": "Haryana",
     "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8710ff7c",
-    "name": "India Oil",
-    "latitude": 29.455626,
-    "longitude": 76.971509,
-    "city": "Panipat",
-    "state": "Haryana",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-70de5df4",
-    "name": "Fortune Filling Station",
-    "latitude": 28.0539,
-    "longitude": 74.658411,
-    "city": "Ratangarh",
-    "state": "Haryana",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-e0aef430",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 29.241897,
-    "longitude": 75.216979,
-    "city": "Sirsa",
-    "state": "Haryana",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-6d2f5db3",

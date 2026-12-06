@@ -1,12 +1,22 @@
 [
   {
+    "id": "cng-8bac7d58",
+    "name": "Bharat Petroleum",
+    "latitude": 22.338573,
+    "longitude": 87.325822,
+    "city": "",
+    "state": "Jharkhand",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-69ec1562",
-    "name": "Bp",
+    "name": "Cng Station",
     "latitude": 22.41874,
     "longitude": 87.325087,
     "city": "",
     "state": "Jharkhand",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Jharkhand"
   },
   {
     "id": "cng-3cac653e",
@@ -15,7 +25,26 @@
     "longitude": 86.18418,
     "city": "",
     "state": "Jharkhand",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "Jharkhand"
+  },
+  {
+    "id": "cng-ca955efc",
+    "name": "Indian Oil",
+    "latitude": 22.2581,
+    "longitude": 85.808167,
+    "city": "",
+    "state": "Jharkhand",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-92271930",
+    "name": "Indian Oil",
+    "latitude": 22.371424,
+    "longitude": 86.776693,
+    "city": "",
+    "state": "Jharkhand",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-fb8b1d37",
@@ -88,24 +117,6 @@
     "city": "Girdih & Dhanbad",
     "state": "Jharkhand",
     "source": "gail_pdf"
-  },
-  {
-    "id": "cng-affe3262",
-    "name": "Cng Station",
-    "latitude": 24.188258,
-    "longitude": 86.435759,
-    "city": "Giridih",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fa0b96c3",
-    "name": "Cng Station",
-    "latitude": 24.179589,
-    "longitude": 86.469241,
-    "city": "Giridih",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-b3cbdf57",
@@ -187,5 +198,14 @@
     "city": "Sundargarh & Jharsugda",
     "state": "Jharkhand",
     "source": "gail_pdf"
+  },
+  {
+    "id": "cng-2da94e5a",
+    "name": "Pragati Petroleum Services",
+    "latitude": 22.287679,
+    "longitude": 86.78748,
+    "city": "jamshedpur",
+    "state": "Jharkhand",
+    "source": "all_india_fuel"
   }
 ]
