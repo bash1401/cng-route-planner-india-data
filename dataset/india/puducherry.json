@@ -1,9 +1,45 @@
 [
   {
+    "id": "cng-bda15d03",
+    "name": "Amudhasurabi - Pondicherry Cooperative Petrol Bunk",
+    "latitude": 11.949903,
+    "longitude": 79.814263,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-eab444f5",
     "name": "Bharat Petroleum",
     "latitude": 12.026085,
     "longitude": 79.861706,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4e262fdf",
+    "name": "Bharat Petroleum",
+    "latitude": 11.952622,
+    "longitude": 79.819052,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-473eea3b",
+    "name": "Bharat Petroleum",
+    "latitude": 11.9176,
+    "longitude": 79.812522,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-c8f117c6",
+    "name": "Bharat Petroleum",
+    "latitude": 11.946766,
+    "longitude": 79.811237,
     "city": "",
     "state": "Puducherry",
     "source": "all_india_fuel"
@@ -54,6 +90,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-03ff27e7",
+    "name": "Indian Oil",
+    "latitude": 11.952957,
+    "longitude": 79.829327,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-9e8a6659",
     "name": "Indian Oil",
     "latitude": 11.938095,
@@ -81,6 +126,33 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-d341fe62",
+    "name": "Indian Oil",
+    "latitude": 11.88994,
+    "longitude": 79.801317,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0fe63df8",
+    "name": "Indian Oil",
+    "latitude": 11.885559,
+    "longitude": 79.80067,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-5322dac3",
+    "name": "Indian Oil",
+    "latitude": 11.94349,
+    "longitude": 79.830844,
+    "city": "",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-a5e3bc14",
     "name": "Indian Oil",
     "latitude": 11.931143,
@@ -96,115 +168,7 @@
     "longitude": 79.806318,
     "city": "Pondicherry",
     "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bda15d03",
-    "name": "Amudhasurabi - Pondicherry Cooperative Petrol Bunk",
-    "latitude": 11.949903,
-    "longitude": 79.814263,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-40c001dc",
-    "name": "Aurobindo Ashram Petrol Bank",
-    "latitude": 11.933559,
-    "longitude": 79.83214,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4e262fdf",
-    "name": "Bharat Petroleum",
-    "latitude": 11.952622,
-    "longitude": 79.819052,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-473eea3b",
-    "name": "Bharat Petroleum",
-    "latitude": 11.9176,
-    "longitude": 79.812522,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c8f117c6",
-    "name": "Bharat Petroleum",
-    "latitude": 11.946766,
-    "longitude": 79.811237,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6afc6d2a",
-    "name": "Cng Station",
-    "latitude": 11.931064,
-    "longitude": 79.821583,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0ef3ef9c",
-    "name": "Hp",
-    "latitude": 11.951944,
-    "longitude": 79.830377,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a27a4b18",
-    "name": "Hp Petrol Pump",
-    "latitude": 11.925077,
-    "longitude": 79.831636,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d341fe62",
-    "name": "Indian Oil",
-    "latitude": 11.88994,
-    "longitude": 79.801317,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0fe63df8",
-    "name": "Indian Oil",
-    "latitude": 11.885559,
-    "longitude": 79.80067,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5322dac3",
-    "name": "Indian Oil",
-    "latitude": 11.94349,
-    "longitude": 79.830844,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5675e449",
-    "name": "Indian Oil",
-    "latitude": 11.941598,
-    "longitude": 79.803359,
-    "city": "Pondicherry ext",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-24efe3da",
@@ -213,7 +177,7 @@
     "longitude": 79.824033,
     "city": "Puducherry",
     "state": "Puducherry",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-2d3e410a",
@@ -222,7 +186,7 @@
     "longitude": 79.820042,
     "city": "Puducherry",
     "state": "Puducherry",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-464225e4",
@@ -240,70 +204,7 @@
     "longitude": 79.811434,
     "city": "Puducherry",
     "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a83672d2",
-    "name": "Hp",
-    "latitude": 11.954087,
-    "longitude": 79.820811,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ebbcebf1",
-    "name": "Hp Fuel Station",
-    "latitude": 11.925142,
-    "longitude": 79.833483,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-94b8d4bf",
-    "name": "Indian Oil",
-    "latitude": 11.933938,
-    "longitude": 79.807742,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2d4c841d",
-    "name": "Indian Oil",
-    "latitude": 11.932016,
-    "longitude": 79.80695,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f1c00b27",
-    "name": "Indian Oil",
-    "latitude": 11.915292,
-    "longitude": 79.810956,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1d94ed89",
-    "name": "Indian Oil",
-    "latitude": 11.945189,
-    "longitude": 79.80064,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ce21a95e",
-    "name": "Indian Oil",
-    "latitude": 11.923833,
-    "longitude": 79.810927,
-    "city": "Puducherry",
-    "state": "Puducherry",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-47feca13",
@@ -337,6 +238,51 @@
     "name": "Indian Oil",
     "latitude": 11.923962,
     "longitude": 79.779414,
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-94b8d4bf",
+    "name": "Indian Oil",
+    "latitude": 11.933938,
+    "longitude": 79.807742,
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-2d4c841d",
+    "name": "Indian Oil",
+    "latitude": 11.932016,
+    "longitude": 79.80695,
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f1c00b27",
+    "name": "Indian Oil",
+    "latitude": 11.915292,
+    "longitude": 79.810956,
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-1d94ed89",
+    "name": "Indian Oil",
+    "latitude": 11.945189,
+    "longitude": 79.80064,
+    "city": "Puducherry",
+    "state": "Puducherry",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-ce21a95e",
+    "name": "Indian Oil",
+    "latitude": 11.923833,
+    "longitude": 79.810927,
     "city": "Puducherry",
     "state": "Puducherry",
     "source": "all_india_fuel"

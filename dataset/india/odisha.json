@@ -54,10 +54,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-cdb4aa06",
+    "id": "cng-be7a0e09",
     "name": "Bharat Petroleum",
-    "latitude": 20.263594,
-    "longitude": 85.834594,
+    "latitude": 20.263297,
+    "longitude": 85.835243,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -153,6 +153,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-8bedf370",
+    "name": "Bharat Petroleum",
+    "latitude": 19.180682,
+    "longitude": 84.766046,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-34c0abbb",
     "name": "Bharat Petroleum",
     "latitude": 20.740092,
@@ -229,6 +238,60 @@
     "source": "osm",
     "address": "Odisha",
     "operator": "GAIL"
+  },
+  {
+    "id": "cng-f8d30b35",
+    "name": "Indian Oil",
+    "latitude": 18.864666,
+    "longitude": 84.509811,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-45bb8bf8",
+    "name": "Indian Oil",
+    "latitude": 19.049978,
+    "longitude": 84.636241,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-515e6bab",
+    "name": "Indian Oil",
+    "latitude": 18.954874,
+    "longitude": 84.580103,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-046e5b28",
+    "name": "Indian Oil",
+    "latitude": 19.571864,
+    "longitude": 84.675357,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-d1bc0fa2",
+    "name": "Indian Oil",
+    "latitude": 19.548896,
+    "longitude": 84.700872,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-746cd2a8",
+    "name": "Indian Oil",
+    "latitude": 19.588249,
+    "longitude": 84.743928,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-4c91bfbd",
@@ -321,37 +384,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-f8d30b35",
-    "name": "Indian Oil",
-    "latitude": 18.864666,
-    "longitude": 84.509811,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-45bb8bf8",
-    "name": "Indian Oil",
-    "latitude": 19.049978,
-    "longitude": 84.636241,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-ffc5015b",
     "name": "Indian Oil",
     "latitude": 19.309334,
     "longitude": 84.847053,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-515e6bab",
-    "name": "Indian Oil",
-    "latitude": 18.954874,
-    "longitude": 84.580103,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -393,33 +429,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-046e5b28",
-    "name": "Indian Oil",
-    "latitude": 19.571864,
-    "longitude": 84.675357,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d1bc0fa2",
-    "name": "Indian Oil",
-    "latitude": 19.548896,
-    "longitude": 84.700872,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-746cd2a8",
-    "name": "Indian Oil",
-    "latitude": 19.588249,
-    "longitude": 84.743928,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-dbbfd141",
     "name": "Indian Oil",
     "latitude": 20.461621,
@@ -451,6 +460,15 @@
     "name": "Indian Oil",
     "latitude": 20.329841,
     "longitude": 85.920825,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-d1ed149b",
+    "name": "Indian Oil",
+    "latitude": 19.414669,
+    "longitude": 84.868944,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -690,15 +708,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-6c7006fe",
-    "name": "Nayara",
-    "latitude": 19.508004,
-    "longitude": 84.868276,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-4e721086",
     "name": "Nayara",
     "latitude": 19.551295,
@@ -712,6 +721,15 @@
     "name": "Nayara",
     "latitude": 19.603391,
     "longitude": 84.707802,
+    "city": "",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-6c7006fe",
+    "name": "Nayara",
+    "latitude": 19.508004,
+    "longitude": 84.868276,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -794,6 +812,15 @@
     "latitude": 19.981023,
     "longitude": 86.255798,
     "city": "Astaranga",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-1df06f9e",
+    "name": "Bp Mankahani",
+    "latitude": 21.382292,
+    "longitude": 86.796162,
+    "city": "Balasore",
     "state": "Odisha",
     "source": "all_india_fuel"
   },
@@ -1461,6 +1488,15 @@
     "latitude": 20.000434,
     "longitude": 86.032649,
     "city": "Puri",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-2bad2f0a",
+    "name": "Megha Fules",
+    "latitude": 21.425303,
+    "longitude": 86.829816,
+    "city": "Sergarh",
     "state": "Odisha",
     "source": "all_india_fuel"
   },
