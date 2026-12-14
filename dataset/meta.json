@@ -1,16 +1,14 @@
 {
-  "generated_at": "2026-12-13T20:00:04.583620+00:00",
-  "total_stations": 7506,
-  "states_covered": 36,
+  "generated_at": "2026-12-14T20:01:26.944531+00:00",
+  "total_stations": 1717,
+  "states_covered": 26,
   "sources": {
-    "all_india_fuel": 6557,
-    "cgd_inferred": 273,
+    "all_india_fuel": 944,
+    "osm_allstations": 229,
     "nominatim_grid": 17,
-    "osm": 161,
-    "igl_mgl": 112,
-    "osm_allstations": 19,
-    "atgl": 28,
+    "osm": 100,
     "gail_pdf": 217,
+    "cgd_inferred": 88,
     "mngl": 122
   }
 }
