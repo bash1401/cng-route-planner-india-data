@@ -112,11 +112,35 @@
     "source": "nominatim_grid"
   },
   {
+    "name": "Haryana City Gas (Hcg) Cng Pump",
+    "latitude": 28.452132,
+    "longitude": 77.075083,
+    "city": "Gurugram",
+    "state": "Delhi",
+    "source": "nominatim_grid"
+  },
+  {
     "name": "Igl Cng Pump Panipat",
     "latitude": 29.485656,
     "longitude": 76.972403,
     "city": "Karnal",
     "state": "Haryana",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Igl Cng Pump(Narela Dsiidc,Delhi)",
+    "latitude": 28.836609,
+    "longitude": 77.093415,
+    "city": "Sonipat",
+    "state": "Delhi",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Igl Cng Pump (Narela Dsiidc, Delhi)",
+    "latitude": 28.837134,
+    "longitude": 77.095311,
+    "city": "Sonipat",
+    "state": "Delhi",
     "source": "nominatim_grid"
   },
   {
@@ -448,6 +472,14 @@
     "source": "nominatim_grid"
   },
   {
+    "name": "Cng Pump Agra",
+    "latitude": 27.201594,
+    "longitude": 78.027833,
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "source": "nominatim_grid"
+  },
+  {
     "name": "Gail India Ltd. Cng Station",
     "latitude": 25.286499,
     "longitude": 82.968653,
@@ -469,6 +501,14 @@
     "longitude": 77.572468,
     "city": "Mathura",
     "state": "Uttar Pradesh",
+    "source": "nominatim_grid"
+  },
+  {
+    "name": "Indian Oil (Cng)",
+    "latitude": 29.53741,
+    "longitude": 77.736739,
+    "city": "Muzaffarnagar",
+    "state": "Uttarakhand",
     "source": "nominatim_grid"
   },
   {
@@ -587,7 +627,7 @@
     "name": "Cng Pump & Petrol Pump",
     "latitude": 30.1811,
     "longitude": 78.1366,
-    "city": "Haridwar",
+    "city": "Dehradun",
     "state": "Uttarakhand",
     "source": "nominatim_grid"
   },
@@ -637,14 +677,6 @@
     "longitude": 73.817207,
     "city": "Pimpri Chinchwad",
     "state": "Maharashtra",
-    "source": "nominatim_grid"
-  },
-  {
-    "name": "Haryana City Gas (Hcg) Cng Pump",
-    "latitude": 28.452132,
-    "longitude": 77.075083,
-    "city": "Gurgaon",
-    "state": "Delhi",
     "source": "nominatim_grid"
   },
   {
