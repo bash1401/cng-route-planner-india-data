@@ -1,27 +1,9 @@
 [
   {
-    "id": "cng-863d3444",
-    "name": "Bharat Petroleum",
-    "latitude": 25.562605,
-    "longitude": 91.853429,
-    "city": "",
-    "state": "Meghalaya",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-ec0a9bf1",
     "name": "Indian Oil",
     "latitude": 26.105894,
     "longitude": 91.854707,
-    "city": "",
-    "state": "Meghalaya",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-0446bf44",
-    "name": "Indian Oil",
-    "latitude": 26.098642,
-    "longitude": 91.611211,
     "city": "",
     "state": "Meghalaya",
     "source": "all_india_fuel"
@@ -54,15 +36,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-51c5d0b2",
-    "name": "Indian Oil",
-    "latitude": 25.565653,
-    "longitude": 91.855002,
-    "city": "",
-    "state": "Meghalaya",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-ba226ff3",
     "name": "Indian Oil Weiloi",
     "latitude": 25.364489,
@@ -88,6 +61,15 @@
     "city": "",
     "state": "Meghalaya",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0446bf44",
+    "name": "Indian Oil",
+    "latitude": 26.098642,
+    "longitude": 91.611211,
+    "city": "Guwahati",
+    "state": "Meghalaya",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-fbb11b38",
@@ -139,6 +121,15 @@
     "name": "Bharat Petroleum",
     "latitude": 25.639315,
     "longitude": 91.892157,
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-863d3444",
+    "name": "Bharat Petroleum",
+    "latitude": 25.562605,
+    "longitude": 91.853429,
     "city": "Shillong",
     "state": "Meghalaya",
     "source": "cgd_inferred"
@@ -247,6 +238,15 @@
     "name": "Indian Oil",
     "latitude": 25.718166,
     "longitude": 91.963675,
+    "city": "Shillong",
+    "state": "Meghalaya",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-51c5d0b2",
+    "name": "Indian Oil",
+    "latitude": 25.565653,
+    "longitude": 91.855002,
     "city": "Shillong",
     "state": "Meghalaya",
     "source": "cgd_inferred"

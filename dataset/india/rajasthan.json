@@ -370,15 +370,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-defd569b",
-    "name": "Essar Petrol Pump - Gc Patel Filling Station",
-    "latitude": 27.628846,
-    "longitude": 75.181379,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-fba7b9d3",
     "name": "Gas Station",
     "latitude": 26.317613,
@@ -811,15 +802,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-45256524",
-    "name": "Indian Oil",
-    "latitude": 27.621691,
-    "longitude": 75.15401,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-38eaa439",
     "name": "Indian Oil",
     "latitude": 26.947392,
@@ -851,15 +833,6 @@
     "name": "Indian Oil",
     "latitude": 26.972626,
     "longitude": 75.772728,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-cbc13392",
-    "name": "Indian Oil",
-    "latitude": 27.626309,
-    "longitude": 75.179329,
     "city": "",
     "state": "Rajasthan",
     "source": "all_india_fuel"
@@ -923,15 +896,6 @@
     "name": "Indian Oil",
     "latitude": 27.295014,
     "longitude": 75.622471,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-784dcb6d",
-    "name": "Indian Oil",
-    "latitude": 27.605266,
-    "longitude": 75.183281,
     "city": "",
     "state": "Rajasthan",
     "source": "all_india_fuel"
@@ -1081,24 +1045,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-9cc8dbbe",
-    "name": "Nayara Petrol Pump",
-    "latitude": 27.616325,
-    "longitude": 75.138426,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d565e898",
-    "name": "Think Gas",
-    "latitude": 26.267386,
-    "longitude": 72.982554,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "osm_allstations"
-  },
-  {
     "id": "cng-400166fe",
     "name": "Indian Oil",
     "latitude": 27.564334,
@@ -1225,6 +1171,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-d565e898",
+    "name": "Cng Station",
+    "latitude": 26.267386,
+    "longitude": 72.982554,
+    "city": "Jodhpur",
+    "state": "Rajasthan",
+    "source": "atgl"
+  },
+  {
     "id": "cng-5d697269",
     "name": "Pakistan Filling Station",
     "latitude": 28.650453,
@@ -1303,7 +1258,97 @@
     "longitude": 75.243591,
     "city": "Sikar",
     "state": "Rajasthan",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d8a37003",
+    "name": "Cng Station",
+    "latitude": 27.575267,
+    "longitude": 75.137661,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3ba789ce",
+    "name": "Cng Station",
+    "latitude": 27.592667,
+    "longitude": 75.170079,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b7dd1cf1",
+    "name": "Cng Station",
+    "latitude": 27.575751,
+    "longitude": 75.183164,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e08636f4",
+    "name": "Cng Station",
+    "latitude": 27.615118,
+    "longitude": 75.152178,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b507fae9",
+    "name": "Cng Station",
+    "latitude": 27.640942,
+    "longitude": 75.223934,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-defd569b",
+    "name": "Essar Petrol Pump - Gc Patel Filling Station",
+    "latitude": 27.628846,
+    "longitude": 75.181379,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-45256524",
+    "name": "Indian Oil",
+    "latitude": 27.621691,
+    "longitude": 75.15401,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-cbc13392",
+    "name": "Indian Oil",
+    "latitude": 27.626309,
+    "longitude": 75.179329,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-784dcb6d",
+    "name": "Indian Oil",
+    "latitude": 27.605266,
+    "longitude": 75.183281,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1efd9b12",
+    "name": "Indian Oil",
+    "latitude": 27.564402,
+    "longitude": 75.15797,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-b586b993",
@@ -1312,7 +1357,34 @@
     "longitude": 75.150886,
     "city": "Sikar",
     "state": "Rajasthan",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d0db741f",
+    "name": "Jd Filling Station",
+    "latitude": 27.621415,
+    "longitude": 75.146557,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9cc8dbbe",
+    "name": "Nayara Petrol Pump",
+    "latitude": 27.616325,
+    "longitude": 75.138426,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-88e08f16",
+    "name": "Reliance Petrolium",
+    "latitude": 27.562535,
+    "longitude": 75.231603,
+    "city": "Sikar",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-58f08575",
@@ -1330,7 +1402,7 @@
     "longitude": 75.19107,
     "city": "Sikar",
     "state": "Rajasthan",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-0e92d615",
@@ -1339,7 +1411,7 @@
     "longitude": 75.176661,
     "city": "Sikar",
     "state": "Rajasthan",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-023758f5",

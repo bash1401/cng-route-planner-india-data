@@ -73,14 +73,6 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.034771,
-    "longitude": 80.210956,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
     "latitude": 13.023111,
     "longitude": 80.206358,
     "city": "",
@@ -816,14 +808,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Shell",
-    "latitude": 12.922353,
-    "longitude": 80.151278,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Indian Oil",
     "latitude": 12.922908,
     "longitude": 80.150878,
@@ -936,14 +920,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Shell",
-    "latitude": 12.956963,
-    "longitude": 77.549187,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Indian Oil",
     "latitude": 13.32771,
     "longitude": 76.736167,
@@ -1027,14 +1003,6 @@
     "name": "Bharat Petroleum",
     "latitude": 13.037865,
     "longitude": 80.191897,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Shell Gas Station",
-    "latitude": 12.985679,
-    "longitude": 77.480059,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -1368,14 +1336,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 12.958493,
-    "longitude": 77.517335,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Shell",
     "latitude": 13.775012,
     "longitude": 76.83839,
@@ -1427,14 +1387,6 @@
     "name": "Bharat Petroleum",
     "latitude": 12.881525,
     "longitude": 80.245101,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil Fuel Station",
-    "latitude": 12.875869,
-    "longitude": 77.568417,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -1731,14 +1683,6 @@
     "name": "Bharat Petroleum",
     "latitude": 13.266461,
     "longitude": 80.115405,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Nayara",
-    "latitude": 13.031163,
-    "longitude": 77.577164,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -2384,14 +2328,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Nayara",
-    "latitude": 16.284579,
-    "longitude": 80.406979,
-    "city": "",
-    "state": "Telangana",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Bharat Petroleum",
     "latitude": 16.292793,
     "longitude": 80.420595,
@@ -3005,6 +2941,14 @@
     "longitude": 79.894587,
     "city": "",
     "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Nayara",
+    "latitude": 13.332608,
+    "longitude": 79.40566,
+    "city": "",
+    "state": "Tamil Nadu",
     "source": "all_india_fuel"
   },
   {
@@ -4200,6 +4144,22 @@
     "source": "all_india_fuel"
   },
   {
+    "name": "Indian Oil",
+    "latitude": 12.900915,
+    "longitude": 77.487573,
+    "city": "Bangalore",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 12.988367,
+    "longitude": 78.227696,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
     "name": "Hindustan Petroleum",
     "latitude": 12.94348,
     "longitude": 80.138717,
@@ -4233,8 +4193,8 @@
   },
   {
     "name": "Shell",
-    "latitude": 12.956573,
-    "longitude": 77.731461,
+    "latitude": 12.956574,
+    "longitude": 77.731466,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4296,14 +4256,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Tvsundram Iyangar",
-    "latitude": 12.711715,
-    "longitude": 77.895781,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Hp Hindustan Petroleum",
     "latitude": 12.81606,
     "longitude": 77.408478,
@@ -4355,14 +4307,6 @@
     "name": "Indian Oil",
     "latitude": 12.727175,
     "longitude": 77.851366,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.710081,
-    "longitude": 77.897194,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4457,7 +4401,7 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.972476,
+    "latitude": 12.972471,
     "longitude": 77.619866,
     "city": "",
     "state": "Tamil Nadu",
@@ -4489,8 +4433,8 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 13.189104,
-    "longitude": 77.645465,
+    "latitude": 13.189108,
+    "longitude": 77.645429,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4529,8 +4473,8 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 12.925665,
-    "longitude": 77.600117,
+    "latitude": 12.925661,
+    "longitude": 77.600102,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4561,8 +4505,8 @@
   },
   {
     "name": "Sree Shakthi Filling Station (Indian Oil)",
-    "latitude": 12.883775,
-    "longitude": 77.550752,
+    "latitude": 12.883803,
+    "longitude": 77.550776,
     "city": "Doddakallasandra",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4600,6 +4544,14 @@
     "source": "all_india_fuel"
   },
   {
+    "name": "Petronas Cng",
+    "latitude": 12.985864,
+    "longitude": 77.479792,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
     "name": "Indian Oil",
     "latitude": 13.116979,
     "longitude": 80.19818,
@@ -4628,6 +4580,14 @@
     "latitude": 12.975666,
     "longitude": 80.192909,
     "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 13.118484,
+    "longitude": 80.14989,
+    "city": "Chennai",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
   },
@@ -4714,7 +4674,7 @@
   {
     "name": "Shell",
     "latitude": 13.025233,
-    "longitude": 77.54748,
+    "longitude": 77.547473,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4841,8 +4801,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.941168,
-    "longitude": 77.695771,
+    "latitude": 12.941145,
+    "longitude": 77.695805,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4929,8 +4889,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.90425,
-    "longitude": 77.601326,
+    "latitude": 12.904256,
+    "longitude": 77.601329,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -4945,7 +4905,7 @@
   },
   {
     "name": "Shell",
-    "latitude": 12.949625,
+    "latitude": 12.949608,
     "longitude": 77.592863,
     "city": "",
     "state": "Tamil Nadu",
@@ -5153,8 +5113,8 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 13.022319,
-    "longitude": 77.533065,
+    "latitude": 13.02235,
+    "longitude": 77.533089,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -5289,8 +5249,8 @@
   },
   {
     "name": "Shell",
-    "latitude": 13.044244,
-    "longitude": 77.642825,
+    "latitude": 13.04425,
+    "longitude": 77.64281,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -5537,16 +5497,16 @@
   },
   {
     "name": "Shell",
-    "latitude": 12.908914,
-    "longitude": 77.644061,
+    "latitude": 12.908911,
+    "longitude": 77.644039,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.907318,
-    "longitude": 77.644804,
+    "latitude": 12.907324,
+    "longitude": 77.644826,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -5690,7 +5650,7 @@
   {
     "name": "Bharath Petroleum",
     "latitude": 13.00603,
-    "longitude": 77.578903,
+    "longitude": 77.578919,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -5745,8 +5705,8 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 13.064746,
-    "longitude": 77.645783,
+    "latitude": 13.064738,
+    "longitude": 77.645778,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -5825,8 +5785,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.941359,
-    "longitude": 79.176747,
+    "latitude": 12.941361,
+    "longitude": 79.176707,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -5961,8 +5921,8 @@
   },
   {
     "name": "Shell",
-    "latitude": 12.953579,
-    "longitude": 77.567242,
+    "latitude": 12.953573,
+    "longitude": 77.567239,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6265,8 +6225,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.041795,
-    "longitude": 77.613766,
+    "latitude": 13.041775,
+    "longitude": 77.613752,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6299,14 +6259,6 @@
     "name": "Shell",
     "latitude": 12.876856,
     "longitude": 77.609245,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.058187,
-    "longitude": 77.593874,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6345,16 +6297,16 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 13.036851,
-    "longitude": 77.574471,
+    "latitude": 13.036857,
+    "longitude": 77.574429,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
   },
   {
     "name": "Gail Gas",
-    "latitude": 13.040554,
-    "longitude": 77.61859,
+    "latitude": 13.040566,
+    "longitude": 77.618612,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6369,8 +6321,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.097821,
-    "longitude": 77.563762,
+    "latitude": 13.097829,
+    "longitude": 77.563766,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6465,15 +6417,15 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 13.001582,
-    "longitude": 77.63151,
+    "latitude": 13.001575,
+    "longitude": 77.631513,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.026003,
+    "latitude": 13.026,
     "longitude": 77.544301,
     "city": "",
     "state": "Tamil Nadu",
@@ -6529,8 +6481,8 @@
   },
   {
     "name": "Shell",
-    "latitude": 13.073955,
-    "longitude": 77.651991,
+    "latitude": 13.073953,
+    "longitude": 77.652,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6665,8 +6617,8 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 13.059356,
-    "longitude": 77.64897,
+    "latitude": 13.059329,
+    "longitude": 77.648943,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6745,8 +6697,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.765598,
-    "longitude": 77.791087,
+    "latitude": 12.765589,
+    "longitude": 77.791084,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6865,8 +6817,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.959112,
-    "longitude": 77.555799,
+    "latitude": 12.959085,
+    "longitude": 77.555817,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6913,8 +6865,8 @@
   },
   {
     "name": "Gail Cng",
-    "latitude": 12.873365,
-    "longitude": 77.540406,
+    "latitude": 12.873364,
+    "longitude": 77.540414,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6961,8 +6913,8 @@
   },
   {
     "name": "Indian Oil Petrol Bunk",
-    "latitude": 12.928489,
-    "longitude": 77.600807,
+    "latitude": 12.928483,
+    "longitude": 77.60081,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -6993,8 +6945,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 12.899075,
-    "longitude": 77.65843,
+    "latitude": 12.89908,
+    "longitude": 77.658418,
     "city": "Bangalore",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -7035,14 +6987,6 @@
     "name": "Shell",
     "latitude": 12.883558,
     "longitude": 77.642889,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Nayara - Kanakapura Road",
-    "latitude": 12.874572,
-    "longitude": 77.542367,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -7427,6 +7371,134 @@
     "name": "Bharat Petroleum - Shree Lpk Petro Park",
     "latitude": 12.834003,
     "longitude": 80.048728,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Nayara",
+    "latitude": 16.28449,
+    "longitude": 80.406927,
+    "city": "",
+    "state": "Telangana",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 13.004124,
+    "longitude": 79.130323,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Nayara - Kanakapura Road",
+    "latitude": 12.874559,
+    "longitude": 77.542361,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 13.023835,
+    "longitude": 77.485285,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 12.908777,
+    "longitude": 77.538723,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 12.90771,
+    "longitude": 79.131609,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 12.958321,
+    "longitude": 77.517385,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 12.906429,
+    "longitude": 77.632651,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 13.255971,
+    "longitude": 77.709603,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 13.265151,
+    "longitude": 77.718203,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Gail Cng",
+    "latitude": 12.921416,
+    "longitude": 77.494366,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Gail Cng",
+    "latitude": 12.907666,
+    "longitude": 77.47547,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil Fuel Station",
+    "latitude": 12.875969,
+    "longitude": 77.568451,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Nayara",
+    "latitude": 13.031163,
+    "longitude": 77.577138,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 13.058027,
+    "longitude": 77.551556,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Shell Petrol Bunk",
+    "latitude": 13.122958,
+    "longitude": 80.109622,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -13833,6 +13905,14 @@
   },
   {
     "name": "Indian Oil",
+    "latitude": 17.764048,
+    "longitude": 83.091756,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
     "latitude": 17.72898,
     "longitude": 83.327365,
     "city": "",
@@ -14616,7 +14696,7 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Indian Oil Petrol Pump",
+    "name": "Indian Oil",
     "latitude": 26.231076,
     "longitude": 92.516008,
     "city": "",
@@ -19227,14 +19307,6 @@
     "name": "Indian Oil",
     "latitude": 28.454169,
     "longitude": 77.029431,
-    "city": "",
-    "state": "Delhi",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indraprastha Gas Limited",
-    "latitude": 28.584878,
-    "longitude": 77.260221,
     "city": "",
     "state": "Delhi",
     "source": "all_india_fuel"
@@ -24432,6 +24504,14 @@
     "source": "all_india_fuel"
   },
   {
+    "name": "Indraprastha Gas Limited",
+    "latitude": 28.584938,
+    "longitude": 77.260151,
+    "city": "",
+    "state": "Delhi",
+    "source": "all_india_fuel"
+  },
+  {
     "name": "World'S Highest Altitude Retail Pump",
     "latitude": 32.227631,
     "longitude": 78.069945,
@@ -24929,14 +25009,6 @@
   },
   {
     "name": "Bharat Petroleum",
-    "latitude": 30.833284,
-    "longitude": 76.653773,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Bharat Petroleum",
     "latitude": 31.377527,
     "longitude": 76.371352,
     "city": "",
@@ -25299,6 +25371,14 @@
     "name": "Indian Oil",
     "latitude": 31.684673,
     "longitude": 76.126977,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Indian Oil",
+    "latitude": 32.368224,
+    "longitude": 75.599596,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -29664,22 +29744,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Indian Oil",
-    "latitude": 12.900915,
-    "longitude": 77.487573,
-    "city": "Bangalore",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.988367,
-    "longitude": 78.227696,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Nayara",
     "latitude": 12.427796,
     "longitude": 78.226207,
@@ -30081,72 +30145,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 13.023835,
-    "longitude": 77.485285,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.908777,
-    "longitude": 77.538723,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
     "latitude": 12.503772,
     "longitude": 78.031238,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 12.906429,
-    "longitude": 77.632651,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.255971,
-    "longitude": 77.709603,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.265151,
-    "longitude": 77.718203,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Gail Cng",
-    "latitude": 12.921416,
-    "longitude": 77.494366,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Gail Cng",
-    "latitude": 12.907666,
-    "longitude": 77.47547,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 13.058027,
-    "longitude": 77.551556,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -30875,6 +30875,14 @@
     "name": "Vaishnavi Fuels",
     "latitude": 15.507127,
     "longitude": 76.265896,
+    "city": "",
+    "state": "Karnataka",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Sriram Petrol Pump Bahe",
+    "latitude": 17.106951,
+    "longitude": 74.271347,
     "city": "",
     "state": "Karnataka",
     "source": "all_india_fuel"
@@ -34347,6 +34355,14 @@
     "name": "Sree Agencies",
     "latitude": 10.85577,
     "longitude": 76.520082,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Bharat Petroleum-Sakti Auto Fuel",
+    "latitude": 10.699818,
+    "longitude": 76.75009,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -48337,14 +48353,6 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 32.368224,
-    "longitude": 75.599596,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
     "latitude": 26.271426,
     "longitude": 72.976866,
     "city": "",
@@ -53416,14 +53424,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Nayara",
-    "latitude": 13.332608,
-    "longitude": 79.40566,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Bharat Petroleum",
     "latitude": 8.941311,
     "longitude": 78.083142,
@@ -54308,14 +54308,6 @@
     "latitude": 10.455488,
     "longitude": 78.116894,
     "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Bharat Petroleum",
-    "latitude": 13.118484,
-    "longitude": 80.14989,
-    "city": "Chennai",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
   },
@@ -55451,30 +55443,6 @@
     "name": "Indian Oil",
     "latitude": 12.231055,
     "longitude": 79.415834,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 13.004124,
-    "longitude": 79.130323,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil",
-    "latitude": 12.90771,
-    "longitude": 79.131609,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Shell Petrol Bunk",
-    "latitude": 13.122958,
-    "longitude": 80.109622,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
