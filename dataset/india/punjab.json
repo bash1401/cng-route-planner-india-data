@@ -6,7 +6,7 @@
     "longitude": 74.381466,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-953cb276",
@@ -15,7 +15,7 @@
     "longitude": 74.151259,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-ee6bd54e",
@@ -42,7 +42,7 @@
     "longitude": 74.229245,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-117c1c98",
@@ -72,46 +72,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3136c75a",
-    "name": "Bharat Petroleum",
-    "latitude": 30.750152,
-    "longitude": 76.640623,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-94d1ad7b",
     "name": "Bharat Petroleum",
     "latitude": 30.831887,
     "longitude": 76.579998,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1e402c0f",
-    "name": "Bharat Petroleum",
-    "latitude": 30.834118,
-    "longitude": 76.634936,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3bfc1a39",
-    "name": "Bharat Petroleum",
-    "latitude": 30.063034,
-    "longitude": 76.879961,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5442302b",
-    "name": "Bharat Petroleum",
-    "latitude": 30.74498,
-    "longitude": 76.903405,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -144,19 +108,28 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-96a92cea",
+    "id": "cng-45700324",
     "name": "Bharat Petroleum",
-    "latitude": 30.047349,
-    "longitude": 76.881213,
+    "latitude": 29.643507,
+    "longitude": 75.150474,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-ea242ed8",
+    "id": "cng-2883c9fa",
     "name": "Bharat Petroleum",
-    "latitude": 30.833675,
-    "longitude": 76.654108,
+    "latitude": 29.571179,
+    "longitude": 75.07418,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0e593626",
+    "name": "Bharat Petroleum",
+    "latitude": 29.674893,
+    "longitude": 75.196749,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -220,6 +193,33 @@
     "name": "Bharat Petroleum",
     "latitude": 31.673758,
     "longitude": 76.118436,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-cd2eab6f",
+    "name": "Bharat Petroleum",
+    "latitude": 31.87749,
+    "longitude": 76.225084,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-16feaaa2",
+    "name": "Bharat Petroleum",
+    "latitude": 31.832135,
+    "longitude": 76.208675,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f9bc16ff",
+    "name": "Bharat Petroleum",
+    "latitude": 31.957329,
+    "longitude": 76.200989,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -303,7 +303,7 @@
     "longitude": 74.088711,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-8a50dbe1",
@@ -312,16 +312,7 @@
     "longitude": 74.379694,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3c072dd0",
-    "name": "Essar",
-    "latitude": 30.833272,
-    "longitude": 76.678426,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-0ff6289b",
@@ -330,7 +321,7 @@
     "longitude": 74.065218,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c3fc25bb",
@@ -348,7 +339,7 @@
     "longitude": 74.122551,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-fc9a85f5",
@@ -594,15 +585,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-089c184e",
-    "name": "Indian Oil",
-    "latitude": 30.743796,
-    "longitude": 76.657775,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-27983d5a",
     "name": "Indian Oil",
     "latitude": 30.688834,
@@ -616,15 +598,6 @@
     "name": "Indian Oil",
     "latitude": 30.251831,
     "longitude": 76.85379,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-843a2913",
-    "name": "Indian Oil",
-    "latitude": 30.751956,
-    "longitude": 76.905073,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -679,6 +652,24 @@
     "name": "Indian Oil",
     "latitude": 29.850846,
     "longitude": 75.179646,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-10ec89b4",
+    "name": "Indian Oil",
+    "latitude": 29.638583,
+    "longitude": 75.144881,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-305306ba",
+    "name": "Indian Oil",
+    "latitude": 29.562378,
+    "longitude": 75.024263,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -796,6 +787,15 @@
     "name": "Indian Oil",
     "latitude": 31.552916,
     "longitude": 76.900671,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-ab841a6d",
+    "name": "Indian Oil",
+    "latitude": 31.842776,
+    "longitude": 76.512714,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -999,6 +999,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-47c7a983",
+    "name": "Indian Oil",
+    "latitude": 32.10449,
+    "longitude": 76.5495,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-41719922",
     "name": "Indian Oil",
     "latitude": 32.216766,
@@ -1030,6 +1039,15 @@
     "name": "Indian Oil",
     "latitude": 31.775342,
     "longitude": 76.221486,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-81f16a6f",
+    "name": "Indian Oil",
+    "latitude": 32.114537,
+    "longitude": 76.281875,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -1125,15 +1143,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-96d51bd7",
-    "name": "Indian Oil Corporation",
-    "latitude": 30.071423,
-    "longitude": 76.876653,
-    "city": "",
-    "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-5a21cc11",
     "name": "Indian Oil Corporation",
     "latitude": 31.514922,
@@ -1152,19 +1161,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-5d9eefbd",
+    "id": "cng-5116343b",
     "name": "Indian Oil Corporation Limited",
-    "latitude": 30.363595,
-    "longitude": 75.856126,
+    "latitude": 32.102599,
+    "longitude": 76.5341,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-4a220750",
+    "id": "cng-ebd98e40",
     "name": "Indian Oil Corporation Limited",
-    "latitude": 30.352375,
-    "longitude": 75.85462,
+    "latitude": 32.13909,
+    "longitude": 76.414171,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -1221,7 +1230,7 @@
     "longitude": 74.352403,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-062ea721",
@@ -1275,7 +1284,7 @@
     "longitude": 74.510426,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-e6d1812b",
@@ -1320,7 +1329,7 @@
     "longitude": 74.528816,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-b74d4ed3",
@@ -1336,6 +1345,15 @@
     "name": "Roshni Cng",
     "latitude": 31.8902,
     "longitude": 74.238466,
+    "city": "",
+    "state": "Punjab",
+    "source": "osm_allstations"
+  },
+  {
+    "id": "cng-51a3c4ea",
+    "name": "Sainath Filling Station",
+    "latitude": 31.828952,
+    "longitude": 76.206133,
     "city": "",
     "state": "Punjab",
     "source": "all_india_fuel"
@@ -1365,7 +1383,7 @@
     "longitude": 74.533693,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-02722393",
@@ -1374,7 +1392,7 @@
     "longitude": 74.210053,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-12c89475",
@@ -1383,7 +1401,7 @@
     "longitude": 74.423003,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-ae419f65",
@@ -1401,7 +1419,7 @@
     "longitude": 74.124695,
     "city": "",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-649605be",
@@ -1932,7 +1950,7 @@
     "longitude": 74.193742,
     "city": "Asghar Colony",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-6879886c",
@@ -2283,7 +2301,7 @@
     "longitude": 75.962664,
     "city": "Gharachon",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-86f783e9",
@@ -2292,7 +2310,7 @@
     "longitude": 75.966568,
     "city": "Gharachon",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-09191c1f",
@@ -2301,7 +2319,7 @@
     "longitude": 74.181501,
     "city": "Gujranwala",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-7c5ac88b",
@@ -2310,7 +2328,7 @@
     "longitude": 74.182685,
     "city": "Gujranwala",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-70403d04",
@@ -2319,7 +2337,7 @@
     "longitude": 74.185669,
     "city": "Gujranwala",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-ae5236d5",
@@ -2328,7 +2346,7 @@
     "longitude": 74.180238,
     "city": "Gujranwala",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-80e7fa17",
@@ -2661,7 +2679,7 @@
     "longitude": 74.26706,
     "city": "Kala Shah Kaku",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-65101e45",
@@ -2670,7 +2688,7 @@
     "longitude": 74.27556,
     "city": "Kala Shah Kaku",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-2d058b0b",
@@ -2679,7 +2697,7 @@
     "longitude": 74.263063,
     "city": "Kala Shah Kaku",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-b11177c0",
@@ -2688,7 +2706,7 @@
     "longitude": 74.271945,
     "city": "Kala Shah Kaku",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-770301bb",
@@ -2697,7 +2715,7 @@
     "longitude": 74.270768,
     "city": "Kala Shah Kaku",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-3e94c745",
@@ -2706,7 +2724,7 @@
     "longitude": 74.269813,
     "city": "Kala Shah Kaku",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-41d48b52",
@@ -2715,7 +2733,7 @@
     "longitude": 74.223562,
     "city": "Kamoki",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-22026cc9",
@@ -2724,7 +2742,7 @@
     "longitude": 74.224011,
     "city": "Kamoki",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-10595248",
@@ -2733,7 +2751,7 @@
     "longitude": 74.220294,
     "city": "Kamoki",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-cd8c8fed",
@@ -2742,7 +2760,7 @@
     "longitude": 74.22688,
     "city": "Kamoki",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-d7b2cefb",
@@ -2751,259 +2769,7 @@
     "longitude": 74.225928,
     "city": "Kamoki",
     "state": "Punjab",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-cd2eab6f",
-    "name": "Bharat Petroleum",
-    "latitude": 31.87749,
-    "longitude": 76.225084,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-16feaaa2",
-    "name": "Bharat Petroleum",
-    "latitude": 31.832135,
-    "longitude": 76.208675,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f9bc16ff",
-    "name": "Bharat Petroleum",
-    "latitude": 31.957329,
-    "longitude": 76.200989,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0152953e",
-    "name": "Bharat Petroleum",
-    "latitude": 31.825595,
-    "longitude": 76.484295,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c74c034b",
-    "name": "Bharat Petroleum Corporation Limited",
-    "latitude": 32.084415,
-    "longitude": 76.520158,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-74fbcaa2",
-    "name": "Bharath Petroleum",
-    "latitude": 32.034755,
-    "longitude": 76.496064,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d4bcb104",
-    "name": "Cng Station",
-    "latitude": 32.05781,
-    "longitude": 76.631214,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-88e0c8d0",
-    "name": "Cng Station",
-    "latitude": 32.084319,
-    "longitude": 76.508651,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fb51cae9",
-    "name": "Cng Station",
-    "latitude": 32.02052,
-    "longitude": 76.232881,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b970e81b",
-    "name": "Cng Station",
-    "latitude": 31.89805,
-    "longitude": 76.481168,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6e9032cd",
-    "name": "Cng Station",
-    "latitude": 32.055121,
-    "longitude": 76.502633,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9ec83e55",
-    "name": "H P",
-    "latitude": 31.936438,
-    "longitude": 76.456549,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e95347e6",
-    "name": "H P",
-    "latitude": 31.825111,
-    "longitude": 76.489628,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7729f573",
-    "name": "H P",
-    "latitude": 31.999217,
-    "longitude": 76.310388,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-40fed761",
-    "name": "Hindustan Petroleum Corporation Limited",
-    "latitude": 32.096439,
-    "longitude": 76.530848,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6a553468",
-    "name": "Hindustan Petroleum Corporation Limited",
-    "latitude": 32.0422,
-    "longitude": 76.568609,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-60f0575c",
-    "name": "Hp",
-    "latitude": 31.849417,
-    "longitude": 76.200161,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0a7d2122",
-    "name": "Hp",
-    "latitude": 32.017823,
-    "longitude": 76.228799,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-73231238",
-    "name": "Hp",
-    "latitude": 31.873178,
-    "longitude": 76.302518,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ab841a6d",
-    "name": "Indian Oil",
-    "latitude": 31.842776,
-    "longitude": 76.512714,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-47c7a983",
-    "name": "Indian Oil",
-    "latitude": 32.10449,
-    "longitude": 76.5495,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-81f16a6f",
-    "name": "Indian Oil",
-    "latitude": 32.114537,
-    "longitude": 76.281875,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5116343b",
-    "name": "Indian Oil Corporation Limited",
-    "latitude": 32.102599,
-    "longitude": 76.5341,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ebd98e40",
-    "name": "Indian Oil Corporation Limited",
-    "latitude": 32.13909,
-    "longitude": 76.414171,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bbaf354c",
-    "name": "Kangra Hp Centre",
-    "latitude": 32.124038,
-    "longitude": 76.296321,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c048160c",
-    "name": "Nayara",
-    "latitude": 32.085864,
-    "longitude": 76.584909,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fa02e4b5",
-    "name": "Parmar Filling Station",
-    "latitude": 31.887612,
-    "longitude": 76.224228,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-51a3c4ea",
-    "name": "Sainath Filling Station",
-    "latitude": 31.828952,
-    "longitude": 76.206133,
-    "city": "Kangra",
-    "state": "Punjab",
-    "source": "cgd_inferred"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-eb458028",
@@ -3051,13 +2817,85 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-3bfc1a39",
+    "name": "Bharat Petroleum",
+    "latitude": 30.063034,
+    "longitude": 76.879961,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-96a92cea",
+    "name": "Bharat Petroleum",
+    "latitude": 30.047349,
+    "longitude": 76.881213,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-131cc7d5",
+    "name": "Cng Station",
+    "latitude": 29.974086,
+    "longitude": 76.871797,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6d728235",
+    "name": "Hindustan Petroleum",
+    "latitude": 30.025011,
+    "longitude": 76.884754,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1c779f8b",
+    "name": "Hindustan Petroleum",
+    "latitude": 30.015524,
+    "longitude": 76.887606,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-96d51bd7",
+    "name": "Indian Oil Corporation",
+    "latitude": 30.071423,
+    "longitude": 76.876653,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-905d70ee",
+    "name": "Petrol Pump",
+    "latitude": 29.969169,
+    "longitude": 76.835427,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d5c2c491",
+    "name": "Petrol Pump",
+    "latitude": 29.972263,
+    "longitude": 76.836774,
+    "city": "Kurukshetra",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-31be2dd1",
     "name": "Askari Cng Station",
     "latitude": 31.458805,
     "longitude": 74.329044,
     "city": "Lahore",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-f8f69f2b",
@@ -3066,7 +2904,7 @@
     "longitude": 74.235558,
     "city": "Lahore",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-b7e5d161",
@@ -3075,7 +2913,7 @@
     "longitude": 74.304574,
     "city": "Lahore",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-ce1b6409",
@@ -3084,7 +2922,7 @@
     "longitude": 74.302398,
     "city": "Lahore",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-6e665425",
@@ -3708,6 +3546,123 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-3136c75a",
+    "name": "Bharat Petroleum",
+    "latitude": 30.750152,
+    "longitude": 76.640623,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1e402c0f",
+    "name": "Bharat Petroleum",
+    "latitude": 30.834118,
+    "longitude": 76.634936,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ea242ed8",
+    "name": "Bharat Petroleum",
+    "latitude": 30.833675,
+    "longitude": 76.654108,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c1eea09a",
+    "name": "Cng Station",
+    "latitude": 30.853478,
+    "longitude": 76.884524,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-474d05de",
+    "name": "Cng Station",
+    "latitude": 30.872076,
+    "longitude": 76.849853,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fa99b776",
+    "name": "Cng Station",
+    "latitude": 30.879997,
+    "longitude": 76.842354,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b2773d6f",
+    "name": "Cng Station",
+    "latitude": 30.876721,
+    "longitude": 76.84458,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4dd9ff5e",
+    "name": "Cng Station",
+    "latitude": 30.738182,
+    "longitude": 76.675205,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3aa3504f",
+    "name": "Cng Station",
+    "latitude": 30.834235,
+    "longitude": 76.638216,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3c072dd0",
+    "name": "Essar",
+    "latitude": 30.833272,
+    "longitude": 76.678426,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1e356844",
+    "name": "Hindustan Petroleum",
+    "latitude": 30.795117,
+    "longitude": 76.604488,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-26ece31a",
+    "name": "Hp",
+    "latitude": 30.773315,
+    "longitude": 76.621664,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-089c184e",
+    "name": "Indian Oil",
+    "latitude": 30.743796,
+    "longitude": 76.657775,
+    "city": "Mohali/Rupnagar",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-8e4fb561",
     "name": "Essar",
     "latitude": 30.514875,
@@ -3795,7 +3750,7 @@
     "longitude": 74.251603,
     "city": "Muridke",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-716c084c",
@@ -3804,7 +3759,7 @@
     "longitude": 74.260507,
     "city": "Muridke",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-3ebb46fb",
@@ -3813,7 +3768,7 @@
     "longitude": 74.261798,
     "city": "Muridke",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-06724578",
@@ -3822,7 +3777,7 @@
     "longitude": 74.260132,
     "city": "Muridke",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-01aabe68",
@@ -3831,7 +3786,7 @@
     "longitude": 74.258451,
     "city": "Muridke",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c5ef19b7",
@@ -3857,6 +3812,42 @@
     "latitude": 32.09284,
     "longitude": 76.576782,
     "city": "Palampur",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-5442302b",
+    "name": "Bharat Petroleum",
+    "latitude": 30.74498,
+    "longitude": 76.903405,
+    "city": "Panchkula",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f46aeb03",
+    "name": "Cng Station",
+    "latitude": 30.781991,
+    "longitude": 76.911148,
+    "city": "Panchkula",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fbf8f381",
+    "name": "Hp",
+    "latitude": 30.754638,
+    "longitude": 76.905308,
+    "city": "Panchkula",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-843a2913",
+    "name": "Indian Oil",
+    "latitude": 30.751956,
+    "longitude": 76.905073,
+    "city": "Panchkula",
     "state": "Punjab",
     "source": "cgd_inferred"
   },
@@ -4050,6 +4041,24 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-1cb582e7",
+    "name": "Cng Station",
+    "latitude": 30.383043,
+    "longitude": 75.873012,
+    "city": "Sangrur",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-656cc5a2",
+    "name": "Cng Station",
+    "latitude": 30.213892,
+    "longitude": 75.862134,
+    "city": "Sangrur",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-8e827963",
     "name": "Indian Oil",
     "latitude": 30.262665,
@@ -4059,20 +4068,47 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-078ccb2d",
-    "name": "Chaudhary Filling Station",
-    "latitude": 29.673601,
-    "longitude": 75.23796,
-    "city": "Sardulgarh",
+    "id": "cng-5d9eefbd",
+    "name": "Indian Oil Corporation Limited",
+    "latitude": 30.363595,
+    "longitude": 75.856126,
+    "city": "Sangrur",
     "state": "Punjab",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-e27376ac",
-    "name": "Indian Oil",
-    "latitude": 29.695156,
-    "longitude": 75.238875,
-    "city": "Sardulgarh",
+    "id": "cng-4a220750",
+    "name": "Indian Oil Corporation Limited",
+    "latitude": 30.352375,
+    "longitude": 75.85462,
+    "city": "Sangrur",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8742fc90",
+    "name": "Petrol Pump",
+    "latitude": 30.327758,
+    "longitude": 75.844514,
+    "city": "Sangrur",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-72cf26b8",
+    "name": "Petrol Pump",
+    "latitude": 30.330782,
+    "longitude": 75.845634,
+    "city": "Sangrur",
+    "state": "Punjab",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8d8de2c1",
+    "name": "Petrol Pump",
+    "latitude": 30.302792,
+    "longitude": 75.835218,
+    "city": "Sangrur",
     "state": "Punjab",
     "source": "cgd_inferred"
   },
@@ -4086,13 +4122,22 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-e27376ac",
+    "name": "Indian Oil",
+    "latitude": 29.695156,
+    "longitude": 75.238875,
+    "city": "Sardulgarh",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-ac59baf8",
     "name": "Nayara",
     "latitude": 29.677211,
     "longitude": 75.238825,
     "city": "Sardulgarh",
     "state": "Punjab",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-5e1bfc3c",
@@ -4101,7 +4146,7 @@
     "longitude": 74.290478,
     "city": "Shahdara",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c729f63e",
@@ -4110,7 +4155,7 @@
     "longitude": 74.273106,
     "city": "Shahdara",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-4cdfcd13",
@@ -4119,7 +4164,7 @@
     "longitude": 74.282856,
     "city": "Shahdara",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-5423c253",
@@ -4128,7 +4173,7 @@
     "longitude": 74.246662,
     "city": "Shahdara",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-a3398025",
@@ -4137,7 +4182,7 @@
     "longitude": 73.998666,
     "city": "Sheikhupura",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-29ea654b",
@@ -4146,7 +4191,7 @@
     "longitude": 74.009181,
     "city": "Sheikhupura",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-e43791ec",
@@ -4155,7 +4200,7 @@
     "longitude": 74.00164,
     "city": "Sheikhupura",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-a7458141",
@@ -4164,7 +4209,7 @@
     "longitude": 74.006958,
     "city": "Sheikhupura",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-9e15efab",
@@ -4173,7 +4218,7 @@
     "longitude": 73.997501,
     "city": "Sheikhupura",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-26101335",
@@ -4182,8 +4227,7 @@
     "longitude": 76.348328,
     "city": "Sher Majra",
     "state": "Punjab",
-    "source": "osm",
-    "address": "Sher Majra, Punjab"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-423b0a5a",
@@ -4192,7 +4236,7 @@
     "longitude": 74.546065,
     "city": "Sialkot",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-f0ea6b7b",
@@ -4201,7 +4245,7 @@
     "longitude": 74.464051,
     "city": "Sialkot",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-2be195b9",
@@ -4210,7 +4254,7 @@
     "longitude": 74.550614,
     "city": "Sialkot",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-6daa2e4a",
@@ -4219,7 +4263,7 @@
     "longitude": 74.461586,
     "city": "Sialkot",
     "state": "Punjab",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-720c5a15",
@@ -4229,69 +4273,6 @@
     "city": "Singo",
     "state": "Punjab",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-45700324",
-    "name": "Bharat Petroleum",
-    "latitude": 29.643507,
-    "longitude": 75.150474,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2883c9fa",
-    "name": "Bharat Petroleum",
-    "latitude": 29.571179,
-    "longitude": 75.07418,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0e593626",
-    "name": "Bharat Petroleum",
-    "latitude": 29.674893,
-    "longitude": 75.196749,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-669e261f",
-    "name": "Hp",
-    "latitude": 29.605395,
-    "longitude": 75.106852,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-06e8e5fb",
-    "name": "Hp",
-    "latitude": 29.672258,
-    "longitude": 75.185509,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-10ec89b4",
-    "name": "Indian Oil",
-    "latitude": 29.638583,
-    "longitude": 75.144881,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-305306ba",
-    "name": "Indian Oil",
-    "latitude": 29.562378,
-    "longitude": 75.024263,
-    "city": "Sirsa",
-    "state": "Punjab",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-fcc6b755",

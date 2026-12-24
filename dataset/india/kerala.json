@@ -1,14 +1,5 @@
 [
   {
-    "id": "cng-088b129b",
-    "name": "Aishwarya Petrol Bunk",
-    "latitude": 12.32386,
-    "longitude": 76.613008,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-7d28c81b",
     "name": "Al Rasheed Fuels",
     "latitude": 8.620527,
@@ -69,17 +60,7 @@
     "longitude": 76.294488,
     "city": "",
     "state": "Kerala",
-    "source": "osm",
-    "address": "Kerala"
-  },
-  {
-    "id": "cng-3b1b0b7d",
-    "name": "Bharat Gas Warehouse",
-    "latitude": 10.025821,
-    "longitude": 76.349919,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c1bceb30",
@@ -451,46 +432,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-21d92cec",
-    "name": "Bharat Petroleum",
-    "latitude": 12.427904,
-    "longitude": 76.69639,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fb98a339",
-    "name": "Bharat Petroleum",
-    "latitude": 12.353939,
-    "longitude": 76.612617,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-c72b307b",
     "name": "Bharat Petroleum",
     "latitude": 12.415035,
     "longitude": 77.040634,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c28e2516",
-    "name": "Bharat Petroleum",
-    "latitude": 12.390541,
-    "longitude": 76.590479,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-830c8fd1",
-    "name": "Bharat Petroleum",
-    "latitude": 12.366424,
-    "longitude": 76.662189,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -505,37 +450,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-5f67c956",
-    "name": "Bharat Petroleum",
-    "latitude": 12.322516,
-    "longitude": 76.672889,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-a5f53abb",
     "name": "Bharat Petroleum",
     "latitude": 12.088412,
     "longitude": 76.367093,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9100a92c",
-    "name": "Bharat Petroleum",
-    "latitude": 12.446549,
-    "longitude": 76.589466,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4400a5ad",
-    "name": "Bharat Petroleum",
-    "latitude": 12.412854,
-    "longitude": 76.579584,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -554,24 +472,6 @@
     "name": "Bharat Petroleum",
     "latitude": 12.333715,
     "longitude": 76.86854,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7952fc4d",
-    "name": "Bharat Petroleum",
-    "latitude": 12.334478,
-    "longitude": 76.593663,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-18998d4d",
-    "name": "Bharat Petroleum",
-    "latitude": 12.348424,
-    "longitude": 76.579823,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -599,15 +499,6 @@
     "name": "Bharat Petroleum",
     "latitude": 12.335736,
     "longitude": 76.455966,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-15ae7843",
-    "name": "Bharat Petroleum",
-    "latitude": 12.350299,
-    "longitude": 76.638933,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -649,6 +540,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-869173ca",
+    "name": "Bharat Petroleum",
+    "latitude": 11.215732,
+    "longitude": 75.79725,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-d9a051dc",
     "name": "Bharat Petroleum",
     "latitude": 8.978274,
@@ -676,10 +576,28 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-2e1b26d6",
+    "id": "cng-9058c254",
     "name": "Bharat Petroleum",
-    "latitude": 9.944884,
-    "longitude": 76.372193,
+    "latitude": 11.051961,
+    "longitude": 76.99244,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-7b5172ea",
+    "name": "Bharat Petroleum",
+    "latitude": 11.031432,
+    "longitude": 76.976259,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-d4743441",
+    "name": "Bharat Petroleum",
+    "latitude": 11.264207,
+    "longitude": 75.889241,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -775,15 +693,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-f795921a",
-    "name": "Bharat Petroleum",
-    "latitude": 9.706976,
-    "longitude": 76.539104,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-83948bb6",
     "name": "Bharat Petroleum",
     "latitude": 9.756475,
@@ -820,6 +729,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-cce95c95",
+    "name": "Bharat Petroleum",
+    "latitude": 11.081433,
+    "longitude": 76.940943,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-ef378e94",
     "name": "Bharat Petroleum",
     "latitude": 11.595639,
@@ -838,10 +756,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-6f001e75",
+    "id": "cng-06f07394",
     "name": "Bharat Petroleum",
-    "latitude": 10.035531,
-    "longitude": 76.314341,
+    "latitude": 11.021974,
+    "longitude": 76.914791,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -860,6 +778,15 @@
     "name": "Bharat Petroleum",
     "latitude": 9.907317,
     "longitude": 76.730836,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-838ab6e4",
+    "name": "Bharat Petroleum",
+    "latitude": 11.002506,
+    "longitude": 77.040717,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -937,6 +864,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-49aa848f",
+    "name": "Bharat Petroleum",
+    "latitude": 11.328094,
+    "longitude": 75.886311,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-5dfcac04",
     "name": "Bharat Petroleum",
     "latitude": 9.385442,
@@ -1000,10 +936,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-0bfe1729",
+    "name": "Bharat Petroleum",
+    "latitude": 11.318162,
+    "longitude": 75.943599,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-7986d784",
     "name": "Bharat Petroleum",
     "latitude": 9.773831,
     "longitude": 76.762284,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f9f32c2b",
+    "name": "Bharat Petroleum",
+    "latitude": 11.327766,
+    "longitude": 75.986941,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1081,28 +1035,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-8acbf82e",
-    "name": "Bharat Petroleum",
-    "latitude": 9.937054,
-    "longitude": 76.261263,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-275b8db8",
     "name": "Bharat Petroleum",
     "latitude": 10.347013,
     "longitude": 76.213191,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2d3f6c5a",
-    "name": "Bharat Petroleum",
-    "latitude": 9.575324,
-    "longitude": 76.519648,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1162,10 +1098,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-a33b052a",
+    "name": "Bharat Petroleum",
+    "latitude": 10.974086,
+    "longitude": 77.039949,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-5fa98b6e",
     "name": "Bharat Petroleum",
     "latitude": 8.756572,
     "longitude": 77.397352,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f63c0c18",
+    "name": "Bharat Petroleum",
+    "latitude": 11.011671,
+    "longitude": 76.942998,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1180,15 +1134,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-0cba70e5",
-    "name": "Bharat Petroleum",
-    "latitude": 10.773341,
-    "longitude": 76.65934,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-ea23928a",
     "name": "Bharat Petroleum",
     "latitude": 10.155504,
@@ -1198,10 +1143,37 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-39c2c531",
+    "name": "Bharat Petroleum",
+    "latitude": 11.061054,
+    "longitude": 77.389045,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-0c54cb1e",
     "name": "Bharat Petroleum",
     "latitude": 11.047164,
     "longitude": 77.390881,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-dfbe4542",
+    "name": "Bharat Petroleum",
+    "latitude": 11.081558,
+    "longitude": 77.367005,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-30dc54b0",
+    "name": "Bharat Petroleum",
+    "latitude": 10.997085,
+    "longitude": 76.947831,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1333,15 +1305,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-06d69dcb",
-    "name": "Bharat Petroleum",
-    "latitude": 10.788685,
-    "longitude": 76.594939,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-54378274",
     "name": "Bharat Petroleum",
     "latitude": 10.776243,
@@ -1396,10 +1359,37 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-b311371f",
+    "name": "Bharat Petroleum",
+    "latitude": 10.964804,
+    "longitude": 76.970412,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-9930140c",
+    "name": "Bharat Petroleum",
+    "latitude": 10.971713,
+    "longitude": 76.958123,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-0c23ac22",
     "name": "Bharat Petroleum",
     "latitude": 10.962084,
     "longitude": 76.817298,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-14c62b79",
+    "name": "Bharat Petroleum",
+    "latitude": 10.965631,
+    "longitude": 76.984086,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1441,6 +1431,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-dde960c1",
+    "name": "Bharat Petroleum",
+    "latitude": 11.043177,
+    "longitude": 77.044382,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-67f9e5b1",
     "name": "Bharat Petroleum",
     "latitude": 11.1242,
@@ -1468,6 +1467,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-2991f61a",
+    "name": "Bharat Petroleum",
+    "latitude": 10.998581,
+    "longitude": 76.984011,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-58006e74",
     "name": "Bharat Petroleum",
     "latitude": 11.243612,
@@ -1481,6 +1489,33 @@
     "name": "Bharat Petroleum",
     "latitude": 11.294708,
     "longitude": 76.93963,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0ac5d285",
+    "name": "Bharat Petroleum",
+    "latitude": 11.020707,
+    "longitude": 76.952931,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f80c6f54",
+    "name": "Bharat Petroleum",
+    "latitude": 11.043836,
+    "longitude": 76.984844,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-6babe6af",
+    "name": "Bharat Petroleum",
+    "latitude": 11.03284,
+    "longitude": 76.951097,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1549,10 +1584,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-5fe1b87b",
+    "id": "cng-4e926a71",
     "name": "Bharat Petroleum",
-    "latitude": 9.592987,
-    "longitude": 76.522195,
+    "latitude": 10.95455,
+    "longitude": 76.929665,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1589,6 +1624,24 @@
     "name": "Bharat Petroleum",
     "latitude": 10.635335,
     "longitude": 76.081111,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f1489ead",
+    "name": "Bharat Petroleum",
+    "latitude": 11.108769,
+    "longitude": 77.343451,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-449006e5",
+    "name": "Bharat Petroleum",
+    "latitude": 11.117043,
+    "longitude": 77.334337,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1648,15 +1701,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-94ed1b0d",
-    "name": "Bharat Petroleum",
-    "latitude": 9.967598,
-    "longitude": 76.30405,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-e6db3ecc",
     "name": "Bharat Petroleum",
     "latitude": 9.741747,
@@ -1666,19 +1710,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-7fb3a546",
+    "id": "cng-68a8d4cf",
     "name": "Bharat Petroleum",
-    "latitude": 11.117575,
-    "longitude": 76.166988,
+    "latitude": 9.658131,
+    "longitude": 76.720809,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-68a8d4cf",
+    "id": "cng-c534f910",
     "name": "Bharat Petroleum",
-    "latitude": 9.658131,
-    "longitude": 76.720809,
+    "latitude": 11.316842,
+    "longitude": 75.997444,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1720,15 +1764,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-d27d4380",
-    "name": "Bharat Petroleum",
-    "latitude": 10.797581,
-    "longitude": 76.639138,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-e412fdea",
     "name": "Bharat Petroleum",
     "latitude": 11.554252,
@@ -1765,19 +1800,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-257fa3ea",
+    "id": "cng-975f3cd6",
     "name": "Bharat Petroleum",
-    "latitude": 9.562154,
-    "longitude": 76.57556,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-988d5d7f",
-    "name": "Bharat Petroleum",
-    "latitude": 9.952119,
-    "longitude": 76.257495,
+    "latitude": 11.270734,
+    "longitude": 75.777627,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1792,19 +1818,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-01cea948",
+    "id": "cng-1efa187f",
     "name": "Bharat Petroleum",
-    "latitude": 9.660085,
-    "longitude": 76.717632,
+    "latitude": 11.251634,
+    "longitude": 75.77655,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-1f99032a",
+    "id": "cng-01cea948",
     "name": "Bharat Petroleum",
-    "latitude": 10.014662,
-    "longitude": 76.334971,
+    "latitude": 9.660085,
+    "longitude": 76.717632,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -1963,15 +1989,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-473d5a26",
-    "name": "Bharat Petroleum",
-    "latitude": 10.770743,
-    "longitude": 76.632544,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-16a60844",
     "name": "Bharat Petroleum",
     "latitude": 11.269142,
@@ -1985,15 +2002,6 @@
     "name": "Bharat Petroleum",
     "latitude": 9.563575,
     "longitude": 76.813222,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9b806a26",
-    "name": "Bharat Petroleum",
-    "latitude": 9.946317,
-    "longitude": 76.348594,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2026,55 +2034,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3cf19802",
-    "name": "Bharat Petroleum",
-    "latitude": 10.092073,
-    "longitude": 76.361248,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b29bfecc",
-    "name": "Bharat Petroleum",
-    "latitude": 9.584794,
-    "longitude": 76.521642,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-bce47837",
     "name": "Bharat Petroleum",
     "latitude": 8.919413,
     "longitude": 76.767849,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7290c5f1",
-    "name": "Bharat Petroleum",
-    "latitude": 9.593208,
-    "longitude": 76.464757,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-5e12ac19",
-    "name": "Bharat Petroleum",
-    "latitude": 11.091485,
-    "longitude": 76.065949,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b02d5f3a",
-    "name": "Bharat Petroleum",
-    "latitude": 9.661322,
-    "longitude": 76.50673,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2125,10 +2088,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-33d915bb",
+    "id": "cng-50f7f369",
     "name": "Bharat Petroleum",
-    "latitude": 9.99813,
-    "longitude": 76.423389,
+    "latitude": 11.005509,
+    "longitude": 76.975614,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2152,28 +2115,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-011cbe64",
-    "name": "Bharat Petroleum",
-    "latitude": 9.971077,
-    "longitude": 76.298599,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-7c209b38",
     "name": "Bharat Petroleum",
     "latitude": 9.178128,
     "longitude": 76.543778,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7f413c30",
-    "name": "Bharat Petroleum",
-    "latitude": 10.031404,
-    "longitude": 76.336338,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2350,15 +2295,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-e677c630",
-    "name": "Bharat Petroleum Petrol Pump",
-    "latitude": 10.025735,
-    "longitude": 76.338086,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-7dec4324",
     "name": "Bharat Petroleum Petrol Pump,Remya Fuels",
     "latitude": 9.085654,
@@ -2377,10 +2313,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-4ae4a1f5",
+    "id": "cng-19b8046d",
     "name": "Bharat Petroleum Pump",
-    "latitude": 9.588432,
-    "longitude": 76.53516,
+    "latitude": 10.986997,
+    "longitude": 77.001301,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2458,15 +2394,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-261266d0",
-    "name": "Chalappuram Fuels - Indianoil Retail Outlet",
-    "latitude": 9.900402,
-    "longitude": 76.388342,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-07e33cb7",
     "name": "Cng Station",
     "latitude": 8.967246,
@@ -2503,15 +2430,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-b77fd73b",
-    "name": "Essar",
-    "latitude": 9.722153,
-    "longitude": 76.524242,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-bfbe6688",
     "name": "Essar",
     "latitude": 9.982599,
@@ -2525,15 +2443,6 @@
     "name": "Essar",
     "latitude": 10.074907,
     "longitude": 76.211603,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-4dff3a23",
-    "name": "Essar",
-    "latitude": 11.138491,
-    "longitude": 76.116593,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2593,15 +2502,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-0f8b9965",
-    "name": "Essar Petrol Station Musliarangadi",
-    "latitude": 11.129643,
-    "longitude": 76.005717,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-2c72112c",
     "name": "Essar Petroleum",
     "latitude": 10.534325,
@@ -2611,19 +2511,28 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-78ddd17a",
+    "id": "cng-b3e2d4e9",
     "name": "Essar Petroleum",
-    "latitude": 10.995023,
-    "longitude": 76.223909,
+    "latitude": 11.00661,
+    "longitude": 77.015025,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-0bba2150",
-    "name": "Essar-Petrol Station",
-    "latitude": 9.637589,
-    "longitude": 76.544059,
+    "id": "cng-710258a6",
+    "name": "Essar Petroleum",
+    "latitude": 10.970428,
+    "longitude": 76.95609,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-78ddd17a",
+    "name": "Essar Petroleum",
+    "latitude": 10.995023,
+    "longitude": 76.223909,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2647,19 +2556,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-f029795d",
-    "name": "Gas Station",
-    "latitude": 9.672296,
-    "longitude": 76.55879,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7109f93e",
-    "name": "Gasemart",
-    "latitude": 10.737907,
-    "longitude": 76.636012,
+    "id": "cng-5492654a",
+    "name": "Hindustan Petroleum Mangala Fuels",
+    "latitude": 11.269591,
+    "longitude": 75.842604,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -2687,6 +2587,15 @@
     "name": "Hypiq Fuels",
     "latitude": 11.423654,
     "longitude": 75.931239,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-1d1bfcb0",
+    "name": "Iindian Oil Petrol Station",
+    "latitude": 11.269303,
+    "longitude": 75.861096,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3106,33 +3015,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-d3dcdf69",
-    "name": "Indian Oil",
-    "latitude": 12.299309,
-    "longitude": 76.642985,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-39db2467",
-    "name": "Indian Oil",
-    "latitude": 12.293333,
-    "longitude": 76.645303,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-37fb2a86",
-    "name": "Indian Oil",
-    "latitude": 12.296437,
-    "longitude": 76.633582,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-4b667e3a",
     "name": "Indian Oil",
     "latitude": 12.199879,
@@ -3151,46 +3033,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-0975fe7b",
-    "name": "Indian Oil",
-    "latitude": 12.31842,
-    "longitude": 76.648779,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-49459462",
-    "name": "Indian Oil",
-    "latitude": 12.416623,
-    "longitude": 76.685163,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-87a0fb26",
-    "name": "Indian Oil",
-    "latitude": 12.332721,
-    "longitude": 76.632753,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-6046531d",
     "name": "Indian Oil",
     "latitude": 12.359813,
     "longitude": 76.535906,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-022f0c70",
-    "name": "Indian Oil",
-    "latitude": 12.345711,
-    "longitude": 76.57406,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3209,15 +3055,6 @@
     "name": "Indian Oil",
     "latitude": 12.323935,
     "longitude": 76.348514,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f797117a",
-    "name": "Indian Oil",
-    "latitude": 12.430753,
-    "longitude": 76.703038,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3250,28 +3087,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-6c29dba0",
-    "name": "Indian Oil",
-    "latitude": 12.390405,
-    "longitude": 76.592939,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-e371ca10",
     "name": "Indian Oil",
     "latitude": 12.498168,
     "longitude": 76.81557,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-46371d4a",
-    "name": "Indian Oil",
-    "latitude": 12.44173,
-    "longitude": 76.726813,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3295,73 +3114,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-baef8ba7",
-    "name": "Indian Oil",
-    "latitude": 12.2626,
-    "longitude": 76.60564,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-99958ce5",
-    "name": "Indian Oil",
-    "latitude": 12.312202,
-    "longitude": 76.63973,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-01744402",
-    "name": "Indian Oil",
-    "latitude": 12.395733,
-    "longitude": 76.582331,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-59041267",
-    "name": "Indian Oil",
-    "latitude": 12.216068,
-    "longitude": 76.662131,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-294dd99f",
-    "name": "Indian Oil",
-    "latitude": 12.183086,
-    "longitude": 76.669198,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-0ab67efd",
     "name": "Indian Oil",
     "latitude": 12.329156,
     "longitude": 76.369076,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-32494131",
-    "name": "Indian Oil",
-    "latitude": 12.363316,
-    "longitude": 76.6612,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8f5c46d8",
-    "name": "Indian Oil",
-    "latitude": 12.372182,
-    "longitude": 76.663594,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3412,15 +3168,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-6ffa9f44",
-    "name": "Indian Oil",
-    "latitude": 12.262111,
-    "longitude": 76.656476,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-cdd0c320",
     "name": "Indian Oil",
     "latitude": 11.317514,
@@ -3439,10 +3186,37 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-bc18a344",
+    "name": "Indian Oil",
+    "latitude": 11.067663,
+    "longitude": 77.09987,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-b17a244d",
     "name": "Indian Oil",
     "latitude": 11.21646,
     "longitude": 77.085086,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f2ee5564",
+    "name": "Indian Oil",
+    "latitude": 11.127386,
+    "longitude": 77.030332,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-accf3327",
+    "name": "Indian Oil",
+    "latitude": 11.039519,
+    "longitude": 76.980584,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3466,6 +3240,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-a1fb7488",
+    "name": "Indian Oil",
+    "latitude": 10.99543,
+    "longitude": 76.975786,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-78f3b542",
     "name": "Indian Oil",
     "latitude": 9.968745,
@@ -3484,10 +3267,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-d68eed64",
+    "id": "cng-507e2f80",
     "name": "Indian Oil",
-    "latitude": 9.937901,
-    "longitude": 76.31843,
+    "latitude": 11.00944,
+    "longitude": 76.944148,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3520,6 +3303,24 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-34476bd6",
+    "name": "Indian Oil",
+    "latitude": 11.06413,
+    "longitude": 77.037,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-bf561a2e",
+    "name": "Indian Oil",
+    "latitude": 11.07328,
+    "longitude": 77.016563,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-9fd8e801",
     "name": "Indian Oil",
     "latitude": 8.698698,
@@ -3542,24 +3343,6 @@
     "name": "Indian Oil",
     "latitude": 8.180392,
     "longitude": 77.417928,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1a2ae778",
-    "name": "Indian Oil",
-    "latitude": 9.933289,
-    "longitude": 76.385906,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-830ef7fb",
-    "name": "Indian Oil",
-    "latitude": 9.978955,
-    "longitude": 76.353022,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3596,24 +3379,6 @@
     "name": "Indian Oil",
     "latitude": 10.986472,
     "longitude": 76.107321,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-9faa396a",
-    "name": "Indian Oil",
-    "latitude": 9.935408,
-    "longitude": 76.257868,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-213fe79b",
-    "name": "Indian Oil",
-    "latitude": 9.946001,
-    "longitude": 76.254074,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3673,10 +3438,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-0d0bc5d0",
+    "name": "Indian Oil",
+    "latitude": 11.391309,
+    "longitude": 75.761867,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-7c6cb897",
     "name": "Indian Oil",
     "latitude": 8.231378,
     "longitude": 77.250989,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-874c08cb",
+    "name": "Indian Oil",
+    "latitude": 11.027993,
+    "longitude": 77.076201,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3745,10 +3528,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3960dd40",
+    "id": "cng-9187bb3d",
     "name": "Indian Oil",
-    "latitude": 9.952779,
-    "longitude": 76.338377,
+    "latitude": 11.112478,
+    "longitude": 77.030588,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3889,15 +3672,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-50c08a9f",
-    "name": "Indian Oil",
-    "latitude": 9.937509,
-    "longitude": 76.321303,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-3da8cf46",
     "name": "Indian Oil",
     "latitude": 9.428477,
@@ -3952,19 +3726,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-c4b3b05d",
+    "id": "cng-6e408c96",
     "name": "Indian Oil",
-    "latitude": 9.981526,
-    "longitude": 76.41408,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fe48deae",
-    "name": "Indian Oil",
-    "latitude": 9.989966,
-    "longitude": 76.400924,
+    "latitude": 11.261311,
+    "longitude": 75.793969,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -3974,15 +3739,6 @@
     "name": "Indian Oil",
     "latitude": 9.999717,
     "longitude": 76.632274,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-bcbf4fba",
-    "name": "Indian Oil",
-    "latitude": 10.086821,
-    "longitude": 76.382925,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4078,6 +3834,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-163a23f4",
+    "name": "Indian Oil",
+    "latitude": 11.308768,
+    "longitude": 75.910956,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-06c1a04d",
     "name": "Indian Oil",
     "latitude": 10.215576,
@@ -4141,15 +3906,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-4c63ee46",
-    "name": "Indian Oil",
-    "latitude": 9.704129,
-    "longitude": 76.543247,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-f0124848",
     "name": "Indian Oil",
     "latitude": 10.904417,
@@ -4168,24 +3924,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3f0c3414",
-    "name": "Indian Oil",
-    "latitude": 9.936911,
-    "longitude": 76.272311,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ff915a87",
-    "name": "Indian Oil",
-    "latitude": 9.935637,
-    "longitude": 76.251075,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-6e5b6908",
     "name": "Indian Oil",
     "latitude": 9.103215,
@@ -4199,15 +3937,6 @@
     "name": "Indian Oil",
     "latitude": 9.381866,
     "longitude": 76.781413,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-053bccea",
-    "name": "Indian Oil",
-    "latitude": 9.967596,
-    "longitude": 76.282281,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4258,24 +3987,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-59c8b401",
-    "name": "Indian Oil",
-    "latitude": 10.021887,
-    "longitude": 76.448384,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-17fd1ca7",
-    "name": "Indian Oil",
-    "latitude": 9.91053,
-    "longitude": 76.364996,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-e5ac2593",
     "name": "Indian Oil",
     "latitude": 10.170642,
@@ -4294,10 +4005,64 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-c8ec7180",
+    "name": "Indian Oil",
+    "latitude": 11.169337,
+    "longitude": 77.30241,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-ac7de595",
+    "name": "Indian Oil",
+    "latitude": 11.136826,
+    "longitude": 77.321659,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-d2128e56",
     "name": "Indian Oil",
     "latitude": 11.027359,
     "longitude": 77.395134,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4fa385d4",
+    "name": "Indian Oil",
+    "latitude": 11.126173,
+    "longitude": 77.329184,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-48fd0176",
+    "name": "Indian Oil",
+    "latitude": 11.10647,
+    "longitude": 77.342279,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-80abf16a",
+    "name": "Indian Oil",
+    "latitude": 11.084039,
+    "longitude": 77.35807,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-130d3826",
+    "name": "Indian Oil",
+    "latitude": 11.075174,
+    "longitude": 77.369246,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4330,19 +4095,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-2c054e74",
+    "id": "cng-efd98d37",
     "name": "Indian Oil",
-    "latitude": 9.901712,
-    "longitude": 76.725428,
+    "latitude": 8.980681,
+    "longitude": 76.87261,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-a5489733",
+    "id": "cng-2c054e74",
     "name": "Indian Oil",
-    "latitude": 9.666957,
-    "longitude": 76.610395,
+    "latitude": 9.901712,
+    "longitude": 76.725428,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4402,24 +4167,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-fb347bee",
-    "name": "Indian Oil",
-    "latitude": 9.952283,
-    "longitude": 76.358755,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a3659e55",
-    "name": "Indian Oil",
-    "latitude": 10.062077,
-    "longitude": 76.323312,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-826a47b3",
     "name": "Indian Oil",
     "latitude": 10.975607,
@@ -4442,15 +4189,6 @@
     "name": "Indian Oil",
     "latitude": 10.058162,
     "longitude": 76.214355,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-a177d8f2",
-    "name": "Indian Oil",
-    "latitude": 11.121049,
-    "longitude": 76.11393,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4528,6 +4266,33 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-a9e0d831",
+    "name": "Indian Oil",
+    "latitude": 10.966928,
+    "longitude": 76.955919,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-87c06280",
+    "name": "Indian Oil",
+    "latitude": 10.981519,
+    "longitude": 76.961598,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-bfc8c4d1",
+    "name": "Indian Oil",
+    "latitude": 10.984103,
+    "longitude": 76.928915,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-b50e6036",
     "name": "Indian Oil",
     "latitude": 10.97409,
@@ -4541,6 +4306,15 @@
     "name": "Indian Oil",
     "latitude": 11.028557,
     "longitude": 76.895429,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8e59c982",
+    "name": "Indian Oil",
+    "latitude": 10.998357,
+    "longitude": 77.020914,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4582,15 +4356,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-aef93dfe",
-    "name": "Indian Oil",
-    "latitude": 11.030432,
-    "longitude": 76.105903,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-105a4318",
     "name": "Indian Oil",
     "latitude": 10.991609,
@@ -4609,28 +4374,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-0e35a0c4",
-    "name": "Indian Oil",
-    "latitude": 10.779132,
-    "longitude": 76.666202,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-db3c6586",
     "name": "Indian Oil",
     "latitude": 10.271806,
     "longitude": 76.41073,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8cf3d8ad",
-    "name": "Indian Oil",
-    "latitude": 10.011563,
-    "longitude": 76.322806,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4681,24 +4428,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3c25ae05",
-    "name": "Indian Oil",
-    "latitude": 9.956958,
-    "longitude": 76.274804,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-98303329",
-    "name": "Indian Oil",
-    "latitude": 9.956932,
-    "longitude": 76.269223,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-96f86c52",
     "name": "Indian Oil",
     "latitude": 9.442237,
@@ -4744,24 +4473,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-be769c2b",
-    "name": "Indian Oil",
-    "latitude": 9.628835,
-    "longitude": 76.537713,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-160b3e47",
-    "name": "Indian Oil",
-    "latitude": 9.568178,
-    "longitude": 76.520038,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-0c490937",
     "name": "Indian Oil",
     "latitude": 9.250085,
@@ -4784,6 +4495,33 @@
     "name": "Indian Oil",
     "latitude": 10.645992,
     "longitude": 76.066932,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-b2d0abca",
+    "name": "Indian Oil",
+    "latitude": 11.100136,
+    "longitude": 77.382858,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0376518d",
+    "name": "Indian Oil",
+    "latitude": 11.103144,
+    "longitude": 77.364401,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-e43144c4",
+    "name": "Indian Oil",
+    "latitude": 11.140508,
+    "longitude": 77.315245,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4870,15 +4608,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-f546177a",
-    "name": "Indian Oil",
-    "latitude": 9.689062,
-    "longitude": 76.635633,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-a816f24f",
     "name": "Indian Oil",
     "latitude": 10.206613,
@@ -4897,15 +4626,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-b794547c",
-    "name": "Indian Oil",
-    "latitude": 9.977524,
-    "longitude": 76.288752,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-75557f82",
     "name": "Indian Oil",
     "latitude": 10.139268,
@@ -4919,15 +4639,6 @@
     "name": "Indian Oil",
     "latitude": 9.887242,
     "longitude": 76.423491,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-85f15066",
-    "name": "Indian Oil",
-    "latitude": 9.678602,
-    "longitude": 76.557891,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -4955,6 +4666,15 @@
     "name": "Indian Oil",
     "latitude": 9.709462,
     "longitude": 76.357437,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-2ab67f91",
+    "name": "Indian Oil",
+    "latitude": 11.314146,
+    "longitude": 75.99889,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5014,15 +4734,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-e51c36a1",
-    "name": "Indian Oil",
-    "latitude": 10.068642,
-    "longitude": 76.363674,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-a75adc4e",
     "name": "Indian Oil",
     "latitude": 10.112799,
@@ -5036,6 +4747,24 @@
     "name": "Indian Oil",
     "latitude": 10.00465,
     "longitude": 76.68626,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-66437895",
+    "name": "Indian Oil",
+    "latitude": 11.242554,
+    "longitude": 75.773711,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a7ca8e55",
+    "name": "Indian Oil",
+    "latitude": 11.239099,
+    "longitude": 75.875302,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5068,15 +4797,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-99820305",
-    "name": "Indian Oil",
-    "latitude": 9.590229,
-    "longitude": 76.583006,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-bf25cc3b",
     "name": "Indian Oil",
     "latitude": 10.876476,
@@ -5090,15 +4810,6 @@
     "name": "Indian Oil",
     "latitude": 9.259607,
     "longitude": 76.709175,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2f4688e4",
-    "name": "Indian Oil",
-    "latitude": 10.010737,
-    "longitude": 76.287374,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5140,28 +4851,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-f22d4c7f",
-    "name": "Indian Oil",
-    "latitude": 10.028694,
-    "longitude": 76.275102,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-222e6e4f",
     "name": "Indian Oil",
     "latitude": 11.520625,
     "longitude": 75.618577,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b7c6da53",
-    "name": "Indian Oil",
-    "latitude": 10.010843,
-    "longitude": 76.311756,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5216,15 +4909,6 @@
     "name": "Indian Oil",
     "latitude": 8.360175,
     "longitude": 77.062913,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-2d4f6bee",
-    "name": "Indian Oil",
-    "latitude": 9.665146,
-    "longitude": 76.532265,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5365,15 +5049,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-1101ab2b",
-    "name": "Indian Oil",
-    "latitude": 9.589083,
-    "longitude": 76.48778,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-d266d6fa",
     "name": "Indian Oil",
     "latitude": 10.065797,
@@ -5464,24 +5139,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-eee5882f",
-    "name": "Indian Oil",
-    "latitude": 9.578756,
-    "longitude": 76.552956,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-6ba43974",
-    "name": "Indian Oil",
-    "latitude": 9.943439,
-    "longitude": 76.294833,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-6e3e5011",
     "name": "Indian Oil",
     "latitude": 10.787498,
@@ -5509,10 +5166,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-d04ae909",
+    "name": "Indian Oil",
+    "latitude": 11.096869,
+    "longitude": 77.355544,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-a3ed6b65",
     "name": "Indian Oil",
     "latitude": 10.941542,
     "longitude": 76.75193,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a9550260",
+    "name": "Indian Oil",
+    "latitude": 10.972196,
+    "longitude": 76.993721,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5581,19 +5256,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-49184b28",
+    "id": "cng-1a65ab8b",
     "name": "Indian Oil",
-    "latitude": 10.026981,
-    "longitude": 76.309729,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-18b693bf",
-    "name": "Indian Oil",
-    "latitude": 9.995209,
-    "longitude": 76.292632,
+    "latitude": 10.981272,
+    "longitude": 77.06089,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5612,6 +5278,15 @@
     "name": "Indian Oil",
     "latitude": 10.50069,
     "longitude": 76.987456,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-02f2a8d2",
+    "name": "Indian Oil",
+    "latitude": 10.549451,
+    "longitude": 76.303615,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5641,9 +5316,7 @@
     "longitude": 76.809615,
     "city": "",
     "state": "Kerala",
-    "source": "osm",
-    "address": "Kerala",
-    "operator": "Adani"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-f4259cf7",
@@ -5772,28 +5445,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-79c874e8",
-    "name": "Indian Oil Corporation Ioc",
-    "latitude": 11.129491,
-    "longitude": 76.040437,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-560550be",
     "name": "Indian Oil Corporation Ltd Balaji Fuel Station",
     "latitude": 11.660887,
     "longitude": 76.240209,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fd77094b",
-    "name": "Indian Oil Fuel Station",
-    "latitude": 12.325226,
-    "longitude": 76.658237,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5853,24 +5508,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-32bda1b2",
-    "name": "Indian Oil Fuel Station",
-    "latitude": 10.023723,
-    "longitude": 76.339797,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7d87e7be",
-    "name": "Indian Oil Fuel Station",
-    "latitude": 10.091503,
-    "longitude": 76.345557,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-4a1acde7",
     "name": "Indian Oil Gas Station",
     "latitude": 8.690426,
@@ -5880,10 +5517,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-550c53b2",
-    "name": "Indian Oil Palathingal Petroleum",
-    "latitude": 11.186255,
-    "longitude": 76.064427,
+    "id": "cng-138c897f",
+    "name": "Indian Oil Gas Station",
+    "latitude": 11.278086,
+    "longitude": 75.780449,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5907,10 +5544,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-afbfa8f4",
+    "id": "cng-c3574662",
     "name": "Indian Oil Petrol",
-    "latitude": 10.785355,
-    "longitude": 76.603844,
+    "latitude": 11.275875,
+    "longitude": 75.772049,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -5922,8 +5559,7 @@
     "longitude": 76.32123,
     "city": "",
     "state": "Kerala",
-    "source": "osm",
-    "address": "Kerala"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-8befdafe",
@@ -6088,15 +5724,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-fb149147",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 9.5583,
-    "longitude": 76.572178,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-068b8d93",
     "name": "Indian Oil Petrol Pump",
     "latitude": 9.069125,
@@ -6110,15 +5737,6 @@
     "name": "Indian Oil Petrol Pump",
     "latitude": 10.477323,
     "longitude": 76.076799,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-fd82ad14",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 10.086905,
-    "longitude": 76.267866,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6259,15 +5877,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-eb5f7c78",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 10.02867,
-    "longitude": 76.393072,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-b23314db",
     "name": "Indian Oil Petrol Pump",
     "latitude": 11.239469,
@@ -6358,15 +5967,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-6a2601fe",
-    "name": "Indian Oil United Fuels",
-    "latitude": 10.054983,
-    "longitude": 76.395274,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-d6ef5fc2",
     "name": "Indian Oil, Sigma Enterprises",
     "latitude": 10.89786,
@@ -6418,8 +6018,7 @@
     "longitude": 76.370154,
     "city": "",
     "state": "Kerala",
-    "source": "osm",
-    "address": "Kerala"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-11347e76",
@@ -6435,15 +6034,6 @@
     "name": "Indianoil Yatra Fuel Pump",
     "latitude": 10.300942,
     "longitude": 76.332955,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f8442645",
-    "name": "Ioc",
-    "latitude": 10.066749,
-    "longitude": 76.286716,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6471,15 +6061,6 @@
     "name": "Jesus Fuels, Indian Oil",
     "latitude": 9.909992,
     "longitude": 76.607063,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-68574ca5",
-    "name": "Josco Oil Pump",
-    "latitude": 9.587587,
-    "longitude": 76.540605,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6566,15 +6147,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-5bab72df",
-    "name": "Motherland Fuels",
-    "latitude": 10.78133,
-    "longitude": 76.653928,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-3816025e",
     "name": "Moulya Fuel Station",
     "latitude": 12.444798,
@@ -6620,28 +6192,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-64c7ab8d",
-    "name": "Nayara",
-    "latitude": 12.329265,
-    "longitude": 76.686571,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-e8c0999e",
     "name": "Nayara",
     "latitude": 12.108176,
     "longitude": 76.38903,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-92c3ae0f",
-    "name": "Nayara",
-    "latitude": 12.41889,
-    "longitude": 76.724841,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6656,10 +6210,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-32c50733",
+    "id": "cng-7635a306",
     "name": "Nayara",
-    "latitude": 12.311701,
-    "longitude": 76.597053,
+    "latitude": 11.053598,
+    "longitude": 77.06246,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6696,6 +6250,15 @@
     "name": "Nayara",
     "latitude": 8.319219,
     "longitude": 77.196937,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4aba48d6",
+    "name": "Nayara",
+    "latitude": 10.992946,
+    "longitude": 76.940646,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6746,10 +6309,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-9197277a",
+    "name": "Nayara",
+    "latitude": 10.973615,
+    "longitude": 76.962989,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-4e2d9430",
     "name": "Nayara",
     "latitude": 9.021821,
     "longitude": 76.753017,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-86c678bc",
+    "name": "Nayara",
+    "latitude": 11.311102,
+    "longitude": 75.782517,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6800,10 +6381,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-1d7b6d05",
+    "name": "Nayara Petrol Pump",
+    "latitude": 11.367253,
+    "longitude": 75.958671,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-261629bd",
     "name": "Nayara Petrol Pump",
     "latitude": 11.065114,
     "longitude": 76.269295,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a455eeaa",
+    "name": "Nayara Petrol Pump",
+    "latitude": 11.147698,
+    "longitude": 77.016762,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6836,28 +6435,19 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-354f6508",
+    "name": "Omassery Indian Oil",
+    "latitude": 11.3676,
+    "longitude": 75.961013,
+    "city": "",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-1fff94e4",
     "name": "Pallickathodu Fuels And Lubricants Indian Oil",
     "latitude": 9.59435,
     "longitude": 76.68909,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-144f384e",
-    "name": "Petrol Bunk",
-    "latitude": 12.286446,
-    "longitude": 76.62949,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-b2b35b62",
-    "name": "Petrol Pumb",
-    "latitude": 11.158558,
-    "longitude": 76.059908,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6881,15 +6471,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-20babc07",
-    "name": "Prema Petrol / Gas Station",
-    "latitude": 12.353813,
-    "longitude": 76.617062,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-2f58dfd4",
     "name": "Pump",
     "latitude": 10.068103,
@@ -6903,15 +6484,6 @@
     "name": "Rajah Fuels",
     "latitude": 10.605428,
     "longitude": 76.036714,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-ffa72a6c",
-    "name": "Raji'S Petrolpump",
-    "latitude": 10.738197,
-    "longitude": 76.633319,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6935,19 +6507,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-5f0058a4",
-    "name": "Shell",
-    "latitude": 12.769567,
-    "longitude": 75.190697,
+    "id": "cng-8625f6f2",
+    "name": "Shanthi Social Services Petrol Bunk",
+    "latitude": 11.00272,
+    "longitude": 77.038388,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-d5dbcc20",
+    "id": "cng-5f0058a4",
     "name": "Shell",
-    "latitude": 12.320058,
-    "longitude": 76.661852,
+    "latitude": 12.769567,
+    "longitude": 75.190697,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -6962,19 +6534,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-7fa5b3f4",
+    "id": "cng-4b68bb00",
     "name": "Shell",
-    "latitude": 12.245243,
-    "longitude": 76.659712,
+    "latitude": 11.012802,
+    "longitude": 77.024278,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-6b7f237f",
-    "name": "Shree Ss Petrol / Gas Station",
-    "latitude": 12.301642,
-    "longitude": 76.635416,
+    "id": "cng-8d440583",
+    "name": "Shell",
+    "latitude": 11.048008,
+    "longitude": 77.054772,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -7020,15 +6592,6 @@
     "name": "Sri Abirami Agencies Petrol Bunk",
     "latitude": 11.233007,
     "longitude": 76.900981,
-    "city": "",
-    "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-f11ce214",
-    "name": "Sri Prabhudeva Service Station",
-    "latitude": 12.392753,
-    "longitude": 76.666958,
     "city": "",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -7412,6 +6975,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-e6e77d53",
+    "name": "Fuel Station Hp Pumb",
+    "latitude": 10.760121,
+    "longitude": 76.703399,
+    "city": "Ambuja Nagar, Pallatheri",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-ef20ab6f",
     "name": "Indian Oil",
     "latitude": 8.513115,
@@ -7544,743 +7116,14 @@
     "longitude": 76.312893,
     "city": "Cochin",
     "state": "Kerala",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-656f6f8f",
-    "name": "Airport Aviation Petrol Station",
-    "latitude": 11.029109,
-    "longitude": 77.038792,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-de210c1c",
-    "name": "Barath Petroleum",
-    "latitude": 10.985372,
-    "longitude": 76.961771,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7b5172ea",
-    "name": "Bharat Petroleum",
-    "latitude": 11.031432,
-    "longitude": 76.976259,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cce95c95",
-    "name": "Bharat Petroleum",
-    "latitude": 11.081433,
-    "longitude": 76.940943,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-06f07394",
-    "name": "Bharat Petroleum",
-    "latitude": 11.021974,
-    "longitude": 76.914791,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-838ab6e4",
-    "name": "Bharat Petroleum",
-    "latitude": 11.002506,
-    "longitude": 77.040717,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a33b052a",
-    "name": "Bharat Petroleum",
-    "latitude": 10.974086,
-    "longitude": 77.039949,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f63c0c18",
-    "name": "Bharat Petroleum",
-    "latitude": 11.011671,
-    "longitude": 76.942998,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-68fa72fd",
-    "name": "Bharat Petroleum",
-    "latitude": 11.101461,
-    "longitude": 76.996217,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-30dc54b0",
-    "name": "Bharat Petroleum",
-    "latitude": 10.997085,
-    "longitude": 76.947831,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b311371f",
-    "name": "Bharat Petroleum",
-    "latitude": 10.964804,
-    "longitude": 76.970412,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9930140c",
-    "name": "Bharat Petroleum",
-    "latitude": 10.971713,
-    "longitude": 76.958123,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-14c62b79",
-    "name": "Bharat Petroleum",
-    "latitude": 10.965631,
-    "longitude": 76.984086,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dde960c1",
-    "name": "Bharat Petroleum",
-    "latitude": 11.043177,
-    "longitude": 77.044382,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2991f61a",
-    "name": "Bharat Petroleum",
-    "latitude": 10.998581,
-    "longitude": 76.984011,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6babe6af",
-    "name": "Bharat Petroleum",
-    "latitude": 11.03284,
-    "longitude": 76.951097,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4e926a71",
-    "name": "Bharat Petroleum",
-    "latitude": 10.95455,
-    "longitude": 76.929665,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ded07aa7",
-    "name": "Bharat Petroleum Products",
-    "latitude": 11.08326,
-    "longitude": 76.98323,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-19b8046d",
-    "name": "Bharat Petroleum Pump",
-    "latitude": 10.986997,
-    "longitude": 77.001301,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-46905720",
-    "name": "Bharat Petroleum Retail Outlet",
-    "latitude": 11.053012,
-    "longitude": 76.993905,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8022b0e7",
-    "name": "Bharat Petrolium",
-    "latitude": 11.043213,
-    "longitude": 76.984892,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-db7e09dc",
-    "name": "Bp",
-    "latitude": 11.012646,
-    "longitude": 76.967343,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-74e68f63",
-    "name": "Cng Station",
-    "latitude": 11.022326,
-    "longitude": 77.000278,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2269c3cb",
-    "name": "Cng Station",
-    "latitude": 11.001386,
-    "longitude": 76.96917,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ba3c5834",
-    "name": "Cng Station",
-    "latitude": 11.006331,
-    "longitude": 76.975722,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-11164cec",
-    "name": "Cng Station",
-    "latitude": 11.011167,
-    "longitude": 76.950078,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-80fc8aa0",
-    "name": "Cng Station",
-    "latitude": 10.994122,
-    "longitude": 76.96536,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dab21ced",
-    "name": "Cng Station",
-    "latitude": 10.994351,
-    "longitude": 76.962969,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c521fbbe",
-    "name": "Cng Station",
-    "latitude": 11.052454,
-    "longitude": 76.983302,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c02af57a",
-    "name": "Cng Station",
-    "latitude": 11.093761,
-    "longitude": 77.031773,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-52c3d7e8",
-    "name": "Cng Station",
-    "latitude": 11.026176,
-    "longitude": 77.018306,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-71b7697a",
-    "name": "Cng Station",
-    "latitude": 10.976571,
-    "longitude": 76.961867,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d7ef68a2",
-    "name": "Cng Station",
-    "latitude": 10.997872,
-    "longitude": 77.016805,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-32a5b8b0",
-    "name": "Cng Station",
-    "latitude": 10.980424,
-    "longitude": 77.033163,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ced9193d",
-    "name": "Cng Station",
-    "latitude": 11.041614,
-    "longitude": 76.948445,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0a0fb431",
-    "name": "Cng Station",
-    "latitude": 11.025256,
-    "longitude": 76.978751,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d9a18b36",
-    "name": "Cng Station",
-    "latitude": 10.991674,
-    "longitude": 76.949296,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e2d2dbcf",
-    "name": "Cng Station",
-    "latitude": 11.050895,
-    "longitude": 76.946721,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1e2f6986",
-    "name": "Cng Station",
-    "latitude": 10.989137,
-    "longitude": 76.99995,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d60de386",
-    "name": "Cng Station",
-    "latitude": 11.055232,
-    "longitude": 77.038898,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-aa491c7c",
-    "name": "Cng Station",
-    "latitude": 11.016928,
-    "longitude": 76.977274,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b3e2d4e9",
-    "name": "Essar Petroleum",
-    "latitude": 11.00661,
-    "longitude": 77.015025,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-710258a6",
-    "name": "Essar Petroleum",
-    "latitude": 10.970428,
-    "longitude": 76.95609,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-71a2022d",
-    "name": "Gandhimanagar Petrolbunk",
-    "latitude": 11.040048,
-    "longitude": 77.000762,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2d07e017",
-    "name": "Gas Station",
-    "latitude": 11.057417,
-    "longitude": 76.91343,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2e814c61",
-    "name": "Hindustan Petroleum",
-    "latitude": 10.970289,
-    "longitude": 76.90915,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ee57fbb5",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.008978,
-    "longitude": 77.070763,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c429b600",
-    "name": "Hindustan Petroleum",
-    "latitude": 10.950674,
-    "longitude": 76.996934,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1c8012d4",
-    "name": "Hindusthan Petroleum",
-    "latitude": 11.078409,
-    "longitude": 76.94188,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9c9d6894",
-    "name": "Hindusthan Petroleum",
-    "latitude": 10.997277,
-    "longitude": 76.995922,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-295cc124",
-    "name": "Hp",
-    "latitude": 11.08003,
-    "longitude": 77.004223,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2ffbed61",
-    "name": "Hp",
-    "latitude": 11.015351,
-    "longitude": 76.967632,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-975656df",
-    "name": "Hp",
-    "latitude": 11.009204,
-    "longitude": 76.966912,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d952d3b1",
-    "name": "Hp",
-    "latitude": 11.02043,
-    "longitude": 76.918146,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7f713256",
-    "name": "Hp",
-    "latitude": 11.019818,
-    "longitude": 77.022393,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ce5e3f21",
-    "name": "Hp",
-    "latitude": 10.989093,
-    "longitude": 77.088347,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8ac840d0",
-    "name": "Hp",
-    "latitude": 11.013607,
-    "longitude": 76.954662,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d81212a3",
-    "name": "Hp Petrol Bunk",
-    "latitude": 11.02179,
-    "longitude": 76.952346,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-63648ee1",
-    "name": "Hp Petrol Bunk",
-    "latitude": 11.005191,
-    "longitude": 76.945868,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c6521fc8",
-    "name": "Hp Petrol Pump",
-    "latitude": 10.984173,
-    "longitude": 77.002527,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bc18a344",
-    "name": "Indian Oil",
-    "latitude": 11.067663,
-    "longitude": 77.09987,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f2ee5564",
-    "name": "Indian Oil",
-    "latitude": 11.127386,
-    "longitude": 77.030332,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-accf3327",
-    "name": "Indian Oil",
-    "latitude": 11.039519,
-    "longitude": 76.980584,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a1fb7488",
-    "name": "Indian Oil",
-    "latitude": 10.99543,
-    "longitude": 76.975786,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-507e2f80",
-    "name": "Indian Oil",
-    "latitude": 11.00944,
-    "longitude": 76.944148,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-34476bd6",
-    "name": "Indian Oil",
-    "latitude": 11.06413,
-    "longitude": 77.037,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bf561a2e",
-    "name": "Indian Oil",
-    "latitude": 11.07328,
-    "longitude": 77.016563,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-874c08cb",
-    "name": "Indian Oil",
-    "latitude": 11.027993,
-    "longitude": 77.076201,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9187bb3d",
-    "name": "Indian Oil",
-    "latitude": 11.112478,
-    "longitude": 77.030588,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b2a20843",
-    "name": "Indian Oil",
-    "latitude": 10.962981,
-    "longitude": 76.955227,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a9e0d831",
-    "name": "Indian Oil",
-    "latitude": 10.966928,
-    "longitude": 76.955919,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-87c06280",
-    "name": "Indian Oil",
-    "latitude": 10.981519,
-    "longitude": 76.961598,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bfc8c4d1",
-    "name": "Indian Oil",
-    "latitude": 10.984103,
-    "longitude": 76.928915,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8e59c982",
-    "name": "Indian Oil",
-    "latitude": 10.998357,
-    "longitude": 77.020914,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a9550260",
-    "name": "Indian Oil",
-    "latitude": 10.972196,
-    "longitude": 76.993721,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1a65ab8b",
-    "name": "Indian Oil",
-    "latitude": 10.981272,
-    "longitude": 77.06089,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a5806cfb",
-    "name": "Ioc Petrol Bunk",
-    "latitude": 11.024964,
-    "longitude": 77.012304,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9000a9c4",
-    "name": "Ioc Petrol Pump",
-    "latitude": 11.080402,
-    "longitude": 76.993876,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-edab3db8",
-    "name": "Kr Fuels",
-    "latitude": 11.094675,
-    "longitude": 77.014551,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7635a306",
-    "name": "Nayara",
-    "latitude": 11.053598,
-    "longitude": 77.06246,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4aba48d6",
-    "name": "Nayara",
-    "latitude": 10.992946,
-    "longitude": 76.940646,
-    "city": "Coimbatore",
-    "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-9197277a",
-    "name": "Nayara",
-    "latitude": 10.973615,
-    "longitude": 76.962989,
-    "city": "Coimbatore",
+    "id": "cng-b6c0aa85",
+    "name": "Thathanattu Petrol Pump",
+    "latitude": 9.950834,
+    "longitude": 76.330812,
+    "city": "Cochin",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
@@ -8291,61 +7134,7 @@
     "longitude": 76.933589,
     "city": "Coimbatore",
     "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a455eeaa",
-    "name": "Nayara Petrol Pump",
-    "latitude": 11.147698,
-    "longitude": 77.016762,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e12f4a8c",
-    "name": "Ramsons Petrol Station",
-    "latitude": 11.010892,
-    "longitude": 76.982069,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d18fc432",
-    "name": "Reliance Petrol Bunk",
-    "latitude": 11.092341,
-    "longitude": 76.938344,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8625f6f2",
-    "name": "Shanthi Social Services Petrol Bunk",
-    "latitude": 11.00272,
-    "longitude": 77.038388,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4b68bb00",
-    "name": "Shell",
-    "latitude": 11.012802,
-    "longitude": 77.024278,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8d440583",
-    "name": "Shell",
-    "latitude": 11.048008,
-    "longitude": 77.054772,
-    "city": "Coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-6d6261ba",
@@ -8354,7 +7143,7 @@
     "longitude": 75.443448,
     "city": "Eachur",
     "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-e3a88387",
@@ -8372,7 +7161,7 @@
     "longitude": 76.312344,
     "city": "Edappally",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-5e8bb6a9",
@@ -8382,6 +7171,15 @@
     "city": "Elavumthitta",
     "state": "Kerala",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4d2a9184",
+    "name": "Cng Gas Station",
+    "latitude": 11.895107,
+    "longitude": 75.410886,
+    "city": "Elayavoor",
+    "state": "Kerala",
+    "source": "osm_allstations"
   },
   {
     "id": "cng-e745ccde",
@@ -8426,7 +7224,25 @@
     "longitude": 76.285341,
     "city": "Ernakulam",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d060e6b9",
+    "name": "Hindustan Petrolium Pump Irumpanam",
+    "latitude": 9.986857,
+    "longitude": 76.352322,
+    "city": "Ernakulam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-791f1712",
+    "name": "Indian Oil",
+    "latitude": 9.962269,
+    "longitude": 76.288682,
+    "city": "Ernakulam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-0c85dbe7",
@@ -8438,13 +7254,13 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-791f1712",
-    "name": "Indian Oil",
-    "latitude": 9.962269,
-    "longitude": 76.288682,
+    "id": "cng-1bcc0360",
+    "name": "Seethees Fuels",
+    "latitude": 10.054062,
+    "longitude": 76.292871,
     "city": "Ernakulam",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-912f00d3",
@@ -8642,7 +7458,7 @@
     "longitude": 75.368197,
     "city": "Kannur",
     "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-a18bd45f",
@@ -8897,15 +7713,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-b62bce45",
-    "name": "Petrol Station",
-    "latitude": 11.895225,
-    "longitude": 75.410892,
-    "city": "Kannur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-f7177d0d",
     "name": "Indian Oil",
     "latitude": 8.461746,
@@ -9119,7 +7926,43 @@
     "longitude": 76.001583,
     "city": "Kizhisseri",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3b1b0b7d",
+    "name": "Bharat Gas Warehouse",
+    "latitude": 10.025821,
+    "longitude": 76.349919,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-2e1b26d6",
+    "name": "Bharat Petroleum",
+    "latitude": 9.944884,
+    "longitude": 76.372193,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6f001e75",
+    "name": "Bharat Petroleum",
+    "latitude": 10.035531,
+    "longitude": 76.314341,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8acbf82e",
+    "name": "Bharat Petroleum",
+    "latitude": 9.937054,
+    "longitude": 76.261263,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-159b767d",
@@ -9128,22 +7971,103 @@
     "longitude": 76.291448,
     "city": "Kochi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
-    "id": "cng-f297ec97",
+    "id": "cng-94ed1b0d",
     "name": "Bharat Petroleum",
-    "latitude": 10.142422,
-    "longitude": 76.228938,
+    "latitude": 9.967598,
+    "longitude": 76.30405,
     "city": "Kochi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-988d5d7f",
+    "name": "Bharat Petroleum",
+    "latitude": 9.952119,
+    "longitude": 76.257495,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1f99032a",
+    "name": "Bharat Petroleum",
+    "latitude": 10.014662,
+    "longitude": 76.334971,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9b806a26",
+    "name": "Bharat Petroleum",
+    "latitude": 9.946317,
+    "longitude": 76.348594,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3cf19802",
+    "name": "Bharat Petroleum",
+    "latitude": 10.092073,
+    "longitude": 76.361248,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-33d915bb",
+    "name": "Bharat Petroleum",
+    "latitude": 9.99813,
+    "longitude": 76.423389,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-011cbe64",
+    "name": "Bharat Petroleum",
+    "latitude": 9.971077,
+    "longitude": 76.298599,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-e0e4675f",
     "name": "Bharat Petroleum",
     "latitude": 10.036792,
     "longitude": 76.345347,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7f413c30",
+    "name": "Bharat Petroleum",
+    "latitude": 10.031404,
+    "longitude": 76.336338,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-466930ed",
+    "name": "Bharat Petroleum",
+    "latitude": 10.097571,
+    "longitude": 76.265372,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f297ec97",
+    "name": "Bharat Petroleum",
+    "latitude": 10.142422,
+    "longitude": 76.228938,
     "city": "Kochi",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -9167,28 +8091,496 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-466930ed",
-    "name": "Bharat Petroleum",
-    "latitude": 10.097571,
-    "longitude": 76.265372,
+    "id": "cng-e677c630",
+    "name": "Bharat Petroleum Petrol Pump",
+    "latitude": 10.025735,
+    "longitude": 76.338086,
     "city": "Kochi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
-    "id": "cng-2f81cb35",
-    "name": "Indian Oil",
-    "latitude": 10.124345,
-    "longitude": 76.264617,
+    "id": "cng-e18a4ba0",
+    "name": "Bpcl",
+    "latitude": 10.015302,
+    "longitude": 76.355323,
     "city": "Kochi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-261266d0",
+    "name": "Chalappuram Fuels - Indianoil Retail Outlet",
+    "latitude": 9.900402,
+    "longitude": 76.388342,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fea96756",
+    "name": "City Fuels Iocl",
+    "latitude": 10.083892,
+    "longitude": 76.340596,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c9269a44",
+    "name": "Cng Station",
+    "latitude": 9.935476,
+    "longitude": 76.422119,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c2a65b1b",
+    "name": "Cng Station",
+    "latitude": 9.919151,
+    "longitude": 76.361871,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f3edbe84",
+    "name": "Cng Station",
+    "latitude": 10.087575,
+    "longitude": 76.429594,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-69998629",
+    "name": "Cng Station",
+    "latitude": 9.941555,
+    "longitude": 76.401983,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a1cb0f91",
+    "name": "Cng Station",
+    "latitude": 9.965204,
+    "longitude": 76.413267,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-35b46aa6",
+    "name": "Edayar Gas Station",
+    "latitude": 10.084141,
+    "longitude": 76.313964,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f0a70c18",
+    "name": "Hindustan Petroleum",
+    "latitude": 9.913468,
+    "longitude": 76.411706,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b2596a58",
+    "name": "Hindustan Petroleum",
+    "latitude": 9.938914,
+    "longitude": 76.270343,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c333f936",
+    "name": "Hindustan Petroleum",
+    "latitude": 10.042334,
+    "longitude": 76.338419,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-47faf027",
+    "name": "Hindustan Petroleum Bava Sons Fuels",
+    "latitude": 10.026315,
+    "longitude": 76.446945,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-02aef493",
+    "name": "Hindustan Petroleum Miladh Auto Fuels",
+    "latitude": 10.029333,
+    "longitude": 76.406895,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4d2c3edf",
+    "name": "Hindustan Petroleum Pump",
+    "latitude": 9.945078,
+    "longitude": 76.259507,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-37c5a259",
+    "name": "Hp",
+    "latitude": 9.952247,
+    "longitude": 76.337673,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ee3ccdfa",
+    "name": "Hp",
+    "latitude": 9.95743,
+    "longitude": 76.257899,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-966d82f8",
+    "name": "Hp",
+    "latitude": 9.985743,
+    "longitude": 76.315888,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-59fe5a1f",
+    "name": "Hp",
+    "latitude": 9.975335,
+    "longitude": 76.284784,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7a6f5d2c",
+    "name": "Hp",
+    "latitude": 9.905275,
+    "longitude": 76.3877,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5e8e84b0",
+    "name": "Hp",
+    "latitude": 10.021715,
+    "longitude": 76.306555,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f90de881",
+    "name": "Hp",
+    "latitude": 9.963946,
+    "longitude": 76.318772,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e727b306",
+    "name": "Hp",
+    "latitude": 9.965026,
+    "longitude": 76.289934,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-265380a2",
+    "name": "Hp",
+    "latitude": 10.071651,
+    "longitude": 76.363804,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-68bfe9dd",
+    "name": "Hp Petrol Pump",
+    "latitude": 10.048641,
+    "longitude": 76.369264,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-067f9016",
+    "name": "India Oil",
+    "latitude": 9.94313,
+    "longitude": 76.31862,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d68eed64",
+    "name": "Indian Oil",
+    "latitude": 9.937901,
+    "longitude": 76.31843,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1a2ae778",
+    "name": "Indian Oil",
+    "latitude": 9.933289,
+    "longitude": 76.385906,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-830ef7fb",
+    "name": "Indian Oil",
+    "latitude": 9.978955,
+    "longitude": 76.353022,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9faa396a",
+    "name": "Indian Oil",
+    "latitude": 9.935408,
+    "longitude": 76.257868,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-213fe79b",
+    "name": "Indian Oil",
+    "latitude": 9.946001,
+    "longitude": 76.254074,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-50c08a9f",
+    "name": "Indian Oil",
+    "latitude": 9.937509,
+    "longitude": 76.321303,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c4b3b05d",
+    "name": "Indian Oil",
+    "latitude": 9.981526,
+    "longitude": 76.41408,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fe48deae",
+    "name": "Indian Oil",
+    "latitude": 9.989966,
+    "longitude": 76.400924,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-bcbf4fba",
+    "name": "Indian Oil",
+    "latitude": 10.086821,
+    "longitude": 76.382925,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3f0c3414",
+    "name": "Indian Oil",
+    "latitude": 9.936911,
+    "longitude": 76.272311,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ff915a87",
+    "name": "Indian Oil",
+    "latitude": 9.935637,
+    "longitude": 76.251075,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-053bccea",
+    "name": "Indian Oil",
+    "latitude": 9.967596,
+    "longitude": 76.282281,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-59c8b401",
+    "name": "Indian Oil",
+    "latitude": 10.021887,
+    "longitude": 76.448384,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-17fd1ca7",
+    "name": "Indian Oil",
+    "latitude": 9.91053,
+    "longitude": 76.364996,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-5dae2adb",
     "name": "Indian Oil",
     "latitude": 10.022789,
     "longitude": 76.368673,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fb347bee",
+    "name": "Indian Oil",
+    "latitude": 9.952283,
+    "longitude": 76.358755,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a3659e55",
+    "name": "Indian Oil",
+    "latitude": 10.062077,
+    "longitude": 76.323312,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8cf3d8ad",
+    "name": "Indian Oil",
+    "latitude": 10.011563,
+    "longitude": 76.322806,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3c25ae05",
+    "name": "Indian Oil",
+    "latitude": 9.956958,
+    "longitude": 76.274804,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-98303329",
+    "name": "Indian Oil",
+    "latitude": 9.956932,
+    "longitude": 76.269223,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b794547c",
+    "name": "Indian Oil",
+    "latitude": 9.977524,
+    "longitude": 76.288752,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-2f4688e4",
+    "name": "Indian Oil",
+    "latitude": 10.010737,
+    "longitude": 76.287374,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f22d4c7f",
+    "name": "Indian Oil",
+    "latitude": 10.028694,
+    "longitude": 76.275102,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b7c6da53",
+    "name": "Indian Oil",
+    "latitude": 10.010843,
+    "longitude": 76.311756,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6ba43974",
+    "name": "Indian Oil",
+    "latitude": 9.943439,
+    "longitude": 76.294833,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-49184b28",
+    "name": "Indian Oil",
+    "latitude": 10.026981,
+    "longitude": 76.309729,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-18b693bf",
+    "name": "Indian Oil",
+    "latitude": 9.995209,
+    "longitude": 76.292632,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-2f81cb35",
+    "name": "Indian Oil",
+    "latitude": 10.124345,
+    "longitude": 76.264617,
     "city": "Kochi",
     "state": "Kerala",
     "source": "all_india_fuel"
@@ -9210,6 +8602,150 @@
     "city": "Kochi",
     "state": "Kerala",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-5d552f75",
+    "name": "Indian Oil Aviation Fuel",
+    "latitude": 9.937179,
+    "longitude": 76.2778,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-de4e6e64",
+    "name": "Indian Oil Corporation Limited",
+    "latitude": 10.016148,
+    "longitude": 76.360197,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-32bda1b2",
+    "name": "Indian Oil Fuel Station",
+    "latitude": 10.023723,
+    "longitude": 76.339797,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7d87e7be",
+    "name": "Indian Oil Fuel Station",
+    "latitude": 10.091503,
+    "longitude": 76.345557,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fd82ad14",
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 10.086905,
+    "longitude": 76.267866,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-eb5f7c78",
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 10.02867,
+    "longitude": 76.393072,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6a2601fe",
+    "name": "Indian Oil United Fuels",
+    "latitude": 10.054983,
+    "longitude": 76.395274,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1e771e0e",
+    "name": "Ioc",
+    "latitude": 10.073812,
+    "longitude": 76.304086,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f8442645",
+    "name": "Ioc",
+    "latitude": 10.066749,
+    "longitude": 76.286716,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-35ae8ad4",
+    "name": "Ioc Fuel Station",
+    "latitude": 10.068696,
+    "longitude": 76.363673,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0bdedd9c",
+    "name": "Jio Bp Petrol Pump",
+    "latitude": 10.006709,
+    "longitude": 76.345132,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-460d01d2",
+    "name": "Kadavil Petroleum Agencies(Petrol Pump Pattipara)",
+    "latitude": 10.089457,
+    "longitude": 76.435853,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-74a42dbe",
+    "name": "Mookken Devassy Palarivattom And Co",
+    "latitude": 10.003825,
+    "longitude": 76.305238,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-52b470cb",
+    "name": "Petrol/Diesel Bunk",
+    "latitude": 10.012456,
+    "longitude": 76.302932,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-cd7200ef",
+    "name": "Petrom",
+    "latitude": 9.965711,
+    "longitude": 76.37726,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e0c34fad",
+    "name": "Petron",
+    "latitude": 9.960606,
+    "longitude": 76.322908,
+    "city": "Kochi",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-38546cb2",
@@ -9236,7 +8772,7 @@
     "longitude": 75.915834,
     "city": "Koduvally",
     "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-89084345",
@@ -9245,7 +8781,7 @@
     "longitude": 75.910271,
     "city": "Koduvally",
     "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-133b7dbb",
@@ -9716,47 +9252,461 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-f36d8c3b",
-    "name": "Agastanmuzhi",
-    "latitude": 11.32782,
-    "longitude": 75.986962,
-    "city": "Kozhikode",
+    "id": "cng-32ac45a5",
+    "name": "Auto Lpg Only",
+    "latitude": 9.658841,
+    "longitude": 76.550524,
+    "city": "Kottayam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-12830869",
-    "name": "Ambadi Fuels",
-    "latitude": 11.359284,
-    "longitude": 75.808825,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-641c5f33",
-    "name": "Bharat Petrol Pump",
-    "latitude": 11.224832,
-    "longitude": 75.801585,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-869173ca",
+    "id": "cng-f795921a",
     "name": "Bharat Petroleum",
-    "latitude": 11.215732,
-    "longitude": 75.79725,
-    "city": "Kozhikode",
+    "latitude": 9.706976,
+    "longitude": 76.539104,
+    "city": "Kottayam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-d4743441",
+    "id": "cng-2d3f6c5a",
     "name": "Bharat Petroleum",
-    "latitude": 11.264207,
-    "longitude": 75.889241,
-    "city": "Kozhikode",
+    "latitude": 9.575324,
+    "longitude": 76.519648,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5fe1b87b",
+    "name": "Bharat Petroleum",
+    "latitude": 9.592987,
+    "longitude": 76.522195,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-257fa3ea",
+    "name": "Bharat Petroleum",
+    "latitude": 9.562154,
+    "longitude": 76.57556,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b29bfecc",
+    "name": "Bharat Petroleum",
+    "latitude": 9.584794,
+    "longitude": 76.521642,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7290c5f1",
+    "name": "Bharat Petroleum",
+    "latitude": 9.593208,
+    "longitude": 76.464757,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b02d5f3a",
+    "name": "Bharat Petroleum",
+    "latitude": 9.661322,
+    "longitude": 76.50673,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4ae4a1f5",
+    "name": "Bharat Petroleum Pump",
+    "latitude": 9.588432,
+    "longitude": 76.53516,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c6d9f1fb",
+    "name": "Cng Station",
+    "latitude": 9.588885,
+    "longitude": 76.581524,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8ece66ed",
+    "name": "Cng Station",
+    "latitude": 9.569245,
+    "longitude": 76.633493,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4ee222c5",
+    "name": "Cng Station",
+    "latitude": 9.677823,
+    "longitude": 76.601432,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-eec09a46",
+    "name": "Cng Station",
+    "latitude": 9.726849,
+    "longitude": 76.561677,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-11f4d4a2",
+    "name": "Cng Station",
+    "latitude": 9.685828,
+    "longitude": 76.613459,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e1027dbd",
+    "name": "Cng Station",
+    "latitude": 9.692511,
+    "longitude": 76.552284,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-30c0cd5e",
+    "name": "Cng Station",
+    "latitude": 9.741436,
+    "longitude": 76.51465,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-db578b86",
+    "name": "Cng Station",
+    "latitude": 9.633452,
+    "longitude": 76.605383,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-20b60f0f",
+    "name": "Cng Station",
+    "latitude": 9.58894,
+    "longitude": 76.53057,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-cbfd09af",
+    "name": "Cng Station",
+    "latitude": 9.592149,
+    "longitude": 76.52553,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-585f460f",
+    "name": "Cng Station",
+    "latitude": 9.595021,
+    "longitude": 76.526529,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b77fd73b",
+    "name": "Essar",
+    "latitude": 9.722153,
+    "longitude": 76.524242,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0bba2150",
+    "name": "Essar-Petrol Station",
+    "latitude": 9.637589,
+    "longitude": 76.544059,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4ed28045",
+    "name": "Esso",
+    "latitude": 9.667859,
+    "longitude": 76.57541,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f029795d",
+    "name": "Gas Station",
+    "latitude": 9.672296,
+    "longitude": 76.55879,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4d167c2c",
+    "name": "Hindustan Petroleum",
+    "latitude": 9.570746,
+    "longitude": 76.629873,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-45b2e0f4",
+    "name": "Hindustan Petroleum",
+    "latitude": 9.696552,
+    "longitude": 76.480156,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8133ba88",
+    "name": "Hindustan Petroleum",
+    "latitude": 9.582273,
+    "longitude": 76.521719,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ae879bbd",
+    "name": "Hindustan Petroleum Fuel",
+    "latitude": 9.62021,
+    "longitude": 76.533865,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ad90c971",
+    "name": "Hp",
+    "latitude": 9.579932,
+    "longitude": 76.520058,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ae1a4f5c",
+    "name": "Hp",
+    "latitude": 9.604775,
+    "longitude": 76.514745,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4e8484fe",
+    "name": "Hp",
+    "latitude": 9.63094,
+    "longitude": 76.51805,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-cbcac2d4",
+    "name": "Hp",
+    "latitude": 9.584656,
+    "longitude": 76.499199,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a32c989e",
+    "name": "Hp Marangattupilly",
+    "latitude": 9.747353,
+    "longitude": 76.609863,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-46bb1533",
+    "name": "Hp Petroleum",
+    "latitude": 9.588416,
+    "longitude": 76.539259,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4c63ee46",
+    "name": "Indian Oil",
+    "latitude": 9.704129,
+    "longitude": 76.543247,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a5489733",
+    "name": "Indian Oil",
+    "latitude": 9.666957,
+    "longitude": 76.610395,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-be769c2b",
+    "name": "Indian Oil",
+    "latitude": 9.628835,
+    "longitude": 76.537713,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-160b3e47",
+    "name": "Indian Oil",
+    "latitude": 9.568178,
+    "longitude": 76.520038,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f546177a",
+    "name": "Indian Oil",
+    "latitude": 9.689062,
+    "longitude": 76.635633,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-85f15066",
+    "name": "Indian Oil",
+    "latitude": 9.678602,
+    "longitude": 76.557891,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-99820305",
+    "name": "Indian Oil",
+    "latitude": 9.590229,
+    "longitude": 76.583006,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1101ab2b",
+    "name": "Indian Oil",
+    "latitude": 9.589083,
+    "longitude": 76.48778,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-eee5882f",
+    "name": "Indian Oil",
+    "latitude": 9.578756,
+    "longitude": 76.552956,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fb149147",
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 9.5583,
+    "longitude": 76.572178,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-74c56223",
+    "name": "Kunnel Fuels",
+    "latitude": 9.665175,
+    "longitude": 76.532216,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-edce9666",
+    "name": "Parangot Indian Oil Pump Vadavathoor",
+    "latitude": 9.589498,
+    "longitude": 76.559511,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c8ba26c0",
+    "name": "Ponmankal Petrol Pump",
+    "latitude": 9.624503,
+    "longitude": 76.512091,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-869dca91",
+    "name": "Puthenparampil Fuels",
+    "latitude": 9.650847,
+    "longitude": 76.562974,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-bc05153b",
+    "name": "Reliance Pump",
+    "latitude": 9.647167,
+    "longitude": 76.547662,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f568dd3e",
+    "name": "Surya Gayathri Fuels Kozhikomb",
+    "latitude": 9.732362,
+    "longitude": 76.627483,
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8750a20e",
+    "name": "Vallialil Petrolium Agencies Hp Petrol Pump",
+    "latitude": 9.631087,
+    "longitude": 76.60559,
+    "city": "Kottayam",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
@@ -9767,619 +9717,16 @@
     "longitude": 75.783577,
     "city": "Kozhikode",
     "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c534f910",
-    "name": "Bharat Petroleum",
-    "latitude": 11.316842,
-    "longitude": 75.997444,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-975f3cd6",
-    "name": "Bharat Petroleum",
-    "latitude": 11.270734,
-    "longitude": 75.777627,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1efa187f",
-    "name": "Bharat Petroleum",
-    "latitude": 11.251634,
-    "longitude": 75.77655,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-50bec816",
-    "name": "Bharat Petroleum Petrol Pump,Siva Sakthi Petroleum",
-    "latitude": 11.263241,
-    "longitude": 75.953963,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bd228a39",
-    "name": "Bharath Petrol Pump",
-    "latitude": 11.243239,
-    "longitude": 75.785179,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-40417457",
-    "name": "Bp",
-    "latitude": 11.291197,
-    "longitude": 75.862522,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e63167d0",
-    "name": "Cng Station",
-    "latitude": 11.337825,
-    "longitude": 75.81018,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7707162e",
-    "name": "Cng Station",
-    "latitude": 11.328151,
-    "longitude": 75.886297,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-988d43ac",
-    "name": "Cng Station",
-    "latitude": 11.261348,
-    "longitude": 75.793918,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-09d4ec40",
-    "name": "Cng Station",
-    "latitude": 11.260598,
-    "longitude": 75.780438,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-094ebc84",
-    "name": "Cng Station",
-    "latitude": 11.226206,
-    "longitude": 75.836542,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8a0af22b",
-    "name": "Cng Station",
-    "latitude": 11.249863,
-    "longitude": 75.783681,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-60e482d2",
-    "name": "Cng Station",
-    "latitude": 11.266169,
-    "longitude": 75.778813,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-180d7dc0",
-    "name": "Cng Station",
-    "latitude": 11.326046,
-    "longitude": 75.990067,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5fb79d02",
-    "name": "Cng Station",
-    "latitude": 11.311895,
-    "longitude": 75.79954,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d9fbcf3c",
-    "name": "Cng Station",
-    "latitude": 11.37574,
-    "longitude": 75.910324,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8cf59276",
-    "name": "Cng Station",
-    "latitude": 11.341553,
-    "longitude": 75.898831,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0d436f4f",
-    "name": "Cng Station",
-    "latitude": 11.304733,
-    "longitude": 75.868696,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-919e91fe",
-    "name": "Cng Station",
-    "latitude": 11.316633,
-    "longitude": 75.832538,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fc5d887b",
-    "name": "Esso",
-    "latitude": 11.395292,
-    "longitude": 75.923728,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4ae76b98",
-    "name": "Hindustan Perol Pump",
-    "latitude": 11.224975,
-    "longitude": 75.79184,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3a88eac0",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.296927,
-    "longitude": 75.845613,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-679b54e8",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.222168,
-    "longitude": 75.855628,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2d1e8269",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.332882,
-    "longitude": 75.892063,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ca8295f4",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.243802,
-    "longitude": 75.976628,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ca16e6ee",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.30453,
-    "longitude": 75.872277,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-57361ccf",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.308586,
-    "longitude": 75.881015,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9c303ba5",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.270122,
-    "longitude": 75.982324,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5492654a",
-    "name": "Hindustan Petroleum Mangala Fuels",
-    "latitude": 11.269591,
-    "longitude": 75.842604,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c053bf7f",
-    "name": "Hindustan Petroleum Petrol Pump",
-    "latitude": 11.250773,
-    "longitude": 75.832358,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-af97027e",
-    "name": "Hp",
-    "latitude": 11.368438,
-    "longitude": 75.859313,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f975a2b1",
-    "name": "Hp",
-    "latitude": 11.245839,
-    "longitude": 75.784936,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e852d9d3",
-    "name": "Hp",
-    "latitude": 11.258546,
-    "longitude": 75.801798,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-654608a0",
-    "name": "Hp",
-    "latitude": 11.328147,
-    "longitude": 75.809378,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-94d75bc4",
-    "name": "Hp",
-    "latitude": 11.328789,
-    "longitude": 75.769475,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-75d0ca89",
-    "name": "Hp",
-    "latitude": 11.389853,
-    "longitude": 75.979213,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0fbd5492",
-    "name": "Hp",
-    "latitude": 11.26259,
-    "longitude": 75.777048,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-96392716",
-    "name": "Hp Fuel Station",
-    "latitude": 11.201593,
-    "longitude": 75.816433,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-da881e87",
-    "name": "Hp Gas Depot",
-    "latitude": 11.318225,
-    "longitude": 75.79945,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-25f3c1bc",
-    "name": "Hp Petrol Pump Purakkattiri",
-    "latitude": 11.339778,
-    "longitude": 75.761336,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1d1bfcb0",
-    "name": "Iindian Oil Petrol Station",
-    "latitude": 11.269303,
-    "longitude": 75.861096,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0d0bc5d0",
-    "name": "Indian Oil",
-    "latitude": 11.391309,
-    "longitude": 75.761867,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-163a23f4",
-    "name": "Indian Oil",
-    "latitude": 11.308768,
-    "longitude": 75.910956,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2ab67f91",
-    "name": "Indian Oil",
-    "latitude": 11.314146,
-    "longitude": 75.99889,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-66437895",
-    "name": "Indian Oil",
-    "latitude": 11.242554,
-    "longitude": 75.773711,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a7ca8e55",
-    "name": "Indian Oil",
-    "latitude": 11.239099,
-    "longitude": 75.875302,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-138c897f",
-    "name": "Indian Oil Gas Station",
-    "latitude": 11.278086,
-    "longitude": 75.780449,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c3574662",
-    "name": "Indian Oil Petrol",
-    "latitude": 11.275875,
-    "longitude": 75.772049,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d50d6a66",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 11.291605,
-    "longitude": 75.815264,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-875530ee",
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 11.233683,
-    "longitude": 75.803157,
+    "name": "Indian Oil",
+    "latitude": 11.233687,
+    "longitude": 75.803221,
     "city": "Kozhikode",
     "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-83c30101",
-    "name": "Ioc",
-    "latitude": 11.234133,
-    "longitude": 75.846716,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bbd90e0f",
-    "name": "Janatha Petrol Pump",
-    "latitude": 11.222889,
-    "longitude": 75.792636,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0bfe1729",
-    "name": "Kattangal",
-    "latitude": 11.318197,
-    "longitude": 75.943604,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-66e84a24",
-    "name": "Kovoor Petrol Pump",
-    "latitude": 11.271093,
-    "longitude": 75.831986,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d47a51f6",
-    "name": "Manassery",
-    "latitude": 11.320349,
-    "longitude": 75.965499,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-096beac6",
-    "name": "Mavoor",
-    "latitude": 11.260095,
-    "longitude": 75.949752,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-69336a23",
-    "name": "Mrpl Petrol Pump",
-    "latitude": 11.369683,
-    "longitude": 75.759666,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7c4a5b75",
-    "name": "Nadakkave Pump",
-    "latitude": 11.273195,
-    "longitude": 75.777764,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-78277cd6",
-    "name": "Nayara",
-    "latitude": 11.359868,
-    "longitude": 75.904283,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-86c678bc",
-    "name": "Nayara",
-    "latitude": 11.311102,
-    "longitude": 75.782517,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f18bd435",
-    "name": "Nayara Energy",
-    "latitude": 11.334937,
-    "longitude": 75.944809,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1d7b6d05",
-    "name": "Nayara Petrol Pump",
-    "latitude": 11.367253,
-    "longitude": 75.958671,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-354f6508",
-    "name": "Omassery Indian Oil",
-    "latitude": 11.3676,
-    "longitude": 75.961013,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3ee36966",
-    "name": "Petrom",
-    "latitude": 11.269552,
-    "longitude": 75.78951,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-42efd620",
-    "name": "Relaince",
-    "latitude": 11.318762,
-    "longitude": 75.883928,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-53eadccd",
-    "name": "Reliance",
-    "latitude": 11.209639,
-    "longitude": 75.808078,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f102261a",
-    "name": "Super Petrol Bunk",
-    "latitude": 11.266895,
-    "longitude": 75.776496,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4560e112",
-    "name": "Thadambattuthazham Petrol Pump",
-    "latitude": 11.29654,
-    "longitude": 75.79195,
-    "city": "Kozhikode",
-    "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-d632f58c",
@@ -10415,7 +9762,277 @@
     "longitude": 76.073997,
     "city": "Malapppuram",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ddca662e",
+    "name": "Barath Petrolium",
+    "latitude": 11.032099,
+    "longitude": 76.061256,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7fb3a546",
+    "name": "Bharat Petroleum",
+    "latitude": 11.117575,
+    "longitude": 76.166988,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5e12ac19",
+    "name": "Bharat Petroleum",
+    "latitude": 11.091485,
+    "longitude": 76.065949,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-870839d1",
+    "name": "Cng Station",
+    "latitude": 11.132269,
+    "longitude": 76.114163,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4dff3a23",
+    "name": "Cng Station",
+    "latitude": 11.138511,
+    "longitude": 76.116646,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7bf89cd1",
+    "name": "Cng Station",
+    "latitude": 11.129581,
+    "longitude": 76.11509,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-23d8d702",
+    "name": "Cng Station",
+    "latitude": 11.124158,
+    "longitude": 76.122466,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f34c9802",
+    "name": "Cng Station",
+    "latitude": 11.040944,
+    "longitude": 76.08597,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7763ba05",
+    "name": "Cng Station",
+    "latitude": 11.051047,
+    "longitude": 76.074673,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-97d10976",
+    "name": "Cng Station",
+    "latitude": 11.00946,
+    "longitude": 76.013976,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d69a68b9",
+    "name": "Cng Station",
+    "latitude": 11.113798,
+    "longitude": 76.0509,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-28b2a11a",
+    "name": "Essar Fuel",
+    "latitude": 11.197059,
+    "longitude": 76.172472,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0f8b9965",
+    "name": "Essar Petrol Station Musliarangadi",
+    "latitude": 11.129643,
+    "longitude": 76.005717,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8d2e7718",
+    "name": "Hindustan Petrolium Valluvambram",
+    "latitude": 11.127693,
+    "longitude": 76.044947,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1fe3a54c",
+    "name": "Hp",
+    "latitude": 11.120574,
+    "longitude": 76.11793,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4ddcc18b",
+    "name": "Hp Petrol Muttippalam",
+    "latitude": 11.096528,
+    "longitude": 76.119238,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-94fa4a75",
+    "name": "Hp- Gas Station",
+    "latitude": 11.022585,
+    "longitude": 76.023549,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a177d8f2",
+    "name": "Indian Oil",
+    "latitude": 11.121049,
+    "longitude": 76.11393,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-aef93dfe",
+    "name": "Indian Oil",
+    "latitude": 11.030432,
+    "longitude": 76.105903,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-79c874e8",
+    "name": "Indian Oil Corporation Ioc",
+    "latitude": 11.129491,
+    "longitude": 76.040437,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ff5f9e7a",
+    "name": "Indian Oil Pump",
+    "latitude": 11.104297,
+    "longitude": 76.122116,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-05ebab8b",
+    "name": "Ioc",
+    "latitude": 11.064599,
+    "longitude": 76.028708,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-dedac11d",
+    "name": "Mammi Haji & Sons",
+    "latitude": 11.121032,
+    "longitude": 76.120042,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-dda4d5bc",
+    "name": "Nayara",
+    "latitude": 11.184698,
+    "longitude": 76.065171,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b8563a3a",
+    "name": "Nayara Fuel Station",
+    "latitude": 11.099186,
+    "longitude": 76.063919,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-764347e3",
+    "name": "Nayara Panayi",
+    "latitude": 11.082762,
+    "longitude": 76.109414,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3af5b7f6",
+    "name": "Petrol Pumb",
+    "latitude": 11.006564,
+    "longitude": 76.03695,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b2b35b62",
+    "name": "Petrol Pumb",
+    "latitude": 11.158558,
+    "longitude": 76.059908,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e8c50741",
+    "name": "Petrol Pump Indian Oil",
+    "latitude": 11.053129,
+    "longitude": 76.079469,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6f649aa9",
+    "name": "Rifa Petrol Station",
+    "latitude": 11.188712,
+    "longitude": 76.064586,
+    "city": "Malappuram",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-fb4b0fa0",
@@ -10433,7 +10050,7 @@
     "longitude": 76.578973,
     "city": "Manarcadu",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-2cfa5da8",
@@ -10589,6 +10206,15 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-1bfba128",
+    "name": "Hindustan Petroleum",
+    "latitude": 11.019604,
+    "longitude": 76.175036,
+    "city": "Mankada",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-7c301b85",
     "name": "Bharat Petroleum",
     "latitude": 10.115821,
@@ -10631,7 +10257,7 @@
     "longitude": 75.579071,
     "city": "Mattanur",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-42e7f9e1",
@@ -10670,13 +10296,292 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-96d30b58",
+    "name": "Acme Auto Gas",
+    "latitude": 12.318195,
+    "longitude": 76.663362,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-088b129b",
+    "name": "Aishwarya Petrol Bunk",
+    "latitude": 12.32386,
+    "longitude": 76.613008,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c533522a",
+    "name": "Aravind Service Station",
+    "latitude": 12.31112,
+    "longitude": 76.64473,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-daa5420c",
     "name": "Bharat Petroleum",
     "latitude": 12.268522,
     "longitude": 76.63716,
     "city": "Mysuru",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-21d92cec",
+    "name": "Bharat Petroleum",
+    "latitude": 12.427904,
+    "longitude": 76.69639,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fb98a339",
+    "name": "Bharat Petroleum",
+    "latitude": 12.353939,
+    "longitude": 76.612617,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c28e2516",
+    "name": "Bharat Petroleum",
+    "latitude": 12.390541,
+    "longitude": 76.590479,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-830c8fd1",
+    "name": "Bharat Petroleum",
+    "latitude": 12.366424,
+    "longitude": 76.662189,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5f67c956",
+    "name": "Bharat Petroleum",
+    "latitude": 12.322516,
+    "longitude": 76.672889,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9100a92c",
+    "name": "Bharat Petroleum",
+    "latitude": 12.446549,
+    "longitude": 76.589466,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4400a5ad",
+    "name": "Bharat Petroleum",
+    "latitude": 12.412854,
+    "longitude": 76.579584,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7952fc4d",
+    "name": "Bharat Petroleum",
+    "latitude": 12.334478,
+    "longitude": 76.593663,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-18998d4d",
+    "name": "Bharat Petroleum",
+    "latitude": 12.348424,
+    "longitude": 76.579823,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-15ae7843",
+    "name": "Bharat Petroleum",
+    "latitude": 12.350299,
+    "longitude": 76.638933,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5974a837",
+    "name": "Bharath Pertol",
+    "latitude": 12.295242,
+    "longitude": 76.625848,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-da871470",
+    "name": "Bharath Petroleum",
+    "latitude": 12.291156,
+    "longitude": 76.646861,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-968a16d6",
+    "name": "Bpcl Petrol Bunk",
+    "latitude": 12.308575,
+    "longitude": 76.669012,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-eee1d732",
+    "name": "Cng Station",
+    "latitude": 12.29325,
+    "longitude": 76.659017,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a7357f5f",
+    "name": "Cng Station",
+    "latitude": 12.282906,
+    "longitude": 76.64159,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1b01ac71",
+    "name": "Cng Station",
+    "latitude": 12.303996,
+    "longitude": 76.692822,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-65b06e97",
+    "name": "Cng Station",
+    "latitude": 12.331067,
+    "longitude": 76.645712,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-dafc4ac0",
+    "name": "Cng Station",
+    "latitude": 12.264193,
+    "longitude": 76.65756,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e3b69296",
+    "name": "Cng Station",
+    "latitude": 12.265553,
+    "longitude": 76.632992,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5e8466bc",
+    "name": "Cng Station",
+    "latitude": 12.301275,
+    "longitude": 76.652158,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-b825b57a",
+    "name": "Cng Station",
+    "latitude": 12.317034,
+    "longitude": 76.625554,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c456cd6e",
+    "name": "Cng Station",
+    "latitude": 12.294906,
+    "longitude": 76.705055,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-49410c50",
+    "name": "Cng Station",
+    "latitude": 12.350274,
+    "longitude": 76.657288,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7159f977",
+    "name": "Cng Station",
+    "latitude": 12.305054,
+    "longitude": 76.601632,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-61ab7f29",
+    "name": "Cng Station",
+    "latitude": 12.31156,
+    "longitude": 76.596376,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c3e97785",
+    "name": "Cng Station",
+    "latitude": 12.326664,
+    "longitude": 76.609827,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a7922db5",
+    "name": "Cng Station",
+    "latitude": 12.307397,
+    "longitude": 76.601473,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9ca93fc8",
+    "name": "Cng Station",
+    "latitude": 12.423272,
+    "longitude": 76.707164,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-657376bb",
@@ -10685,7 +10590,187 @@
     "longitude": 76.626227,
     "city": "Mysuru",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5cacf8b1",
+    "name": "Essar Fuels",
+    "latitude": 12.392024,
+    "longitude": 76.617481,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9758ca40",
+    "name": "Ganesh Petrol Bunk",
+    "latitude": 12.31285,
+    "longitude": 76.647475,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9dfe4e5b",
+    "name": "Hare Krishna Petrol / Gas Station",
+    "latitude": 12.306702,
+    "longitude": 76.689082,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1b808c41",
+    "name": "Hindustan Petrol",
+    "latitude": 12.33897,
+    "longitude": 76.616456,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-18a0d77c",
+    "name": "Hindustan Petrol",
+    "latitude": 12.357057,
+    "longitude": 76.661393,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e900641a",
+    "name": "Hindustan Petroleum",
+    "latitude": 12.287235,
+    "longitude": 76.650584,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1d2e8c0d",
+    "name": "Hindustan Petroleum",
+    "latitude": 12.392074,
+    "longitude": 76.626497,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-09ad4900",
+    "name": "Hoysala Auto Gas",
+    "latitude": 12.28587,
+    "longitude": 76.654886,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-23ec4111",
+    "name": "Hp",
+    "latitude": 12.313106,
+    "longitude": 76.644656,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f873ac3c",
+    "name": "Hp",
+    "latitude": 12.333284,
+    "longitude": 76.596937,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-dbedb275",
+    "name": "Hp",
+    "latitude": 12.364371,
+    "longitude": 76.609774,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-16cf2274",
+    "name": "Hp",
+    "latitude": 12.41916,
+    "longitude": 76.667762,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fb01ba89",
+    "name": "Hp",
+    "latitude": 12.429227,
+    "longitude": 76.697753,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a396b63c",
+    "name": "Hp",
+    "latitude": 12.44807,
+    "longitude": 76.592111,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5b211e7b",
+    "name": "Hp",
+    "latitude": 12.302632,
+    "longitude": 76.616218,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6a103e1f",
+    "name": "Hp",
+    "latitude": 12.330182,
+    "longitude": 76.65701,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d3dcdf69",
+    "name": "Indian Oil",
+    "latitude": 12.299309,
+    "longitude": 76.642985,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-39db2467",
+    "name": "Indian Oil",
+    "latitude": 12.293333,
+    "longitude": 76.645303,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-37fb2a86",
+    "name": "Indian Oil",
+    "latitude": 12.296437,
+    "longitude": 76.633582,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0975fe7b",
+    "name": "Indian Oil",
+    "latitude": 12.31842,
+    "longitude": 76.648779,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-6327e0f9",
@@ -10694,16 +10779,313 @@
     "longitude": 76.63332,
     "city": "Mysuru",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
-    "id": "cng-f8512cb2",
-    "name": "Vijaya Petrol Bunk",
-    "latitude": 12.312468,
-    "longitude": 76.647261,
+    "id": "cng-49459462",
+    "name": "Indian Oil",
+    "latitude": 12.416623,
+    "longitude": 76.685163,
     "city": "Mysuru",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-87a0fb26",
+    "name": "Indian Oil",
+    "latitude": 12.332721,
+    "longitude": 76.632753,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-022f0c70",
+    "name": "Indian Oil",
+    "latitude": 12.345711,
+    "longitude": 76.57406,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f797117a",
+    "name": "Indian Oil",
+    "latitude": 12.430753,
+    "longitude": 76.703038,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6c29dba0",
+    "name": "Indian Oil",
+    "latitude": 12.390405,
+    "longitude": 76.592939,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-46371d4a",
+    "name": "Indian Oil",
+    "latitude": 12.44173,
+    "longitude": 76.726813,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-baef8ba7",
+    "name": "Indian Oil",
+    "latitude": 12.2626,
+    "longitude": 76.60564,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-99958ce5",
+    "name": "Indian Oil",
+    "latitude": 12.312202,
+    "longitude": 76.63973,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-01744402",
+    "name": "Indian Oil",
+    "latitude": 12.395733,
+    "longitude": 76.582331,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-32494131",
+    "name": "Indian Oil",
+    "latitude": 12.363316,
+    "longitude": 76.6612,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8f5c46d8",
+    "name": "Indian Oil",
+    "latitude": 12.372182,
+    "longitude": 76.663594,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6ffa9f44",
+    "name": "Indian Oil",
+    "latitude": 12.262111,
+    "longitude": 76.656476,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-fd77094b",
+    "name": "Indian Oil Fuel Station",
+    "latitude": 12.325226,
+    "longitude": 76.658237,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-50ea0daf",
+    "name": "Jagadamba Petrol Bunk",
+    "latitude": 12.293489,
+    "longitude": 76.624539,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-27d8d620",
+    "name": "Mrpl",
+    "latitude": 12.356911,
+    "longitude": 76.580779,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-46c89a7e",
+    "name": "Nandi Petrol Bunk",
+    "latitude": 12.315748,
+    "longitude": 76.632528,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-64c7ab8d",
+    "name": "Nayara",
+    "latitude": 12.329265,
+    "longitude": 76.686571,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-92c3ae0f",
+    "name": "Nayara",
+    "latitude": 12.41889,
+    "longitude": 76.724841,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-144f384e",
+    "name": "Petrol Bunk",
+    "latitude": 12.286446,
+    "longitude": 76.62949,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7b492a6a",
+    "name": "Petrol Bunk",
+    "latitude": 12.323249,
+    "longitude": 76.635686,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-c9b1b8e3",
+    "name": "Petrol Bunk",
+    "latitude": 12.295369,
+    "longitude": 76.607759,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-20babc07",
+    "name": "Prema Petrol / Gas Station",
+    "latitude": 12.353813,
+    "longitude": 76.617062,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a35bc5b3",
+    "name": "S A R A Fuel Station",
+    "latitude": 12.274435,
+    "longitude": 76.623094,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d5dbcc20",
+    "name": "Shell",
+    "latitude": 12.320058,
+    "longitude": 76.661852,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-52b9ed5a",
+    "name": "Shell",
+    "latitude": 12.327884,
+    "longitude": 76.608311,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-6b7f237f",
+    "name": "Shree Ss Petrol / Gas Station",
+    "latitude": 12.301642,
+    "longitude": 76.635416,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f11ce214",
+    "name": "Sri Prabhudeva Service Station",
+    "latitude": 12.392753,
+    "longitude": 76.666958,
+    "city": "Mysuru",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-bbb7d181",
+    "name": "Cng Station",
+    "latitude": 12.200803,
+    "longitude": 76.664569,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d71809f2",
+    "name": "Cng Station",
+    "latitude": 12.168291,
+    "longitude": 76.794431,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-96b7ddc6",
+    "name": "Hp",
+    "latitude": 12.150224,
+    "longitude": 76.68207,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-43cc65a2",
+    "name": "Hp",
+    "latitude": 12.17331,
+    "longitude": 76.672545,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-59041267",
+    "name": "Indian Oil",
+    "latitude": 12.216068,
+    "longitude": 76.662131,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-294dd99f",
+    "name": "Indian Oil",
+    "latitude": 12.183086,
+    "longitude": 76.669198,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7fa5b3f4",
+    "name": "Shell",
+    "latitude": 12.245243,
+    "longitude": 76.659712,
+    "city": "Mysuru South",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-f047c390",
@@ -10796,13 +11178,292 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-feef10b7",
+    "name": "Balaji Fuels",
+    "latitude": 10.77234,
+    "longitude": 76.676976,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-06d69dcb",
+    "name": "Bharat Petroleum",
+    "latitude": 10.788685,
+    "longitude": 76.594939,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-b0e847bb",
     "name": "Bharat Petroleum",
     "latitude": 10.77269,
     "longitude": 76.672949,
     "city": "Palakkad",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d27d4380",
+    "name": "Bharat Petroleum",
+    "latitude": 10.797581,
+    "longitude": 76.639138,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-473d5a26",
+    "name": "Bharat Petroleum",
+    "latitude": 10.770743,
+    "longitude": 76.632544,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-01d82d93",
+    "name": "Cng Station",
+    "latitude": 10.769322,
+    "longitude": 76.643208,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8167ea15",
+    "name": "Cng Station",
+    "latitude": 10.774451,
+    "longitude": 76.653378,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-dcaff3f2",
+    "name": "Cng Station",
+    "latitude": 10.831082,
+    "longitude": 76.58551,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9b0ec0bf",
+    "name": "Cng Station",
+    "latitude": 10.801623,
+    "longitude": 76.633075,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e2b6857b",
+    "name": "Cng Station",
+    "latitude": 10.731605,
+    "longitude": 76.724355,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7109f93e",
+    "name": "Gasemart",
+    "latitude": 10.737907,
+    "longitude": 76.636012,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7b7056e0",
+    "name": "Hindustan Petroleum",
+    "latitude": 10.775836,
+    "longitude": 76.706373,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-bd33fae9",
+    "name": "Hindustan Petroleum",
+    "latitude": 10.773336,
+    "longitude": 76.69677,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-940ca59a",
+    "name": "Hp",
+    "latitude": 10.773631,
+    "longitude": 76.660059,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-74dd7b45",
+    "name": "Hp",
+    "latitude": 10.770003,
+    "longitude": 76.639271,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5699afb0",
+    "name": "Hp",
+    "latitude": 10.787313,
+    "longitude": 76.64242,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-17bdfad2",
+    "name": "Hp",
+    "latitude": 10.782486,
+    "longitude": 76.614593,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0f78f44c",
+    "name": "Hp",
+    "latitude": 10.761413,
+    "longitude": 76.663927,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-51c8e7c9",
+    "name": "Hp",
+    "latitude": 10.755965,
+    "longitude": 76.651507,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-200e5768",
+    "name": "Indian Oil",
+    "latitude": 10.82493,
+    "longitude": 76.669352,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0e35a0c4",
+    "name": "Indian Oil",
+    "latitude": 10.779132,
+    "longitude": 76.666202,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-362d6642",
+    "name": "Indian Oil Petrol",
+    "latitude": 10.769836,
+    "longitude": 76.667851,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-afbfa8f4",
+    "name": "Indian Oil Petrol",
+    "latitude": 10.785355,
+    "longitude": 76.603844,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-4f9da187",
+    "name": "Indian Oil Petrol Bunk",
+    "latitude": 10.764167,
+    "longitude": 76.660608,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e4de2971",
+    "name": "Indian Oil Pump",
+    "latitude": 10.789967,
+    "longitude": 76.649283,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5445d5fc",
+    "name": "Jeya Lakshmi Petroleum",
+    "latitude": 10.706496,
+    "longitude": 76.682827,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-9b9708f3",
+    "name": "Kms",
+    "latitude": 10.721316,
+    "longitude": 76.603027,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-5bab72df",
+    "name": "Motherland Fuels",
+    "latitude": 10.78133,
+    "longitude": 76.653928,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-bf9213c7",
+    "name": "Nayara Petrol Pump",
+    "latitude": 10.745337,
+    "longitude": 76.568718,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ffa72a6c",
+    "name": "Raji'S Petrolpump",
+    "latitude": 10.738197,
+    "longitude": 76.633319,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f1768b04",
+    "name": "Sarada Fuels - Indian Oil Petrol Pump",
+    "latitude": 10.699989,
+    "longitude": 76.738754,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-001c7d28",
+    "name": "Yemkay Gas Agency",
+    "latitude": 10.781657,
+    "longitude": 76.660631,
+    "city": "Palakkad",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-407bae70",
@@ -10820,7 +11481,7 @@
     "longitude": 76.404914,
     "city": "Pallikkara",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-d224728a",
@@ -10865,16 +11526,7 @@
     "longitude": 75.350774,
     "city": "Pappinisseri",
     "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-55c9a9a9",
-    "name": "Ioc",
-    "latitude": 11.358104,
-    "longitude": 75.858977,
-    "city": "Parannur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-18fe2649",
@@ -10937,7 +11589,7 @@
     "longitude": 75.277412,
     "city": "Pazhayangadi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-25c7cbe0",
@@ -10974,6 +11626,15 @@
     "city": "Pooyapally",
     "state": "Kerala",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-e7c41011",
+    "name": "Hp",
+    "latitude": 9.96866,
+    "longitude": 76.422275,
+    "city": "Puthencruz",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-c374cd8f",
@@ -11090,7 +11751,7 @@
     "longitude": 76.542243,
     "city": "Sankranthi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-c66a8d0b",
@@ -11750,15 +12411,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-265c6bb9",
-    "name": "Aal Park Hp",
-    "latitude": 10.537238,
-    "longitude": 76.278536,
-    "city": "Thrissur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-fdef4dc5",
     "name": "Bharat Petroleum",
     "latitude": 10.522877,
@@ -12056,15 +12708,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-02f2a8d2",
-    "name": "Indian Oil",
-    "latitude": 10.549451,
-    "longitude": 76.303615,
-    "city": "Thrissur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-59ffe456",
     "name": "Indian Oil Fuel Station",
     "latitude": 10.596693,
@@ -12142,267 +12785,6 @@
     "latitude": 10.464248,
     "longitude": 76.265954,
     "city": "Thrissur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-39c2c531",
-    "name": "Bharat Petroleum",
-    "latitude": 11.061054,
-    "longitude": 77.389045,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dfbe4542",
-    "name": "Bharat Petroleum",
-    "latitude": 11.081558,
-    "longitude": 77.367005,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f1489ead",
-    "name": "Bharat Petroleum",
-    "latitude": 11.108769,
-    "longitude": 77.343451,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-449006e5",
-    "name": "Bharat Petroleum",
-    "latitude": 11.117043,
-    "longitude": 77.334337,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0a4582dc",
-    "name": "Cng Station",
-    "latitude": 11.147917,
-    "longitude": 77.345896,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f8d6f98e",
-    "name": "Cng Station",
-    "latitude": 11.208111,
-    "longitude": 77.363427,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-567f7832",
-    "name": "Cng Station",
-    "latitude": 11.199161,
-    "longitude": 77.41455,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-2e9fdc1f",
-    "name": "Cng Station",
-    "latitude": 11.159848,
-    "longitude": 77.339842,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3688fa1f",
-    "name": "Cng Station",
-    "latitude": 11.174638,
-    "longitude": 77.262283,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c19b1923",
-    "name": "Hp",
-    "latitude": 11.067076,
-    "longitude": 77.381147,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5a25bacd",
-    "name": "Hp",
-    "latitude": 11.098277,
-    "longitude": 77.39444,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f5b34125",
-    "name": "Hp",
-    "latitude": 11.100201,
-    "longitude": 77.378862,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-745a0c88",
-    "name": "Hp",
-    "latitude": 11.132348,
-    "longitude": 77.32638,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5988c545",
-    "name": "Hp Bunk",
-    "latitude": 11.194667,
-    "longitude": 77.29433,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-24a96ea5",
-    "name": "Hp Petrol",
-    "latitude": 11.203196,
-    "longitude": 77.336049,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c8ec7180",
-    "name": "Indian Oil",
-    "latitude": 11.169337,
-    "longitude": 77.30241,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ac7de595",
-    "name": "Indian Oil",
-    "latitude": 11.136826,
-    "longitude": 77.321659,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4fa385d4",
-    "name": "Indian Oil",
-    "latitude": 11.126173,
-    "longitude": 77.329184,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-48fd0176",
-    "name": "Indian Oil",
-    "latitude": 11.10647,
-    "longitude": 77.342279,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-80abf16a",
-    "name": "Indian Oil",
-    "latitude": 11.084039,
-    "longitude": 77.35807,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-130d3826",
-    "name": "Indian Oil",
-    "latitude": 11.075174,
-    "longitude": 77.369246,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3dd8b64c",
-    "name": "Indian Oil",
-    "latitude": 11.056048,
-    "longitude": 77.328607,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b2d0abca",
-    "name": "Indian Oil",
-    "latitude": 11.100136,
-    "longitude": 77.382858,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-0376518d",
-    "name": "Indian Oil",
-    "latitude": 11.103144,
-    "longitude": 77.364401,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e43144c4",
-    "name": "Indian Oil",
-    "latitude": 11.140508,
-    "longitude": 77.315245,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d04ae909",
-    "name": "Indian Oil",
-    "latitude": 11.096869,
-    "longitude": 77.355544,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-295aced8",
-    "name": "Jio Bp",
-    "latitude": 11.15395,
-    "longitude": 77.309169,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cdb616d4",
-    "name": "Reliance Smartbazaar",
-    "latitude": 11.060241,
-    "longitude": 77.33548,
-    "city": "Tiruppur",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-95382808",
-    "name": "இநதியன ஆயில பஙக",
-    "latitude": 11.185329,
-    "longitude": 77.2817,
-    "city": "Tiruppur",
     "state": "Kerala",
     "source": "cgd_inferred"
   },
@@ -12512,7 +12894,7 @@
     "longitude": 76.276508,
     "city": "Vaduthala Kochi",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-b8cef752",
@@ -12629,16 +13011,7 @@
     "longitude": 75.768685,
     "city": "calicut",
     "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4e350bcc",
-    "name": "Reliance Petroleum",
-    "latitude": 11.301687,
-    "longitude": 75.762082,
-    "city": "calicut",
-    "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-38a1354f",
@@ -12659,6 +13032,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-0f535d1d",
+    "name": "Hp Petroleum Chattiparamba",
+    "latitude": 11.000796,
+    "longitude": 76.089613,
+    "city": "chattipparambu",
+    "state": "Kerala",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-ef336222",
     "name": "Nayara",
     "latitude": 9.139561,
@@ -12668,15 +13050,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-c996dd0e",
-    "name": "Arc Bharat Petroleum",
-    "latitude": 11.027585,
-    "longitude": 76.951444,
-    "city": "coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-e9418a4d",
     "name": "Essar",
     "latitude": 11.237628,
@@ -12684,15 +13057,6 @@
     "city": "coimbatore",
     "state": "Kerala",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-d3e3bfe2",
-    "name": "Hindustan Petroleum",
-    "latitude": 11.053988,
-    "longitude": 77.014461,
-    "city": "coimbatore",
-    "state": "Kerala",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-7cdb1048",
@@ -12719,7 +13083,7 @@
     "longitude": 76.950993,
     "city": "coimbatore",
     "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-7dfef9ca",
@@ -12755,7 +13119,7 @@
     "longitude": 75.97292,
     "city": "edavannappara",
     "state": "Kerala",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-64428899",
@@ -12845,7 +13209,7 @@
     "longitude": 76.598777,
     "city": "kuzhalmannam",
     "state": "Kerala",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-a09fd407",
@@ -12855,6 +13219,15 @@
     "city": "l",
     "state": "Kerala",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-eaf87d72",
+    "name": "Cng Station",
+    "latitude": 11.018666,
+    "longitude": 76.119965,
+    "city": "makkaraparamba",
+    "state": "Kerala",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-b20b5db1",
@@ -12873,15 +13246,6 @@
     "city": "pallichal",
     "state": "Kerala",
     "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8ece66ed",
-    "name": "Indian Oil Pump",
-    "latitude": 9.569239,
-    "longitude": 76.633534,
-    "city": "pampady",
-    "state": "Kerala",
-    "source": "all_india_fuel"
   },
   {
     "id": "cng-edd074c1",
@@ -13015,15 +13379,6 @@
     "latitude": 8.503512,
     "longitude": 77.022871,
     "city": "vilavoorkal",
-    "state": "Kerala",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f759ee25",
-    "name": "Bharath Petroleum",
-    "latitude": 11.021919,
-    "longitude": 76.998212,
-    "city": "கோயம்புத்தூர்",
     "state": "Kerala",
     "source": "cgd_inferred"
   },

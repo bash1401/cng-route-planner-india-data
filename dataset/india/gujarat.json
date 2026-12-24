@@ -33,8 +33,7 @@
     "longitude": 72.443245,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-38782b88",
@@ -100,6 +99,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-b240436b",
+    "name": "Bharat Petroleum",
+    "latitude": 23.020302,
+    "longitude": 72.559408,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-9cae3af2",
     "name": "Bharat Petroleum",
     "latitude": 23.213861,
@@ -115,8 +123,7 @@
     "longitude": 72.440781,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "sh-41, Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-d2eb9c9a",
@@ -125,8 +132,7 @@
     "longitude": 72.408946,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Ahmedabad Palanpur State Highway SH41, Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-c5d5c7ae",
@@ -153,18 +159,7 @@
     "longitude": 71.723137,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "NH-41, Gujarat"
-  },
-  {
-    "id": "cng-63e2e943",
-    "name": "Cng",
-    "latitude": 22.56408,
-    "longitude": 71.717619,
-    "city": "",
-    "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-560e170c",
@@ -173,8 +168,7 @@
     "longitude": 73.052773,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-eff29627",
@@ -183,8 +177,7 @@
     "longitude": 71.085541,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "National Highway 8A, Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-09bd614e",
@@ -193,8 +186,7 @@
     "longitude": 72.52955,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-150189f1",
@@ -203,8 +195,7 @@
     "longitude": 73.160338,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-9eae16fa",
@@ -213,8 +204,7 @@
     "longitude": 72.206306,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-751fd0a8",
@@ -223,8 +213,7 @@
     "longitude": 71.815088,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-345d2128",
@@ -233,8 +222,7 @@
     "longitude": 72.928869,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-862cddda",
@@ -261,8 +249,7 @@
     "longitude": 72.35461,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Bechraji road, Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-3805978b",
@@ -318,9 +305,16 @@
     "longitude": 71.797888,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "lakhtar road, Gujarat",
-    "operator": "Gujarat Gas"
+    "source": "osm_allstations"
+  },
+  {
+    "id": "cng-63e2e943",
+    "name": "Gujarat Gas Cng",
+    "latitude": 22.56408,
+    "longitude": 71.717619,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm_allstations"
   },
   {
     "id": "cng-97c644dd",
@@ -329,9 +323,7 @@
     "longitude": 71.605548,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat",
-    "operator": "Gujarat Gas"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-7cd8a6e6",
@@ -340,9 +332,7 @@
     "longitude": 70.859745,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Gujarat",
-    "operator": "Gujarat Gas"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-72a7f0a8",
@@ -399,19 +389,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-9fbf6256",
+    "id": "cng-3ea1423d",
     "name": "Indian Oil",
-    "latitude": 21.525964,
-    "longitude": 70.458757,
+    "latitude": 20.824457,
+    "longitude": 71.040772,
     "city": "",
     "state": "Gujarat",
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-3ea1423d",
+    "id": "cng-27b660a8",
     "name": "Indian Oil",
-    "latitude": 20.824457,
-    "longitude": 71.040772,
+    "latitude": 22.269921,
+    "longitude": 70.741599,
     "city": "",
     "state": "Gujarat",
     "source": "all_india_fuel"
@@ -579,6 +569,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-770775bd",
+    "name": "Indian Oil",
+    "latitude": 24.59749,
+    "longitude": 73.693238,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-e30a1c30",
     "name": "Indian Oil",
     "latitude": 23.509778,
@@ -624,10 +623,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-366cccb9",
+    "name": "Indian Oil",
+    "latitude": 24.590622,
+    "longitude": 73.692042,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-6b3cbfc4",
     "name": "Indian Oil",
     "latitude": 22.86099,
     "longitude": 72.807349,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-568b4f94",
+    "name": "Indian Oil",
+    "latitude": 24.580246,
+    "longitude": 73.697338,
     "city": "",
     "state": "Gujarat",
     "source": "all_india_fuel"
@@ -687,6 +704,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-1978ce94",
+    "name": "Indian Oil Petroleum",
+    "latitude": 22.355453,
+    "longitude": 70.934793,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-d73610b4",
     "name": "Indian Petroleum",
     "latitude": 22.574529,
@@ -709,6 +735,15 @@
     "name": "Indianoil",
     "latitude": 22.104991,
     "longitude": 69.263466,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-c8498932",
+    "name": "Indianoil",
+    "latitude": 24.694355,
+    "longitude": 73.636548,
     "city": "",
     "state": "Gujarat",
     "source": "all_india_fuel"
@@ -741,6 +776,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-a5494056",
+    "name": "Nayara",
+    "latitude": 24.606455,
+    "longitude": 73.690051,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-2b97279d",
     "name": "Nayara Energy",
     "latitude": 21.351278,
@@ -768,6 +812,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-5cf3d6f5",
+    "name": "Nayara Petrol",
+    "latitude": 23.126828,
+    "longitude": 72.556207,
+    "city": "",
+    "state": "Gujarat",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-ce0ed8c9",
     "name": "Nayra Energy",
     "latitude": 23.221086,
@@ -783,8 +836,7 @@
     "longitude": 72.377049,
     "city": "",
     "state": "Gujarat",
-    "source": "osm",
-    "address": "Ahmedabad Palanpur State Highway SH41, Gujarat"
+    "source": "osm_allstations"
   },
   {
     "id": "cng-5a71e9b7",
@@ -872,10 +924,10 @@
     "operator": "Torrent"
   },
   {
-    "id": "cng-f506d854",
+    "id": "cng-fc685165",
     "name": "Hindustan Petroleum",
-    "latitude": 23.014823,
-    "longitude": 72.478957,
+    "latitude": 23.014881,
+    "longitude": 72.47889,
     "city": "AHMEDABDA",
     "state": "Gujarat",
     "source": "cgd_inferred"
@@ -921,15 +973,6 @@
     "name": "Bharat Petroleum",
     "latitude": 23.076537,
     "longitude": 72.523473,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b240436b",
-    "name": "Bharat Petroleum",
-    "latitude": 23.020302,
-    "longitude": 72.559408,
     "city": "Ahmedabad",
     "state": "Gujarat",
     "source": "cgd_inferred"
@@ -1187,33 +1230,6 @@
     "source": "atgl"
   },
   {
-    "id": "cng-1846d4ee",
-    "name": "Hindustan Petroleum",
-    "latitude": 23.014273,
-    "longitude": 72.469909,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e893f026",
-    "name": "Hindustan Petroleum Corporation Limited",
-    "latitude": 23.017725,
-    "longitude": 72.518775,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bbfea93f",
-    "name": "Hindustan Petroleum Corporation Limited",
-    "latitude": 23.010268,
-    "longitude": 72.47546,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-e127edc3",
     "name": "Hp Fuel Station",
     "latitude": 23.033111,
@@ -1290,15 +1306,6 @@
     "name": "Nayara",
     "latitude": 23.111645,
     "longitude": 72.50221,
-    "city": "Ahmedabad",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5cf3d6f5",
-    "name": "Nayara Petrol",
-    "latitude": 23.126828,
-    "longitude": 72.556207,
     "city": "Ahmedabad",
     "state": "Gujarat",
     "source": "cgd_inferred"
@@ -2060,6 +2067,24 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-9fbf6256",
+    "name": "Indian Oil",
+    "latitude": 21.525964,
+    "longitude": 70.458757,
+    "city": "Junagadh",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d1bb29ee",
+    "name": "Lpg",
+    "latitude": 21.527361,
+    "longitude": 70.433706,
+    "city": "Junagadh",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-4dc08ebe",
     "name": "Gandhi Petrol Pump",
     "latitude": 22.609163,
@@ -2213,6 +2238,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-26908687",
+    "name": "Cng Station",
+    "latitude": 22.812131,
+    "longitude": 70.871893,
+    "city": "Morbi",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-0bc20354",
     "name": "Hindustan Petroleum Corporation Limited",
     "latitude": 23.226003,
@@ -2220,6 +2254,24 @@
     "city": "Mota Chiloda",
     "state": "Gujarat",
     "source": "atgl"
+  },
+  {
+    "id": "cng-fb676092",
+    "name": "Petrol Pump",
+    "latitude": 24.170503,
+    "longitude": 72.435833,
+    "city": "Palanpur",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-427651f7",
+    "name": "Auto Lpg Gas Station",
+    "latitude": 23.832764,
+    "longitude": 72.120297,
+    "city": "Patan",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-e7ddad88",
@@ -2292,60 +2344,6 @@
     "city": "Rajkot",
     "state": "Gujarat",
     "source": "atgl"
-  },
-  {
-    "id": "cng-00a049e5",
-    "name": "Fuel Hp",
-    "latitude": 22.33425,
-    "longitude": 70.887418,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-75e66b77",
-    "name": "Hp Petrol",
-    "latitude": 22.297837,
-    "longitude": 70.801305,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-fa7b43c0",
-    "name": "Hp Petrol Pump",
-    "latitude": 22.340592,
-    "longitude": 70.908267,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b9b9a779",
-    "name": "Indian Oil",
-    "latitude": 22.325079,
-    "longitude": 70.853262,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-27b660a8",
-    "name": "Indian Oil",
-    "latitude": 22.269921,
-    "longitude": 70.741599,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1978ce94",
-    "name": "Indian Oil Petroleum",
-    "latitude": 22.355453,
-    "longitude": 70.934793,
-    "city": "Rajkot",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-550645be",
@@ -2843,150 +2841,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-5007bf1a",
-    "name": "Bharat Petroleum",
-    "latitude": 24.590694,
-    "longitude": 73.689711,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f48aa9c9",
-    "name": "Bharat Petroleum",
-    "latitude": 24.581794,
-    "longitude": 73.720676,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-66753298",
-    "name": "Bharat Petroleum",
-    "latitude": 24.574824,
-    "longitude": 73.699862,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e8ad25eb",
-    "name": "Cng Station",
-    "latitude": 24.565303,
-    "longitude": 73.693714,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9921454c",
-    "name": "Cng Station",
-    "latitude": 24.639006,
-    "longitude": 73.715869,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-514ca526",
-    "name": "Cng Station",
-    "latitude": 24.607257,
-    "longitude": 73.698586,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7dd72b70",
-    "name": "Cng Station",
-    "latitude": 24.561371,
-    "longitude": 73.693468,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-64e356a2",
-    "name": "Hindustan Petroleum",
-    "latitude": 24.594668,
-    "longitude": 73.769658,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d6c8dfa5",
-    "name": "Hp",
-    "latitude": 24.58156,
-    "longitude": 73.69638,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8c9398a8",
-    "name": "Hp Petrol Pump",
-    "latitude": 24.590402,
-    "longitude": 73.694672,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c6effcb0",
-    "name": "Hp Petrol Pump",
-    "latitude": 24.591902,
-    "longitude": 73.711392,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-be23305f",
-    "name": "India Oil",
-    "latitude": 24.66761,
-    "longitude": 73.66061,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-770775bd",
-    "name": "Indian Oil",
-    "latitude": 24.59749,
-    "longitude": 73.693238,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-366cccb9",
-    "name": "Indian Oil",
-    "latitude": 24.590622,
-    "longitude": 73.692042,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c8498932",
-    "name": "Indianoil",
-    "latitude": 24.694355,
-    "longitude": 73.636548,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-a5494056",
-    "name": "Nayara",
-    "latitude": 24.606455,
-    "longitude": 73.690051,
-    "city": "Udaipur",
-    "state": "Gujarat",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-238f9f19",
     "name": "Adani Cng",
     "latitude": 22.379562,
@@ -3470,7 +3324,7 @@
     "longitude": 73.704279,
     "city": "udaipur",
     "state": "Gujarat",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-d1b81389",
