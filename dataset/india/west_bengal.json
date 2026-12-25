@@ -1365,7 +1365,7 @@
     "longitude": 86.961073,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-ee4096b3",
@@ -1374,7 +1374,7 @@
     "longitude": 86.924086,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-831f92a3",
@@ -1392,7 +1392,7 @@
     "longitude": 86.893346,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-bb6c69ef",
@@ -1404,10 +1404,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-32ceebab",
+    "id": "cng-d3101733",
     "name": "Hp",
-    "latitude": 21.510713,
-    "longitude": 86.902832,
+    "latitude": 21.510811,
+    "longitude": 86.902958,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -1419,7 +1419,7 @@
     "longitude": 86.865227,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-6f61d86f",
@@ -1437,7 +1437,16 @@
     "longitude": 86.925265,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-83c895a0",
+    "name": "Jio-Bp",
+    "latitude": 21.513009,
+    "longitude": 86.90014,
+    "city": "Balasore",
+    "state": "West Bengal",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-d37e6831",
@@ -1446,7 +1455,7 @@
     "longitude": 86.881226,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-78a08732",
@@ -1464,7 +1473,16 @@
     "longitude": 86.927491,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f45b765d",
+    "name": "Raut Enterprises",
+    "latitude": 21.545535,
+    "longitude": 86.910662,
+    "city": "Balasore",
+    "state": "West Bengal",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-d193cced",
@@ -1473,7 +1491,7 @@
     "longitude": 86.944278,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-0cd11f7a",
@@ -1491,7 +1509,7 @@
     "longitude": 87.007037,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-e5966d10",
@@ -1501,6 +1519,15 @@
     "city": "Balasore",
     "state": "West Bengal",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8dc5dd87",
+    "name": "Sricharan Service Station",
+    "latitude": 21.48209,
+    "longitude": 86.886497,
+    "city": "Balasore",
+    "state": "West Bengal",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-9af8f0a9",
@@ -2598,7 +2625,7 @@
     "longitude": 87.020842,
     "city": "Rupsa",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-c78bb42a",

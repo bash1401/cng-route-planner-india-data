@@ -54,15 +54,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-bacaeab0",
-    "name": "Bharat Petroleum",
-    "latitude": 20.407953,
-    "longitude": 85.880254,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-98c17f32",
     "name": "Bharat Petroleum",
     "latitude": 20.651562,
@@ -112,15 +103,6 @@
     "name": "Bharat Petroleum",
     "latitude": 20.30687,
     "longitude": 86.318221,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-1d359ab1",
-    "name": "Bharat Petroleum",
-    "latitude": 20.41078,
-    "longitude": 86.012139,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -265,15 +247,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-01cc97c0",
-    "name": "Indian Oil",
-    "latitude": 20.478722,
-    "longitude": 85.859191,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-255715c6",
     "name": "Indian Oil",
     "latitude": 20.021545,
@@ -328,15 +301,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-a1a6df43",
-    "name": "Indian Oil",
-    "latitude": 20.423905,
-    "longitude": 85.98585,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-35893973",
     "name": "Indian Oil",
     "latitude": 20.121202,
@@ -355,37 +319,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-ef54b269",
-    "name": "Indian Oil",
-    "latitude": 20.497117,
-    "longitude": 85.922117,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8d30ad89",
-    "name": "Indian Oil",
-    "latitude": 20.420727,
-    "longitude": 85.879634,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-083d24df",
     "name": "Indian Oil",
     "latitude": 20.924019,
     "longitude": 86.247948,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-08e5ef6f",
-    "name": "Indian Oil",
-    "latitude": 20.520537,
-    "longitude": 85.933761,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -418,15 +355,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-e0af5e6e",
-    "name": "Indian Oil",
-    "latitude": 20.559688,
-    "longitude": 85.999941,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-407ec183",
     "name": "Indian Oil",
     "latitude": 20.904392,
@@ -449,15 +377,6 @@
     "name": "Indian Oil",
     "latitude": 20.80584,
     "longitude": 86.175635,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3681c979",
-    "name": "Indian Oil",
-    "latitude": 20.425157,
-    "longitude": 85.879071,
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -571,15 +490,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-a6009140",
-    "name": "Petrol Pump",
-    "latitude": 20.527401,
-    "longitude": 85.911244,
-    "city": "",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-28f2ef7e",
     "name": "Pradhan Filling Station",
     "latitude": 20.637419,
@@ -632,6 +542,15 @@
     "city": "Aludandapatna",
     "state": "Odisha",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-e81f9ba4",
+    "name": "Cng Station",
+    "latitude": 20.923459,
+    "longitude": 85.146722,
+    "city": "Angul",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-ac35bcdc",
@@ -1099,7 +1018,7 @@
     "longitude": 85.849093,
     "city": "CDA Sector-1",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-0a9e7d37",
@@ -1109,6 +1028,33 @@
     "city": "Charichhaka",
     "state": "Odisha",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-3ed85f95",
+    "name": "Bajrakabati Road Petro Pump",
+    "latitude": 20.465582,
+    "longitude": 85.886684,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-bacaeab0",
+    "name": "Bharat Petroleum",
+    "latitude": 20.407953,
+    "longitude": 85.880254,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1d359ab1",
+    "name": "Bharat Petroleum",
+    "latitude": 20.41078,
+    "longitude": 86.012139,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-76a95d52",
@@ -1129,13 +1075,94 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-08ca2697",
+    "name": "Hindustan Petroleum",
+    "latitude": 20.498751,
+    "longitude": 85.925798,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ee5e6456",
+    "name": "Hindustan Petroleum",
+    "latitude": 20.553192,
+    "longitude": 85.989506,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-01cc97c0",
+    "name": "Indian Oil",
+    "latitude": 20.478722,
+    "longitude": 85.859191,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a1a6df43",
+    "name": "Indian Oil",
+    "latitude": 20.423905,
+    "longitude": 85.98585,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-48bb0de1",
     "name": "Indian Oil",
     "latitude": 20.454656,
     "longitude": 85.91111,
     "city": "Cuttack",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-ef54b269",
+    "name": "Indian Oil",
+    "latitude": 20.497117,
+    "longitude": 85.922117,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8d30ad89",
+    "name": "Indian Oil",
+    "latitude": 20.420727,
+    "longitude": 85.879634,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-08e5ef6f",
+    "name": "Indian Oil",
+    "latitude": 20.520537,
+    "longitude": 85.933761,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-e0af5e6e",
+    "name": "Indian Oil",
+    "latitude": 20.559688,
+    "longitude": 85.999941,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-3681c979",
+    "name": "Indian Oil",
+    "latitude": 20.425157,
+    "longitude": 85.879071,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-ee1e1459",
@@ -1153,7 +1180,7 @@
     "longitude": 85.885854,
     "city": "Cuttack",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-663eaed9",
@@ -1163,6 +1190,15 @@
     "city": "Cuttack",
     "state": "Odisha",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a6009140",
+    "name": "Petrol Pump",
+    "latitude": 20.527401,
+    "longitude": 85.911244,
+    "city": "Cuttack",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-7495bb64",
@@ -1486,7 +1522,16 @@
     "longitude": 85.863002,
     "city": "Puri",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f7f2e91a",
+    "name": "Bata Mangala Petrol Station",
+    "latitude": 19.838651,
+    "longitude": 85.836714,
+    "city": "Puri",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-1ac81894",
@@ -1495,7 +1540,7 @@
     "longitude": 85.946616,
     "city": "Puri",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-2af65ff7",
@@ -1504,7 +1549,7 @@
     "longitude": 85.817121,
     "city": "Puri",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-90227946",
@@ -1513,7 +1558,25 @@
     "longitude": 85.830388,
     "city": "Puri",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-820c0e4b",
+    "name": "Gulu Gugu Filling Station",
+    "latitude": 19.887088,
+    "longitude": 85.803393,
+    "city": "Puri",
+    "state": "Odisha",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a3213f7e",
+    "name": "Hindustan Gasoline",
+    "latitude": 19.824631,
+    "longitude": 85.853898,
+    "city": "Puri",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-45345ecf",
@@ -1522,7 +1585,7 @@
     "longitude": 85.85755,
     "city": "Puri",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-574ee690",
@@ -1531,7 +1594,16 @@
     "longitude": 85.836999,
     "city": "Puri",
     "state": "Odisha",
-    "source": "all_india_fuel"
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-cb3f2cb8",
+    "name": "Indian Oil",
+    "latitude": 19.815541,
+    "longitude": 85.840614,
+    "city": "Puri",
+    "state": "Odisha",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-237e9ce8",
@@ -1565,15 +1637,6 @@
     "name": "Indian Oil",
     "latitude": 19.96209,
     "longitude": 86.192665,
-    "city": "Puri",
-    "state": "Odisha",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-cb3f2cb8",
-    "name": "Indian Oil",
-    "latitude": 19.815541,
-    "longitude": 85.840614,
     "city": "Puri",
     "state": "Odisha",
     "source": "all_india_fuel"

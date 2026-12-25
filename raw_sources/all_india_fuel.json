@@ -23112,6 +23112,14 @@
     "source": "all_india_fuel"
   },
   {
+    "name": "Down Town Petro Plaza",
+    "latitude": 30.305195,
+    "longitude": 75.424981,
+    "city": "",
+    "state": "Punjab",
+    "source": "all_india_fuel"
+  },
+  {
     "name": "Indian Oil",
     "latitude": 30.87547,
     "longitude": 75.837379,
@@ -38960,9 +38968,17 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Bharat Petroleum",
-    "latitude": 22.678442,
-    "longitude": 75.877844,
+    "name": "H.S. Road Carrier Petrol Pump",
+    "latitude": 22.678478,
+    "longitude": 75.877847,
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Rr Fuels",
+    "latitude": 22.695401,
+    "longitude": 75.865773,
     "city": "Indore",
     "state": "Madhya Pradesh",
     "source": "all_india_fuel"
@@ -39371,14 +39387,6 @@
     "name": "Indian Oil Petrol Pump",
     "latitude": 22.419502,
     "longitude": 75.595301,
-    "city": "",
-    "state": "Madhya Pradesh",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Indian Oil Petrol Pump",
-    "latitude": 22.695733,
-    "longitude": 75.865587,
     "city": "",
     "state": "Madhya Pradesh",
     "source": "all_india_fuel"
@@ -40299,6 +40307,14 @@
     "name": "Bharat Petroleum",
     "latitude": 23.253157,
     "longitude": 77.425872,
+    "city": "",
+    "state": "Madhya Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Gupta Fuels",
+    "latitude": 21.298416,
+    "longitude": 76.191143,
     "city": "",
     "state": "Madhya Pradesh",
     "source": "all_india_fuel"
@@ -43880,14 +43896,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "CNG Station",
-    "latitude": 19.213694,
-    "longitude": 72.837267,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Indian Oil Petrol Pump",
     "latitude": 19.971656,
     "longitude": 73.773497,
@@ -44075,14 +44083,6 @@
     "name": "CNG Station",
     "latitude": 19.290763,
     "longitude": 72.862833,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
-    "name": "Sk Cng Gas Station",
-    "latitude": 19.149027,
-    "longitude": 72.839974,
     "city": "",
     "state": "Maharashtra",
     "source": "all_india_fuel"
@@ -44768,14 +44768,6 @@
     "source": "all_india_fuel"
   },
   {
-    "name": "Gupta Fuels",
-    "latitude": 21.298416,
-    "longitude": 76.191143,
-    "city": "",
-    "state": "Madhya Pradesh",
-    "source": "all_india_fuel"
-  },
-  {
     "name": "Indian Oil",
     "latitude": 19.032817,
     "longitude": 73.086874,
@@ -45348,6 +45340,22 @@
     "latitude": 19.849509,
     "longitude": 75.268644,
     "city": "Tisgaon",
+    "state": "Maharashtra",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 19.21359,
+    "longitude": 72.837347,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "all_india_fuel"
+  },
+  {
+    "name": "Sk Cng Gas Station",
+    "latitude": 19.149044,
+    "longitude": 72.839952,
+    "city": "",
     "state": "Maharashtra",
     "source": "all_india_fuel"
   },

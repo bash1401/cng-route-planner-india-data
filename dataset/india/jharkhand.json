@@ -9,6 +9,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-c08c2810",
+    "name": "Bharat Petroleum",
+    "latitude": 24.69713,
+    "longitude": 84.960859,
+    "city": "",
+    "state": "Jharkhand",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-6188b9bb",
     "name": "Bharat Petroleum",
     "latitude": 24.748867,
@@ -22,15 +31,6 @@
     "name": "Bharat Petroleum",
     "latitude": 24.734111,
     "longitude": 84.412044,
-    "city": "",
-    "state": "Jharkhand",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-8bac7d58",
-    "name": "Bharat Petroleum",
-    "latitude": 22.338573,
-    "longitude": 87.325822,
     "city": "",
     "state": "Jharkhand",
     "source": "all_india_fuel"
@@ -315,15 +315,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-b9b3f576",
-    "name": "Indian Oil",
-    "latitude": 23.537117,
-    "longitude": 87.293612,
-    "city": "",
-    "state": "Jharkhand",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-9b67f4ec",
     "name": "Indian Oil",
     "latitude": 23.768086,
@@ -337,15 +328,6 @@
     "name": "Indian Oil",
     "latitude": 23.459314,
     "longitude": 87.465905,
-    "city": "",
-    "state": "Jharkhand",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-97ff18e2",
-    "name": "Indian Oil",
-    "latitude": 23.538048,
-    "longitude": 87.289799,
     "city": "",
     "state": "Jharkhand",
     "source": "all_india_fuel"
@@ -563,96 +545,6 @@
     "latitude": 23.760257,
     "longitude": 86.014294,
     "city": "Bokaro",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6c838262",
-    "name": "Cng Station",
-    "latitude": 24.492203,
-    "longitude": 86.741652,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f2026f0f",
-    "name": "Cng Station",
-    "latitude": 24.507808,
-    "longitude": 86.653672,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b9961661",
-    "name": "Cng Station",
-    "latitude": 24.494656,
-    "longitude": 86.780453,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-538a8ce8",
-    "name": "Cng Station",
-    "latitude": 24.471732,
-    "longitude": 86.716111,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f9152323",
-    "name": "Cng Station",
-    "latitude": 24.496396,
-    "longitude": 86.717502,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-b661cbf2",
-    "name": "Cng Station",
-    "latitude": 24.505569,
-    "longitude": 86.708099,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dfc03239",
-    "name": "Cng Station",
-    "latitude": 24.491311,
-    "longitude": 86.723293,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dce595ca",
-    "name": "Cng Station",
-    "latitude": 24.492017,
-    "longitude": 86.693819,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-5d875951",
-    "name": "Cng Station",
-    "latitude": 24.474631,
-    "longitude": 86.669196,
-    "city": "Deoghar",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-e0d02c89",
-    "name": "Hp Petrol Pump",
-    "latitude": 24.489632,
-    "longitude": 86.693857,
-    "city": "Deoghar",
     "state": "Jharkhand",
     "source": "cgd_inferred"
   },
@@ -1026,6 +918,24 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-b9b3f576",
+    "name": "Indian Oil",
+    "latitude": 23.537117,
+    "longitude": 87.293612,
+    "city": "Durgapur",
+    "state": "Jharkhand",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-97ff18e2",
+    "name": "Indian Oil",
+    "latitude": 23.538048,
+    "longitude": 87.289799,
+    "city": "Durgapur",
+    "state": "Jharkhand",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-65bbc40d",
     "name": "Garhbeta Indian Oil Petrol Pump",
     "latitude": 22.847434,
@@ -1042,24 +952,6 @@
     "city": "Garhbeta",
     "state": "Jharkhand",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c08c2810",
-    "name": "Bharat Petroleum",
-    "latitude": 24.69713,
-    "longitude": 84.960859,
-    "city": "Gaya",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ba4fd97e",
-    "name": "Bharat Petroleum",
-    "latitude": 24.791331,
-    "longitude": 84.992256,
-    "city": "Gaya",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
   },
   {
     "id": "cng-3bcfb2e4",
@@ -1436,6 +1328,42 @@
     "latitude": 22.772545,
     "longitude": 86.250093,
     "city": "Jamshedpur",
+    "state": "Jharkhand",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-37beb4c3",
+    "name": "Atwal'S Petrol Pump",
+    "latitude": 22.354749,
+    "longitude": 87.33711,
+    "city": "Kharagpur",
+    "state": "Jharkhand",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8bac7d58",
+    "name": "Bharat Petroleum",
+    "latitude": 22.338573,
+    "longitude": 87.325822,
+    "city": "Kharagpur",
+    "state": "Jharkhand",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-28dfb0a0",
+    "name": "Cng Station",
+    "latitude": 22.429075,
+    "longitude": 87.338214,
+    "city": "Kharagpur",
+    "state": "Jharkhand",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d335a5ee",
+    "name": "Cng Station",
+    "latitude": 22.418555,
+    "longitude": 87.340009,
+    "city": "Kharagpur",
     "state": "Jharkhand",
     "source": "cgd_inferred"
   },

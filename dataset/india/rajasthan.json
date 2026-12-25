@@ -72,15 +72,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-2bbacf16",
-    "name": "Bharat Petroleum",
-    "latitude": 25.737236,
-    "longitude": 73.313331,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-85c4381c",
     "name": "Bharat Petroleum",
     "latitude": 26.690637,
@@ -415,15 +406,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-0baa8bb9",
-    "name": "Indian Oil",
-    "latitude": 25.711325,
-    "longitude": 73.322054,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-3b8ac3e2",
     "name": "Indian Oil",
     "latitude": 25.653415,
@@ -725,15 +707,6 @@
     "name": "Nayara",
     "latitude": 25.185338,
     "longitude": 73.313793,
-    "city": "",
-    "state": "Rajasthan",
-    "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-169bfd2b",
-    "name": "Nayara",
-    "latitude": 25.760276,
-    "longitude": 73.283374,
     "city": "",
     "state": "Rajasthan",
     "source": "all_india_fuel"
@@ -1671,6 +1644,60 @@
     "latitude": 27.305807,
     "longitude": 73.602572,
     "city": "Nagaur",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-f073c6da",
+    "name": "Bharat Petroleum",
+    "latitude": 25.764385,
+    "longitude": 73.32528,
+    "city": "Pali",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-2bbacf16",
+    "name": "Bharat Petroleum",
+    "latitude": 25.737236,
+    "longitude": 73.313331,
+    "city": "Pali",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-2faf2811",
+    "name": "Hp",
+    "latitude": 25.775186,
+    "longitude": 73.266729,
+    "city": "Pali",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-212f1308",
+    "name": "Indian Oil",
+    "latitude": 25.775039,
+    "longitude": 73.330453,
+    "city": "Pali",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-0baa8bb9",
+    "name": "Indian Oil",
+    "latitude": 25.711325,
+    "longitude": 73.322054,
+    "city": "Pali",
+    "state": "Rajasthan",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-169bfd2b",
+    "name": "Nayara",
+    "latitude": 25.760276,
+    "longitude": 73.283374,
+    "city": "Pali",
     "state": "Rajasthan",
     "source": "cgd_inferred"
   },
