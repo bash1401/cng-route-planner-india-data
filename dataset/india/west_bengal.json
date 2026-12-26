@@ -6,7 +6,7 @@
     "longitude": 89.586564,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-5b76e207",
@@ -15,7 +15,7 @@
     "longitude": 89.81107,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-bafcf849",
@@ -24,7 +24,7 @@
     "longitude": 89.579147,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-63443ee0",
@@ -33,7 +33,7 @@
     "longitude": 89.347236,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-0ad4e59c",
@@ -42,7 +42,16 @@
     "longitude": 88.958349,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-706bde3c",
+    "name": "Bharat Petroleum",
+    "latitude": 26.724132,
+    "longitude": 88.416184,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-21f04689",
@@ -171,6 +180,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-d33ce6ee",
+    "name": "Bharat Petroleum",
+    "latitude": 26.717631,
+    "longitude": 88.420893,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-c7e92577",
     "name": "Bharat Petroleum",
     "latitude": 26.692942,
@@ -193,6 +211,15 @@
     "name": "Bharat Petroleum",
     "latitude": 22.717335,
     "longitude": 87.847358,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-da7d935f",
+    "name": "Bharat Petroleum",
+    "latitude": 26.770264,
+    "longitude": 88.378503,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -261,6 +288,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-ea11d64d",
+    "name": "Bharat Petroleum",
+    "latitude": 26.756469,
+    "longitude": 88.44112,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-958fbcd1",
     "name": "Bharat Petroleum",
     "latitude": 26.683794,
@@ -270,10 +306,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-4b5c4bf6",
+    "name": "Bharat Petroleum",
+    "latitude": 26.686715,
+    "longitude": 88.416177,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-b4d7e75c",
     "name": "Bharat Petroleum",
     "latitude": 22.927269,
     "longitude": 88.265169,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-8b3b32f2",
+    "name": "Bharat Petroleum",
+    "latitude": 26.723318,
+    "longitude": 88.382582,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -310,6 +364,15 @@
     "name": "Bharat Petroleum",
     "latitude": 22.871081,
     "longitude": 87.808399,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-1ea75e84",
+    "name": "Bharat Petroleum",
+    "latitude": 26.742244,
+    "longitude": 88.436267,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -375,7 +438,7 @@
     "longitude": 89.354949,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-36b49d8a",
@@ -384,7 +447,7 @@
     "longitude": 89.600734,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-0e61ace6",
@@ -393,25 +456,7 @@
     "longitude": 89.386667,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-510f9579",
-    "name": "Cng Station",
-    "latitude": 24.874605,
-    "longitude": 89.368603,
-    "city": "",
-    "state": "West Bengal",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-89632264",
-    "name": "Cng Station",
-    "latitude": 22.93556,
-    "longitude": 87.695138,
-    "city": "",
-    "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-4135ca3b",
@@ -420,7 +465,7 @@
     "longitude": 89.389712,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-996c89d8",
@@ -429,7 +474,17 @@
     "longitude": 89.352663,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-bd7b684c",
+    "name": "Hindustan Petroleum",
+    "latitude": 21.784965,
+    "longitude": 87.224171,
+    "city": "",
+    "state": "West Bengal",
+    "source": "osm_extra",
+    "operator": "Hindustan Petroleum"
   },
   {
     "id": "cng-714d0d71",
@@ -438,7 +493,18 @@
     "longitude": 88.394974,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "osm",
+    "address": "West Bengal"
+  },
+  {
+    "id": "cng-22b91b15",
+    "name": "Hp",
+    "latitude": 22.935467,
+    "longitude": 87.695127,
+    "city": "",
+    "state": "West Bengal",
+    "source": "osm",
+    "address": "West Bengal"
   },
   {
     "id": "cng-3385822c",
@@ -472,6 +538,24 @@
     "name": "Indian Oil",
     "latitude": 23.030636,
     "longitude": 88.152738,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-cb3dc52f",
+    "name": "Indian Oil",
+    "latitude": 22.063889,
+    "longitude": 88.082268,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-039b45ae",
+    "name": "Indian Oil",
+    "latitude": 22.066188,
+    "longitude": 88.073101,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -774,10 +858,37 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-dc3fbba7",
+    "name": "Indian Oil",
+    "latitude": 26.65726,
+    "longitude": 88.415109,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-87934d62",
+    "name": "Indian Oil",
+    "latitude": 26.747307,
+    "longitude": 88.395225,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-5f069259",
     "name": "Indian Oil",
     "latitude": 26.870227,
     "longitude": 88.748829,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-1e3f65cf",
+    "name": "Indian Oil",
+    "latitude": 26.752047,
+    "longitude": 88.439357,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -792,10 +903,28 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-97f5b7f4",
+    "name": "Indian Oil",
+    "latitude": 26.713972,
+    "longitude": 88.456711,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-471411a1",
     "name": "Indian Oil",
     "latitude": 23.97459,
     "longitude": 87.961658,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-ce4c290e",
+    "name": "Indian Oil",
+    "latitude": 26.730211,
+    "longitude": 88.431522,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -1035,6 +1164,33 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-8875d4f9",
+    "name": "Indian Oil",
+    "latitude": 26.664128,
+    "longitude": 88.47188,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4757e90d",
+    "name": "Indian Oil",
+    "latitude": 26.691694,
+    "longitude": 88.462537,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-60505845",
+    "name": "Indian Oil",
+    "latitude": 26.741334,
+    "longitude": 88.454566,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-732e80ba",
     "name": "Indian Oil",
     "latitude": 26.595966,
@@ -1048,6 +1204,69 @@
     "name": "Indian Oil",
     "latitude": 26.568142,
     "longitude": 88.346232,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-be32b459",
+    "name": "Indian Oil",
+    "latitude": 26.759071,
+    "longitude": 88.418404,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-68af7650",
+    "name": "Indian Oil",
+    "latitude": 26.712301,
+    "longitude": 88.401822,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-c1393205",
+    "name": "Indian Oil",
+    "latitude": 26.676263,
+    "longitude": 88.368339,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-72fc3d81",
+    "name": "Indian Oil",
+    "latitude": 26.709574,
+    "longitude": 88.364876,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-6062da01",
+    "name": "Indian Oil",
+    "latitude": 26.723215,
+    "longitude": 88.38834,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-6ece0916",
+    "name": "Indian Oil",
+    "latitude": 26.746992,
+    "longitude": 88.349099,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-7368bd57",
+    "name": "Indian Oil",
+    "latitude": 26.790792,
+    "longitude": 88.36288,
     "city": "",
     "state": "West Bengal",
     "source": "all_india_fuel"
@@ -1161,6 +1380,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-6f61d86f",
+    "name": "Indian Oil Petrol Bunk",
+    "latitude": 21.505041,
+    "longitude": 86.913676,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-239af325",
     "name": "Indian Oil Petrol Pump",
     "latitude": 21.572151,
@@ -1230,7 +1458,7 @@
     "longitude": 89.392933,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-8295f42d",
@@ -1239,7 +1467,7 @@
     "longitude": 89.691175,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-b37e35d2",
@@ -1248,7 +1476,7 @@
     "longitude": 89.34991,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-fa1b0b1e",
@@ -1257,7 +1485,7 @@
     "longitude": 89.863532,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-5efbb917",
@@ -1266,7 +1494,7 @@
     "longitude": 89.351714,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-63038231",
@@ -1275,7 +1503,7 @@
     "longitude": 89.372227,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-d9240753",
@@ -1293,7 +1521,7 @@
     "longitude": 88.760424,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-a405c78c",
@@ -1302,7 +1530,7 @@
     "longitude": 89.38633,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-10fe49e7",
@@ -1311,7 +1539,7 @@
     "longitude": 89.359944,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-af8baa5f",
@@ -1320,7 +1548,7 @@
     "longitude": 89.055178,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-c816c173",
@@ -1329,7 +1557,7 @@
     "longitude": 89.347595,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-f7833269",
@@ -1338,7 +1566,7 @@
     "longitude": 89.358987,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-9b087b5c",
@@ -1347,7 +1575,7 @@
     "longitude": 89.346622,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-92a90958",
@@ -1356,7 +1584,7 @@
     "longitude": 89.350661,
     "city": "",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-675bebb4",
@@ -1365,7 +1593,7 @@
     "longitude": 86.961073,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-ee4096b3",
@@ -1374,7 +1602,7 @@
     "longitude": 86.924086,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-831f92a3",
@@ -1392,43 +1620,7 @@
     "longitude": 86.893346,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bb6c69ef",
-    "name": "Hp",
-    "latitude": 21.499517,
-    "longitude": 86.923545,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d3101733",
-    "name": "Hp",
-    "latitude": 21.510811,
-    "longitude": 86.902958,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1bd9ac22",
-    "name": "Indian Oil",
-    "latitude": 21.453169,
-    "longitude": 86.865227,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6f61d86f",
-    "name": "Indian Oil Petrol Bunk",
-    "latitude": 21.505041,
-    "longitude": 86.913676,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-07b1f336",
@@ -1437,16 +1629,27 @@
     "longitude": 86.925265,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-83c895a0",
-    "name": "Jio-Bp",
+    "name": "Jio-Bp Cng Station",
     "latitude": 21.513009,
     "longitude": 86.90014,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "osm_extra",
+    "operator": "Jio-BP"
+  },
+  {
+    "id": "cng-35368088",
+    "name": "Jio-Bp Cng Station",
+    "latitude": 21.453202,
+    "longitude": 86.863601,
+    "city": "Balasore",
+    "state": "West Bengal",
+    "source": "osm_extra",
+    "operator": "Jio-BP"
   },
   {
     "id": "cng-d37e6831",
@@ -1455,16 +1658,7 @@
     "longitude": 86.881226,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-78a08732",
-    "name": "Petrol Pump",
-    "latitude": 21.4926,
-    "longitude": 86.926626,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-b8c5ac31",
@@ -1473,16 +1667,7 @@
     "longitude": 86.927491,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f45b765d",
-    "name": "Raut Enterprises",
-    "latitude": 21.545535,
-    "longitude": 86.910662,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-d193cced",
@@ -1491,7 +1676,7 @@
     "longitude": 86.944278,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-0cd11f7a",
@@ -1509,7 +1694,7 @@
     "longitude": 87.007037,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-e5966d10",
@@ -1518,7 +1703,8 @@
     "longitude": 86.848387,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "all_india_fuel"
+    "source": "osm_extra",
+    "operator": "Indian Oil"
   },
   {
     "id": "cng-8dc5dd87",
@@ -1527,7 +1713,8 @@
     "longitude": 86.886497,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "osm_extra",
+    "operator": "Hindustan Petroleum"
   },
   {
     "id": "cng-9af8f0a9",
@@ -1572,7 +1759,7 @@
     "longitude": 89.385046,
     "city": "Bogra",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-bfa89434",
@@ -1581,7 +1768,7 @@
     "longitude": 89.388595,
     "city": "Bogra",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-b726a9c3",
@@ -1617,52 +1804,7 @@
     "longitude": 88.063122,
     "city": "Haldia",
     "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d07c0e06",
-    "name": "Hindustan Petrolium",
-    "latitude": 22.104268,
-    "longitude": 88.021882,
-    "city": "Haldia",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8eeb8efb",
-    "name": "Hp",
-    "latitude": 22.066486,
-    "longitude": 88.097045,
-    "city": "Haldia",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-9111e3bd",
-    "name": "Hp Petrolpump",
-    "latitude": 22.02558,
-    "longitude": 88.058695,
-    "city": "Haldia",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cb3dc52f",
-    "name": "Indian Oil",
-    "latitude": 22.063889,
-    "longitude": 88.082268,
-    "city": "Haldia",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-039b45ae",
-    "name": "Indian Oil",
-    "latitude": 22.066188,
-    "longitude": 88.073101,
-    "city": "Haldia",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-6e64c319",
@@ -1671,7 +1813,7 @@
     "longitude": 88.073289,
     "city": "Haldia",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-1e647241",
@@ -2625,7 +2767,7 @@
     "longitude": 87.020842,
     "city": "Rupsa",
     "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-c78bb42a",
@@ -2634,268 +2776,7 @@
     "longitude": 89.251914,
     "city": "Salgaria",
     "state": "West Bengal",
-    "source": "osm_allstations"
-  },
-  {
-    "id": "cng-706bde3c",
-    "name": "Bharat Petroleum",
-    "latitude": 26.724132,
-    "longitude": 88.416184,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d33ce6ee",
-    "name": "Bharat Petroleum",
-    "latitude": 26.717631,
-    "longitude": 88.420893,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-da7d935f",
-    "name": "Bharat Petroleum",
-    "latitude": 26.770264,
-    "longitude": 88.378503,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ea11d64d",
-    "name": "Bharat Petroleum",
-    "latitude": 26.756469,
-    "longitude": 88.44112,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4b5c4bf6",
-    "name": "Bharat Petroleum",
-    "latitude": 26.686715,
-    "longitude": 88.416177,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8b3b32f2",
-    "name": "Bharat Petroleum",
-    "latitude": 26.723318,
-    "longitude": 88.382582,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1ea75e84",
-    "name": "Bharat Petroleum",
-    "latitude": 26.742244,
-    "longitude": 88.436267,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-cfbc5c4c",
-    "name": "Cng Station",
-    "latitude": 26.699395,
-    "longitude": 88.320187,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-d870e375",
-    "name": "Cng Station",
-    "latitude": 26.687318,
-    "longitude": 88.391701,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-3f91de21",
-    "name": "Cng Station",
-    "latitude": 26.732905,
-    "longitude": 88.412334,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-bbcbe4f7",
-    "name": "Hp",
-    "latitude": 26.704252,
-    "longitude": 88.415963,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-05b0ccb4",
-    "name": "Hp",
-    "latitude": 26.689048,
-    "longitude": 88.414191,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-f0ab6519",
-    "name": "Hp",
-    "latitude": 26.719017,
-    "longitude": 88.425288,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-429c0899",
-    "name": "Hp",
-    "latitude": 26.730527,
-    "longitude": 88.412334,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-dc3fbba7",
-    "name": "Indian Oil",
-    "latitude": 26.65726,
-    "longitude": 88.415109,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-87934d62",
-    "name": "Indian Oil",
-    "latitude": 26.747307,
-    "longitude": 88.395225,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-1e3f65cf",
-    "name": "Indian Oil",
-    "latitude": 26.752047,
-    "longitude": 88.439357,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-97f5b7f4",
-    "name": "Indian Oil",
-    "latitude": 26.713972,
-    "longitude": 88.456711,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-ce4c290e",
-    "name": "Indian Oil",
-    "latitude": 26.730211,
-    "longitude": 88.431522,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-8875d4f9",
-    "name": "Indian Oil",
-    "latitude": 26.664128,
-    "longitude": 88.47188,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-4757e90d",
-    "name": "Indian Oil",
-    "latitude": 26.691694,
-    "longitude": 88.462537,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-60505845",
-    "name": "Indian Oil",
-    "latitude": 26.741334,
-    "longitude": 88.454566,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-be32b459",
-    "name": "Indian Oil",
-    "latitude": 26.759071,
-    "longitude": 88.418404,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-68af7650",
-    "name": "Indian Oil",
-    "latitude": 26.712301,
-    "longitude": 88.401822,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-c1393205",
-    "name": "Indian Oil",
-    "latitude": 26.676263,
-    "longitude": 88.368339,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-72fc3d81",
-    "name": "Indian Oil",
-    "latitude": 26.709574,
-    "longitude": 88.364876,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6062da01",
-    "name": "Indian Oil",
-    "latitude": 26.723215,
-    "longitude": 88.38834,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-6ece0916",
-    "name": "Indian Oil",
-    "latitude": 26.746992,
-    "longitude": 88.349099,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
-  },
-  {
-    "id": "cng-7368bd57",
-    "name": "Indian Oil",
-    "latitude": 26.790792,
-    "longitude": 88.36288,
-    "city": "Siliguri",
-    "state": "West Bengal",
-    "source": "cgd_inferred"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-edbe03a6",
@@ -2904,6 +2785,6 @@
     "longitude": 89.679345,
     "city": "Sirajganj",
     "state": "West Bengal",
-    "source": "osm_allstations"
+    "source": "all_india_fuel"
   }
 ]

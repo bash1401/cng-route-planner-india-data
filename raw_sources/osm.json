@@ -1,16 +1,5 @@
 [
   {
-    "id": "osm-node-271335830",
-    "name": "Indian Oil",
-    "latitude": 28.504343,
-    "longitude": 77.171999,
-    "city": "",
-    "state": "Delhi",
-    "source": "osm",
-    "address": "Delhi",
-    "operator": ""
-  },
-  {
     "id": "osm-node-277420266",
     "name": "Panchshila Service Station",
     "latitude": 28.561444,
@@ -20,17 +9,6 @@
     "source": "osm",
     "address": "Delhi",
     "operator": ""
-  },
-  {
-    "id": "osm-node-496457099",
-    "name": "Indraprastha Gas Limited",
-    "latitude": 28.584878,
-    "longitude": 77.260221,
-    "city": "",
-    "state": "Delhi",
-    "source": "osm",
-    "address": "Delhi",
-    "operator": "IGL"
   },
   {
     "id": "osm-node-496457118",
@@ -66,17 +44,6 @@
     "operator": "GAIL"
   },
   {
-    "id": "osm-node-498727742",
-    "name": "Indian Oil",
-    "latitude": 28.585527,
-    "longitude": 77.309298,
-    "city": "",
-    "state": "Delhi",
-    "source": "osm",
-    "address": "Delhi",
-    "operator": ""
-  },
-  {
     "id": "osm-node-674708235",
     "name": "Kedari Petrol Pump",
     "latitude": 18.486548,
@@ -107,17 +74,6 @@
     "state": "Telangana",
     "source": "osm",
     "address": "Telangana",
-    "operator": ""
-  },
-  {
-    "id": "osm-node-1444730730",
-    "name": "Cng Station",
-    "latitude": 19.213694,
-    "longitude": 72.837267,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra",
     "operator": ""
   },
   {
@@ -584,14 +540,14 @@
   },
   {
     "id": "osm-node-4457370764",
-    "name": "Cng",
+    "name": "Gujarat Gas Cng",
     "latitude": 22.56408,
     "longitude": 71.717619,
     "city": "",
     "state": "Gujarat",
     "source": "osm",
     "address": "Gujarat",
-    "operator": ""
+    "operator": "Gujarat Gas"
   },
   {
     "id": "osm-node-4472307090",
@@ -624,17 +580,6 @@
     "state": "Gujarat",
     "source": "osm",
     "address": "Kasturba Gandhi Road, Gujarat",
-    "operator": ""
-  },
-  {
-    "id": "osm-node-4518518599",
-    "name": "Petronas Cng Gas Station",
-    "latitude": 12.98575,
-    "longitude": 77.479754,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "osm",
-    "address": "Magadi Road, Tamil Nadu",
     "operator": ""
   },
   {
@@ -1210,17 +1155,6 @@
     "operator": ""
   },
   {
-    "id": "osm-node-6372394706",
-    "name": "H.S. Road Carrier Petrol Pump",
-    "latitude": 22.678499,
-    "longitude": 75.877801,
-    "city": "Indore",
-    "state": "Madhya Pradesh",
-    "source": "osm",
-    "address": "State Highway 27, Tejaji Nagar, Indore, Madhya Pradesh",
-    "operator": ""
-  },
-  {
     "id": "osm-node-6373522134",
     "name": "Madhur Fuel Station",
     "latitude": 22.681914,
@@ -1375,6 +1309,17 @@
     "operator": ""
   },
   {
+    "id": "osm-node-6573639965",
+    "name": "Cng Station",
+    "latitude": 11.204411,
+    "longitude": 76.966248,
+    "city": "",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Mettupalayam-Coimbatore Road, Kerala",
+    "operator": ""
+  },
+  {
     "id": "osm-node-6842759386",
     "name": "Cng Pump",
     "latitude": 22.379654,
@@ -1397,17 +1342,6 @@
     "operator": ""
   },
   {
-    "id": "osm-node-7031750686",
-    "name": "Cng",
-    "latitude": 18.630737,
-    "longitude": 73.742847,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra",
-    "operator": ""
-  },
-  {
     "id": "osm-node-7187209567",
     "name": "Indian Oil",
     "latitude": 28.564706,
@@ -1416,6 +1350,17 @@
     "state": "Delhi",
     "source": "osm",
     "address": "Delhi",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-7503074896",
+    "name": "Cng Gas Station",
+    "latitude": 11.895107,
+    "longitude": 75.410886,
+    "city": "Elayavoor",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Mundayad, Elayavoor, Kerala",
     "operator": ""
   },
   {
@@ -1460,28 +1405,6 @@
     "state": "Delhi",
     "source": "osm",
     "address": "Delhi",
-    "operator": ""
-  },
-  {
-    "id": "osm-node-9120487882",
-    "name": "Sk Cng Gas Station",
-    "latitude": 19.149027,
-    "longitude": 72.839974,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra",
-    "operator": ""
-  },
-  {
-    "id": "osm-node-9132850193",
-    "name": "Hp",
-    "latitude": 19.12805,
-    "longitude": 72.832203,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "osm",
-    "address": "Maharashtra",
     "operator": ""
   },
   {
@@ -2222,6 +2145,17 @@
     "operator": ""
   },
   {
+    "id": "osm-node-13279459481",
+    "name": "Gujarat Gas",
+    "latitude": 30.244948,
+    "longitude": 74.933592,
+    "city": "",
+    "state": "Punjab",
+    "source": "osm",
+    "address": "Punjab",
+    "operator": "Gujarat Gas"
+  },
+  {
     "id": "osm-node-13313437857",
     "name": "Cng Station",
     "latitude": 21.177865,
@@ -2365,6 +2299,204 @@
     "operator": "IGL"
   },
   {
+    "id": "osm-node-13961318426",
+    "name": "Igl",
+    "latitude": 27.768944,
+    "longitude": 77.465862,
+    "city": "",
+    "state": "Haryana",
+    "source": "osm",
+    "address": "Haryana",
+    "operator": "IGL"
+  },
+  {
+    "id": "osm-node-14006357073",
+    "name": "Indian Oil",
+    "latitude": 12.265055,
+    "longitude": 79.683598,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14014100769",
+    "name": "Cng Gas Station Eachur",
+    "latitude": 11.90185,
+    "longitude": 75.443448,
+    "city": "Eachur",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Eachur, Eachur, Kerala",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14014160448",
+    "name": "Cng Gas Station Pallikunnu",
+    "latitude": 11.900206,
+    "longitude": 75.368197,
+    "city": "",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Pallikunnu, Kerala",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14016369604",
+    "name": "Cng Gas Station",
+    "latitude": 11.931899,
+    "longitude": 75.579071,
+    "city": "Mattanur",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Mattanur, Kerala",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14023780701",
+    "name": "Hp",
+    "latitude": 22.996737,
+    "longitude": 88.394974,
+    "city": "",
+    "state": "West Bengal",
+    "source": "osm",
+    "address": "West Bengal",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14066036892",
+    "name": "Igl",
+    "latitude": 28.569575,
+    "longitude": 77.200998,
+    "city": "",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "Delhi",
+    "operator": "IGL"
+  },
+  {
+    "id": "osm-node-14081950175",
+    "name": "Mahanagar Gas",
+    "latitude": 18.039448,
+    "longitude": 76.080433,
+    "city": "",
+    "state": "Karnataka",
+    "source": "osm",
+    "address": "Karnataka",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14098536423",
+    "name": "Cng Pump & Petrol Pump",
+    "latitude": 30.1811,
+    "longitude": 78.1366,
+    "city": "",
+    "state": "Uttarakhand",
+    "source": "osm",
+    "address": "Uttarakhand",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14099518897",
+    "name": "Cng Gas Station",
+    "latitude": 11.935776,
+    "longitude": 75.350774,
+    "city": "Pappinisseri",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Pappinisseri, Pappinisseri, Kerala",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14099620661",
+    "name": "Cng Gas Station",
+    "latitude": 12.01315,
+    "longitude": 75.277412,
+    "city": "Pazhayangadi",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Thavam, Pazhayangadi, Kerala",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14111948745",
+    "name": "Bhakti Fuels",
+    "latitude": 21.740122,
+    "longitude": 70.487293,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14233903205",
+    "name": "Cng Station",
+    "latitude": 25.30119,
+    "longitude": 83.039604,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "osm",
+    "address": "Uttar Pradesh",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14464458959",
+    "name": "Bharat Petroleum",
+    "latitude": 18.863962,
+    "longitude": 77.526497,
+    "city": "",
+    "state": "Telangana",
+    "source": "osm",
+    "address": "Telangana",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14464594517",
+    "name": "Mngl Cng Station",
+    "latitude": 18.86401,
+    "longitude": 77.526426,
+    "city": "",
+    "state": "Telangana",
+    "source": "osm",
+    "address": "Telangana",
+    "operator": "MNGL"
+  },
+  {
+    "id": "osm-node-14494589352",
+    "name": "Cng Station",
+    "latitude": 21.604231,
+    "longitude": 70.492461,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-node-14498659739",
+    "name": "Think Gas Cng Station",
+    "latitude": 26.267386,
+    "longitude": 72.982554,
+    "city": "",
+    "state": "Rajasthan",
+    "source": "osm",
+    "address": "Rajasthan",
+    "operator": "Think Gas"
+  },
+  {
+    "id": "osm-node-14522256301",
+    "name": "Think Gas Cng Station",
+    "latitude": 30.811622,
+    "longitude": 75.369886,
+    "city": "",
+    "state": "Punjab",
+    "source": "osm",
+    "address": "Ferozepur Road, Punjab",
+    "operator": "Think Gas"
+  },
+  {
     "id": "osm-way-40734170",
     "name": "Cng Station",
     "latitude": 18.985254,
@@ -2475,6 +2607,17 @@
     "operator": "MNGL"
   },
   {
+    "id": "osm-way-250324216",
+    "name": "Bharat Petroleum",
+    "latitude": 18.501676,
+    "longitude": 73.757679,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm",
+    "address": "Maharashtra",
+    "operator": ""
+  },
+  {
     "id": "osm-way-262803648",
     "name": "Bharat Petroleum",
     "latitude": 18.639387,
@@ -2563,6 +2706,17 @@
     "operator": ""
   },
   {
+    "id": "osm-way-350856582",
+    "name": "Petronas Cng",
+    "latitude": 12.985864,
+    "longitude": 77.479792,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Magadi Road, Tamil Nadu",
+    "operator": ""
+  },
+  {
     "id": "osm-way-351557174",
     "name": "M/S. Shivan Auto Centre",
     "latitude": 28.621453,
@@ -2593,6 +2747,17 @@
     "state": "Maharashtra",
     "source": "osm",
     "address": "Maharashtra",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-354768525",
+    "name": "Bharat Petroleum",
+    "latitude": 13.118484,
+    "longitude": 80.14989,
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Chennai - Tiruttani - Renigunta Road, Chennai, Tamil Nadu",
     "operator": ""
   },
   {
@@ -2684,6 +2849,17 @@
     "operator": "MNGL"
   },
   {
+    "id": "osm-way-593297697",
+    "name": "Indian Oil Corporation",
+    "latitude": 11.112384,
+    "longitude": 76.936262,
+    "city": "",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Mettupalayam-Coimbatore Road, Kerala",
+    "operator": ""
+  },
+  {
     "id": "osm-way-599131455",
     "name": "Indian Oil Petrol & Cng Pump",
     "latitude": 10.068315,
@@ -2708,8 +2884,8 @@
   {
     "id": "osm-way-618567092",
     "name": "Jio-Bp",
-    "latitude": 20.176353,
-    "longitude": 85.640104,
+    "latitude": 20.176303,
+    "longitude": 85.640083,
     "city": "Khordha",
     "state": "Odisha",
     "source": "osm",
@@ -2830,7 +3006,7 @@
     "id": "osm-way-738104229",
     "name": "Bharat Petroleum",
     "latitude": 9.990348,
-    "longitude": 76.271444,
+    "longitude": 76.271455,
     "city": "",
     "state": "Kerala",
     "source": "osm",
@@ -2861,14 +3037,14 @@
   },
   {
     "id": "osm-way-770397418",
-    "name": "Cng Station",
+    "name": "Igl",
     "latitude": 28.587339,
     "longitude": 77.235539,
     "city": "",
     "state": "Delhi",
     "source": "osm",
     "address": "Delhi",
-    "operator": ""
+    "operator": "IGL"
   },
   {
     "id": "osm-way-782404742",
@@ -3058,6 +3234,17 @@
     "operator": "GAIL"
   },
   {
+    "id": "osm-way-983541950",
+    "name": "Indian Oil Vikas Marg",
+    "latitude": 28.639698,
+    "longitude": 77.293589,
+    "city": "Delhi",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "Vikas Marg, Delhi, Delhi",
+    "operator": ""
+  },
+  {
     "id": "osm-way-984707586",
     "name": "Indian Oil",
     "latitude": 28.632859,
@@ -3113,6 +3300,17 @@
     "operator": ""
   },
   {
+    "id": "osm-way-1037479188",
+    "name": "Hindustan Petroleum-Cheerakuzhi",
+    "latitude": 10.845943,
+    "longitude": 76.507742,
+    "city": "",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Kerala",
+    "operator": ""
+  },
+  {
     "id": "osm-way-1049476141",
     "name": "Cng Station",
     "latitude": 28.67306,
@@ -3149,7 +3347,7 @@
     "id": "osm-way-1114994682",
     "name": "Gail",
     "latitude": 13.154663,
-    "longitude": 77.685089,
+    "longitude": 77.685096,
     "city": "",
     "state": "Tamil Nadu",
     "source": "osm",
@@ -3467,8 +3665,8 @@
   {
     "id": "osm-way-1284773488",
     "name": "Gail Gas",
-    "latitude": 13.040554,
-    "longitude": 77.61859,
+    "latitude": 13.040566,
+    "longitude": 77.618612,
     "city": "",
     "state": "Tamil Nadu",
     "source": "osm",
@@ -3577,8 +3775,8 @@
   {
     "id": "osm-way-1351989866",
     "name": "Gail Cng",
-    "latitude": 12.873365,
-    "longitude": 77.540406,
+    "latitude": 12.873364,
+    "longitude": 77.540414,
     "city": "",
     "state": "Tamil Nadu",
     "source": "osm",
@@ -3598,7 +3796,7 @@
   },
   {
     "id": "osm-way-1363598084",
-    "name": "Cng Station",
+    "name": "Mahanagar Gas",
     "latitude": 19.175557,
     "longitude": 72.864375,
     "city": "",
@@ -3672,6 +3870,17 @@
     "source": "osm",
     "address": "Tamil Nadu",
     "operator": ""
+  },
+  {
+    "id": "osm-way-1422346208",
+    "name": "Gail Cng",
+    "latitude": 12.783508,
+    "longitude": 77.75458,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
   },
   {
     "id": "osm-way-1426895073",
@@ -3854,6 +4063,303 @@
     "name": "Bharat Petroleum",
     "latitude": 19.699284,
     "longitude": 72.762231,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm",
+    "address": "Maharashtra",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1528858871",
+    "name": "Indian Oil",
+    "latitude": 28.585543,
+    "longitude": 77.309326,
+    "city": "",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "Delhi",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1532683609",
+    "name": "Hp",
+    "latitude": 19.128147,
+    "longitude": 72.832216,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm",
+    "address": "Maharashtra",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1534790998",
+    "name": "Igl Cng Pump(Narela Dsiidc,Delhi)",
+    "latitude": 28.836627,
+    "longitude": 77.093495,
+    "city": "Narela",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "U-Turn Under Bridge, Narela, Delhi",
+    "operator": "IGL"
+  },
+  {
+    "id": "osm-way-1534791611",
+    "name": "Igl Cng Pump (Narela Dsiidc, Delhi)",
+    "latitude": 28.83712,
+    "longitude": 77.095307,
+    "city": "Narela",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "Narela Bawana Flyover Service Lane, Narela, Delhi",
+    "operator": "IGL"
+  },
+  {
+    "id": "osm-way-1536955950",
+    "name": "Hindustan Petroleum",
+    "latitude": 12.831553,
+    "longitude": 80.047347,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1540277088",
+    "name": "Mngl Cng Station",
+    "latitude": 18.630632,
+    "longitude": 73.742897,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm",
+    "address": "Maharashtra",
+    "operator": "MNGL"
+  },
+  {
+    "id": "osm-way-1550197282",
+    "name": "Hindustan Petroleum Corporation Limited",
+    "latitude": 23.226003,
+    "longitude": 72.731018,
+    "city": "Mota Chiloda",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Mota Chiloda, Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1550197285",
+    "name": "Nayara Energy Ltd.",
+    "latitude": 23.250321,
+    "longitude": 72.742253,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1550402171",
+    "name": "Sabarmati Gas Cng Station",
+    "latitude": 23.270517,
+    "longitude": 72.756313,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": "Sabarmati"
+  },
+  {
+    "id": "osm-way-1550402173",
+    "name": "Bharat Petroleum",
+    "latitude": 23.29045,
+    "longitude": 72.763308,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1550402181",
+    "name": "Sabarmati Cng",
+    "latitude": 23.470464,
+    "longitude": 72.876884,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": "Sabarmati"
+  },
+  {
+    "id": "osm-way-1551756426",
+    "name": "Hp",
+    "latitude": 22.935467,
+    "longitude": 87.695127,
+    "city": "",
+    "state": "West Bengal",
+    "source": "osm",
+    "address": "West Bengal",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1558942777",
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 21.353993,
+    "longitude": 72.029194,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1561240191",
+    "name": "Bharat Petroleum Corporaion Limited",
+    "latitude": 23.230082,
+    "longitude": 72.723917,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1564410058",
+    "name": "Bharat Gas",
+    "latitude": 23.215253,
+    "longitude": 73.137631,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1569181369",
+    "name": "Gail Cng",
+    "latitude": 12.921416,
+    "longitude": 77.494366,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
+  },
+  {
+    "id": "osm-way-1569181397",
+    "name": "Gail Cng",
+    "latitude": 12.907666,
+    "longitude": 77.47547,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "osm",
+    "address": "Tamil Nadu",
+    "operator": "GAIL"
+  },
+  {
+    "id": "osm-way-1581865814",
+    "name": "Bharat Petroleum",
+    "latitude": 10.553978,
+    "longitude": 76.318922,
+    "city": "Pattikad",
+    "state": "Kerala",
+    "source": "osm",
+    "address": "Salem - Kochi - Kanyakumari Highway, Pattikad, Kerala",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1587749249",
+    "name": "Gujarat Gas",
+    "latitude": 23.183602,
+    "longitude": 72.68764,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": "Gujarat Gas"
+  },
+  {
+    "id": "osm-way-1594801308",
+    "name": "Indian Oil",
+    "latitude": 23.432151,
+    "longitude": 72.654886,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1594802141",
+    "name": "Gujarat Gas",
+    "latitude": 22.624723,
+    "longitude": 72.170169,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": "Gujarat Gas"
+  },
+  {
+    "id": "osm-way-1594806285",
+    "name": "Gujarat Gas",
+    "latitude": 21.992687,
+    "longitude": 70.796632,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": "Gujarat Gas"
+  },
+  {
+    "id": "osm-way-1594806289",
+    "name": "Gujarat Gas",
+    "latitude": 21.865574,
+    "longitude": 70.707015,
+    "city": "",
+    "state": "Gujarat",
+    "source": "osm",
+    "address": "Gujarat",
+    "operator": "Gujarat Gas"
+  },
+  {
+    "id": "osm-way-1595239302",
+    "name": "Indian Oil",
+    "latitude": 28.504247,
+    "longitude": 77.17203,
+    "city": "",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "Delhi",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1596193817",
+    "name": "Indraprastha Gas Limited",
+    "latitude": 28.584938,
+    "longitude": 77.260151,
+    "city": "",
+    "state": "Delhi",
+    "source": "osm",
+    "address": "Delhi",
+    "operator": "IGL"
+  },
+  {
+    "id": "osm-way-1597412285",
+    "name": "Bharat Petroleum",
+    "latitude": 19.21359,
+    "longitude": 72.837347,
+    "city": "",
+    "state": "Maharashtra",
+    "source": "osm",
+    "address": "Maharashtra",
+    "operator": ""
+  },
+  {
+    "id": "osm-way-1597412302",
+    "name": "Sk Cng Gas Station",
+    "latitude": 19.149044,
+    "longitude": 72.839952,
     "city": "",
     "state": "Maharashtra",
     "source": "osm",
