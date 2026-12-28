@@ -1578,15 +1578,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-ebd17f23",
-    "name": "Indianoil",
-    "latitude": 18.9574,
-    "longitude": 77.125922,
-    "city": "",
-    "state": "Maharashtra",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-1cc3704f",
     "name": "Indianoil",
     "latitude": 20.255062,
@@ -3205,6 +3196,15 @@
     "city": "Kuruli",
     "state": "Maharashtra",
     "source": "mngl"
+  },
+  {
+    "id": "cng-2732a6c5",
+    "name": "Indian Oil Petrol Pump",
+    "latitude": 18.957425,
+    "longitude": 77.125962,
+    "city": "Loha",
+    "state": "Maharashtra",
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-ad1c57c6",
