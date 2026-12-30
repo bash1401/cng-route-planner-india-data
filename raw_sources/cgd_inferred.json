@@ -8265,6 +8265,22 @@
   },
   {
     "name": "CNG Station",
+    "latitude": 22.812131,
+    "longitude": 70.871893,
+    "city": "Morbi",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Gujarat Gas Cng Station",
+    "latitude": 22.843443,
+    "longitude": 70.859745,
+    "city": "Morbi",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
     "latitude": 22.46224,
     "longitude": 70.070237,
     "city": "Jamnagar",
@@ -9524,14 +9540,6 @@
     "latitude": 12.908001,
     "longitude": 77.488159,
     "city": "Bangalore",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "CNG Station",
-    "latitude": 13.087896,
-    "longitude": 77.589698,
-    "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
   },
@@ -11032,14 +11040,6 @@
     "source": "cgd_inferred"
   },
   {
-    "name": "Nayara",
-    "latitude": 13.087262,
-    "longitude": 77.592195,
-    "city": "Bengaluru N",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "name": "CNG Station",
     "latitude": 13.174863,
     "longitude": 77.542294,
@@ -11241,8 +11241,8 @@
   },
   {
     "name": "Hp",
-    "latitude": 13.092155,
-    "longitude": 77.594427,
+    "latitude": 13.092147,
+    "longitude": 77.5944,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -12032,6 +12032,14 @@
     "source": "cgd_inferred"
   },
   {
+    "name": "Essar",
+    "latitude": 13.087353,
+    "longitude": 77.592239,
+    "city": "Bengaluru N",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
     "name": "Gail Gas",
     "latitude": 12.946892,
     "longitude": 77.746957,
@@ -12609,8 +12617,8 @@
   },
   {
     "name": "CNG Station",
-    "latitude": 13.009852,
-    "longitude": 77.643903,
+    "latitude": 13.009888,
+    "longitude": 77.643846,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -13291,6 +13299,14 @@
     "name": "CNG Station",
     "latitude": 13.075423,
     "longitude": 77.504314,
+    "city": "Bengaluru N",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 13.087986,
+    "longitude": 77.58972,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -14688,7 +14704,7 @@
     "source": "cgd_inferred"
   },
   {
-    "name": "Hp",
+    "name": "Hp Petrol Bunk",
     "latitude": 17.513178,
     "longitude": 78.360618,
     "city": "Hyderabad",
@@ -21243,6 +21259,14 @@
     "name": "Bharat Petroleum Pump Station Ayanavaram",
     "latitude": 13.09795,
     "longitude": 80.238517,
+    "city": "Chennai North",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 13.092012,
+    "longitude": 80.269691,
     "city": "Chennai North",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -32008,14 +32032,6 @@
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharat Petroleum",
-    "latitude": 13.010343,
-    "longitude": 80.258884,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "name": "Kousalya Fuels",
     "latitude": 12.997151,
     "longitude": 80.216326,
@@ -32072,6 +32088,14 @@
     "source": "cgd_inferred"
   },
   {
+    "name": "CNG Station",
+    "latitude": 13.04442,
+    "longitude": 80.270224,
+    "city": "Chennai Central",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
     "name": "Ioc",
     "latitude": 12.989862,
     "longitude": 80.221225,
@@ -32123,6 +32147,14 @@
     "name": "Indian Oil",
     "latitude": 12.978371,
     "longitude": 80.194138,
+    "city": "Chennai Central",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Petrolbunk",
+    "latitude": 13.010965,
+    "longitude": 80.258979,
     "city": "Chennai Central",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -32715,6 +32747,14 @@
     "name": "Indian Oil",
     "latitude": 13.045426,
     "longitude": 80.113418,
+    "city": "Chennai West",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 13.119737,
+    "longitude": 80.096852,
     "city": "Chennai West",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -34497,8 +34537,8 @@
   },
   {
     "name": "Indian Oil",
-    "latitude": 11.056048,
-    "longitude": 77.328607,
+    "latitude": 11.056144,
+    "longitude": 77.328581,
     "city": "Tiruppur",
     "state": "Kerala",
     "source": "cgd_inferred"
@@ -39744,14 +39784,6 @@
     "source": "cgd_inferred"
   },
   {
-    "name": "Bharat Petroleum",
-    "latitude": 13.343348,
-    "longitude": 77.110202,
-    "city": "Tumkur",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "name": "Hindustan Petroleum",
     "latitude": 13.456876,
     "longitude": 77.050602,
@@ -39819,6 +39851,14 @@
     "name": "Hp Petrol Bunk",
     "latitude": 13.313412,
     "longitude": 77.116015,
+    "city": "Tumkur",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bharat Petroleum",
+    "latitude": 13.343367,
+    "longitude": 77.1102,
     "city": "Tumkur",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -40388,6 +40428,30 @@
     "latitude": 17.917834,
     "longitude": 77.507511,
     "city": "Bidar",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.206467,
+    "longitude": 77.326666,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.215394,
+    "longitude": 77.356637,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "CNG Station",
+    "latitude": 16.272198,
+    "longitude": 77.349696,
+    "city": "Raichur",
     "state": "Telangana",
     "source": "cgd_inferred"
   },
@@ -49248,14 +49312,6 @@
     "source": "cgd_inferred"
   },
   {
-    "name": "Bp",
-    "latitude": 22.41874,
-    "longitude": 87.325087,
-    "city": "Kharagpur",
-    "state": "Jharkhand",
-    "source": "cgd_inferred"
-  },
-  {
     "name": "CNG Station",
     "latitude": 22.417642,
     "longitude": 87.324204,
@@ -51977,8 +52033,8 @@
   },
   {
     "name": "Doshi Automobiles",
-    "latitude": 21.513255,
-    "longitude": 86.893346,
+    "latitude": 21.513231,
+    "longitude": 86.893397,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -52001,8 +52057,8 @@
   },
   {
     "name": "Parameswar Kisan Seva Kendra",
-    "latitude": 21.467444,
-    "longitude": 86.881226,
+    "latitude": 21.467478,
+    "longitude": 86.881167,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -55984,30 +56040,6 @@
     "source": "cgd_inferred"
   },
   {
-    "name": "Indian Oil Fuel Bunk",
-    "latitude": 16.74922,
-    "longitude": 77.131223,
-    "city": "Yadgir",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Fuel Station",
-    "latitude": 16.748802,
-    "longitude": 77.133105,
-    "city": "Yadgir",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
-    "name": "Kadloor Petrol Pump",
-    "latitude": 16.755484,
-    "longitude": 77.129146,
-    "city": "Yadgir",
-    "state": "Karnataka",
-    "source": "cgd_inferred"
-  },
-  {
     "name": "Parivar Gas Agency",
     "latitude": 16.752312,
     "longitude": 77.141941,
@@ -56019,6 +56051,30 @@
     "name": "Bharat Petroleum",
     "latitude": 16.756217,
     "longitude": 77.143204,
+    "city": "Yadgir",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Kadloor Petrol Pump",
+    "latitude": 16.755468,
+    "longitude": 77.129206,
+    "city": "Yadgir",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Bpl Gas Station",
+    "latitude": 16.748888,
+    "longitude": 77.133736,
+    "city": "Yadgir",
+    "state": "Karnataka",
+    "source": "cgd_inferred"
+  },
+  {
+    "name": "Indian Oil Fuel Bunk",
+    "latitude": 16.749324,
+    "longitude": 77.13122,
     "city": "Yadgir",
     "state": "Karnataka",
     "source": "cgd_inferred"

@@ -4221,15 +4221,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-84b573c5",
-    "name": "Hp",
-    "latitude": 17.513178,
-    "longitude": 78.360618,
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-80414a15",
     "name": "Hp",
     "latitude": 17.438918,
@@ -4558,6 +4549,15 @@
     "name": "Hp Petrol Bunk",
     "latitude": 17.510307,
     "longitude": 78.448286,
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-84b573c5",
+    "name": "Hp Petrol Bunk",
+    "latitude": 17.513178,
+    "longitude": 78.360618,
     "city": "Hyderabad",
     "state": "Telangana",
     "source": "cgd_inferred"
@@ -6289,6 +6289,33 @@
     "city": "Polvancha",
     "state": "Telangana",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-53da176c",
+    "name": "Cng Station",
+    "latitude": 16.206467,
+    "longitude": 77.326666,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-67ee5547",
+    "name": "Cng Station",
+    "latitude": 16.215394,
+    "longitude": 77.356637,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d470596f",
+    "name": "Cng Station",
+    "latitude": 16.272198,
+    "longitude": 77.349696,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-8376ffb3",

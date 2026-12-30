@@ -369,6 +369,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-29d911e4",
+    "name": "Birshibpur Indian Oil",
+    "latitude": 22.469588,
+    "longitude": 88.055506,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-5f744b2c",
     "name": "Bogra Cng Filling Station",
     "latitude": 24.882523,
@@ -430,16 +439,6 @@
     "city": "",
     "state": "West Bengal",
     "source": "osm_allstations"
-  },
-  {
-    "id": "cng-bd7b684c",
-    "name": "Hindustan Petroleum",
-    "latitude": 21.784965,
-    "longitude": 87.224171,
-    "city": "",
-    "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Hindustan Petroleum"
   },
   {
     "id": "cng-714d0d71",
@@ -1171,6 +1170,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-8f397a7d",
+    "name": "Indian Oil",
+    "latitude": 22.477655,
+    "longitude": 88.090679,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-239af325",
     "name": "Indian Oil Petrol Pump",
     "latitude": 21.572151,
@@ -1396,10 +1404,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-32ca06a8",
+    "id": "cng-4c8b5918",
     "name": "Doshi Automobiles",
-    "latitude": 21.513255,
-    "longitude": 86.893346,
+    "latitude": 21.513231,
+    "longitude": 86.893397,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -1418,6 +1426,15 @@
     "name": "Hp",
     "latitude": 21.510811,
     "longitude": 86.902958,
+    "city": "Balasore",
+    "state": "West Bengal",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1bd9ac22",
+    "name": "Indian Oil",
+    "latitude": 21.453169,
+    "longitude": 86.865227,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -1442,29 +1459,18 @@
   },
   {
     "id": "cng-83c895a0",
-    "name": "Jio-Bp Cng Station",
+    "name": "Jio-Bp",
     "latitude": 21.513009,
     "longitude": 86.90014,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Jio-BP"
+    "source": "cgd_inferred"
   },
   {
-    "id": "cng-35368088",
-    "name": "Jio-Bp Cng Station",
-    "latitude": 21.453202,
-    "longitude": 86.863601,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Jio-BP"
-  },
-  {
-    "id": "cng-d37e6831",
+    "id": "cng-5cc0b84e",
     "name": "Parameswar Kisan Seva Kendra",
-    "latitude": 21.467444,
-    "longitude": 86.881226,
+    "latitude": 21.467478,
+    "longitude": 86.881167,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -1530,8 +1536,7 @@
     "longitude": 86.848387,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Indian Oil"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-8dc5dd87",
@@ -1540,8 +1545,7 @@
     "longitude": 86.886497,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Hindustan Petroleum"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-9af8f0a9",

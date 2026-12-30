@@ -450,15 +450,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-8ebc975e",
-    "name": "Bharat Petroleum",
-    "latitude": 13.119737,
-    "longitude": 80.096852,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-b0da6428",
     "name": "Bharat Petroleum",
     "latitude": 12.016427,
@@ -2915,6 +2906,15 @@
     "name": "Indian Oil",
     "latitude": 13.255971,
     "longitude": 77.709603,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-55f9c150",
+    "name": "Indian Oil",
+    "latitude": 13.256637,
+    "longitude": 77.212612,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -7564,15 +7564,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-e75b0cfc",
-    "name": "Cng Station",
-    "latitude": 13.087896,
-    "longitude": 77.589698,
-    "city": "Bengaluru N",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-79edb008",
     "name": "Cng Station",
     "latitude": 12.992934,
@@ -8167,10 +8158,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-967b1df2",
+    "id": "cng-47819657",
     "name": "Cng Station",
-    "latitude": 13.009852,
-    "longitude": 77.643903,
+    "latitude": 13.009888,
+    "longitude": 77.643846,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -8509,6 +8500,15 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-249e00a8",
+    "name": "Cng Station",
+    "latitude": 13.087986,
+    "longitude": 77.58972,
+    "city": "Bengaluru N",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-5af61e9c",
     "name": "Devaraj Enterprises",
     "latitude": 12.923409,
@@ -8558,6 +8558,15 @@
     "name": "Essar",
     "latitude": 13.131511,
     "longitude": 77.64919,
+    "city": "Bengaluru N",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-96308cec",
+    "name": "Essar",
+    "latitude": 13.087353,
+    "longitude": 77.592239,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -9022,10 +9031,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-527eaa10",
+    "id": "cng-e59f98cb",
     "name": "Hp",
-    "latitude": 13.092155,
-    "longitude": 77.594427,
+    "latitude": 13.092147,
+    "longitude": 77.5944,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -10300,15 +10309,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-a0c88a03",
-    "name": "Nayara",
-    "latitude": 13.087262,
-    "longitude": 77.592195,
-    "city": "Bengaluru N",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-5622ddf7",
     "name": "Nayara",
     "latitude": 13.097096,
@@ -11281,15 +11281,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-7c1ac50a",
-    "name": "Bharat Petroleum",
-    "latitude": 13.010343,
-    "longitude": 80.258884,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-9446ddc7",
     "name": "Bharat Petroleum",
     "latitude": 12.974697,
@@ -11411,6 +11402,15 @@
     "name": "Cng Station",
     "latitude": 13.045181,
     "longitude": 80.240003,
+    "city": "Chennai Central",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-26458277",
+    "name": "Cng Station",
+    "latitude": 13.04442,
+    "longitude": 80.270224,
     "city": "Chennai Central",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -11699,6 +11699,15 @@
     "name": "K. R. Fuels",
     "latitude": 12.96995,
     "longitude": 80.218018,
+    "city": "Chennai Central",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7b1837cd",
+    "name": "Petrolbunk",
+    "latitude": 13.010965,
+    "longitude": 80.258979,
     "city": "Chennai Central",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -12140,6 +12149,15 @@
     "name": "Cng Station",
     "latitude": 13.072892,
     "longitude": 80.182264,
+    "city": "Chennai North",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a951b993",
+    "name": "Cng Station",
+    "latitude": 13.092012,
+    "longitude": 80.269691,
     "city": "Chennai North",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -12941,6 +12959,15 @@
     "name": "Bharat Petroleum",
     "latitude": 13.01585,
     "longitude": 80.103167,
+    "city": "Chennai West",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8ebc975e",
+    "name": "Bharat Petroleum",
+    "latitude": 13.119737,
+    "longitude": 80.096852,
     "city": "Chennai West",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -16969,10 +16996,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-4624186a",
+    "id": "cng-e2bdd598",
     "name": "Bharat Petroleum",
-    "latitude": 13.343348,
-    "longitude": 77.110202,
+    "latitude": 13.343367,
+    "longitude": 77.1102,
     "city": "Tumkur",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"

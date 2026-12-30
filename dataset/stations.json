@@ -666,6 +666,42 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-fd278c0a",
+    "name": "Bharat Petroleum",
+    "latitude": 17.54229,
+    "longitude": 82.985191,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-23220930",
+    "name": "Bharat Petroleum",
+    "latitude": 17.67628,
+    "longitude": 83.191552,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-46e7950f",
+    "name": "Bharat Petroleum",
+    "latitude": 17.671503,
+    "longitude": 83.185575,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-5cdc6314",
+    "name": "Bharat Petroleum",
+    "latitude": 17.635322,
+    "longitude": 83.109004,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-030f0f26",
     "name": "Bharat Petroleum",
     "latitude": 17.677402,
@@ -2088,6 +2124,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-405ec582",
+    "name": "Indian Oil",
+    "latitude": 17.613344,
+    "longitude": 83.071279,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-d0ce0cbb",
     "name": "Indian Oil",
     "latitude": 17.699789,
@@ -2115,10 +2160,46 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-c23c131b",
+    "name": "Indian Oil",
+    "latitude": 17.627897,
+    "longitude": 83.089013,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-323c5d32",
     "name": "Indian Oil",
     "latitude": 17.764048,
     "longitude": 83.091756,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-0f8635da",
+    "name": "Indian Oil",
+    "latitude": 17.573236,
+    "longitude": 83.003806,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-d8b1fafd",
+    "name": "Indian Oil",
+    "latitude": 17.536643,
+    "longitude": 82.987263,
+    "city": "",
+    "state": "Andhra Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-515fced0",
+    "name": "Indian Oil",
+    "latitude": 17.545133,
+    "longitude": 82.983814,
     "city": "",
     "state": "Andhra Pradesh",
     "source": "all_india_fuel"
@@ -6930,15 +7011,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-e754f0c9",
-    "name": "Indian Oil Fuel Filling Station Service Road (Citco Petrol & Cng Station)",
-    "latitude": 30.692696,
-    "longitude": 76.802197,
-    "city": "",
-    "state": "Chandigarh",
-    "source": "wikidata"
-  },
-  {
     "id": "cng-cbdc8a58",
     "name": "Bharat Petroleum",
     "latitude": 30.723344,
@@ -7429,6 +7501,15 @@
     "name": "Indian Oil",
     "latitude": 30.687751,
     "longitude": 76.825078,
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a69148e0",
+    "name": "Indian Oil",
+    "latitude": 30.692757,
+    "longitude": 76.802294,
     "city": "Chandigarh",
     "state": "Chandigarh",
     "source": "cgd_inferred"
@@ -15443,6 +15524,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-26908687",
+    "name": "Cng Station",
+    "latitude": 22.812131,
+    "longitude": 70.871893,
+    "city": "Morbi",
+    "state": "Gujarat",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-0bc20354",
     "name": "Hindustan Petroleum Corporation Limited",
     "latitude": 23.226003,
@@ -20947,15 +21037,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-69ec1562",
-    "name": "Bp",
-    "latitude": 22.41874,
-    "longitude": 87.325087,
-    "city": "",
-    "state": "Jharkhand",
-    "source": "osm_allstations"
-  },
-  {
     "id": "cng-47bda962",
     "name": "City Petrol Pump",
     "latitude": 23.633091,
@@ -20963,6 +21044,15 @@
     "city": "",
     "state": "Jharkhand",
     "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-06d779ae",
+    "name": "Indian Oil",
+    "latitude": 22.418787,
+    "longitude": 87.324752,
+    "city": "",
+    "state": "Jharkhand",
+    "source": "osm_allstations"
   },
   {
     "id": "cng-3cac653e",
@@ -24717,8 +24807,7 @@
     "longitude": 74.093554,
     "city": "Ambawade S.W.",
     "state": "Karnataka",
-    "source": "osm_extra",
-    "operator": "Bharat Petroleum"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-67e57304",
@@ -27799,28 +27888,28 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-02a658f1",
-    "name": "Fuel Station",
-    "latitude": 16.748802,
-    "longitude": 77.133105,
+    "id": "cng-8b60b74c",
+    "name": "Bpl Gas Station",
+    "latitude": 16.748888,
+    "longitude": 77.133736,
     "city": "Yadgir",
     "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-1a3c8643",
+    "id": "cng-4f77e686",
     "name": "Indian Oil Fuel Bunk",
-    "latitude": 16.74922,
-    "longitude": 77.131223,
+    "latitude": 16.749324,
+    "longitude": 77.13122,
     "city": "Yadgir",
     "state": "Karnataka",
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-a2352c19",
+    "id": "cng-5fa1485e",
     "name": "Kadloor Petrol Pump",
-    "latitude": 16.755484,
-    "longitude": 77.129146,
+    "latitude": 16.755468,
+    "longitude": 77.129206,
     "city": "Yadgir",
     "state": "Karnataka",
     "source": "cgd_inferred"
@@ -38302,6 +38391,15 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-f50bf733",
+    "name": "Indian Oil",
+    "latitude": 10.681476,
+    "longitude": 76.085836,
+    "city": "Kunnamkulam",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-05cf7576",
     "name": "Indian Oil",
     "latitude": 10.151341,
@@ -40417,6 +40515,15 @@
     "source": "osm_allstations"
   },
   {
+    "id": "cng-78d884cb",
+    "name": "Indian Oil",
+    "latitude": 10.696557,
+    "longitude": 76.092203,
+    "city": "Perumpilavu",
+    "state": "Kerala",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-25c7cbe0",
     "name": "Swamy Ayyappa Fuels",
     "latitude": 9.395566,
@@ -41821,10 +41928,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-3dd8b64c",
+    "id": "cng-862703a2",
     "name": "Indian Oil",
-    "latitude": 11.056048,
-    "longitude": 77.328607,
+    "latitude": 11.056144,
+    "longitude": 77.328581,
     "city": "Tiruppur",
     "state": "Kerala",
     "source": "cgd_inferred"
@@ -55563,16 +55670,6 @@
     "operator": "GAIL"
   },
   {
-    "id": "cng-9eabe65d",
-    "name": "Hp",
-    "latitude": 20.178594,
-    "longitude": 85.857932,
-    "city": "",
-    "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Hindustan Petroleum"
-  },
-  {
     "id": "cng-f8d30b35",
     "name": "Indian Oil",
     "latitude": 18.864666,
@@ -55832,16 +55929,6 @@
     "city": "",
     "state": "Odisha",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-7c08fe39",
-    "name": "Jay Auto Center",
-    "latitude": 20.19386,
-    "longitude": 85.860064,
-    "city": "",
-    "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Bharat Petroleum"
   },
   {
     "id": "cng-b5356ca9",
@@ -56390,8 +56477,7 @@
     "longitude": 85.844542,
     "city": "Bhubaneswar Municipal Corporation",
     "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Indian Oil"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-027adb07",
@@ -56437,16 +56523,6 @@
     "city": "Charichhaka",
     "state": "Odisha",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-c1ae1fcf",
-    "name": "Dhabaleswar Filling Station",
-    "latitude": 20.550833,
-    "longitude": 86.329324,
-    "city": "Chhata",
-    "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Private"
   },
   {
     "id": "cng-3ed85f95",
@@ -56836,16 +56912,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-fc52ce93",
-    "name": "Reliance Petrol Pump",
-    "latitude": 20.068132,
-    "longitude": 85.986846,
-    "city": "Nimapada",
-    "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Reliance"
-  },
-  {
     "id": "cng-cb2233a6",
     "name": "Parija Fuels",
     "latitude": 20.061721,
@@ -56864,20 +56930,19 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-e0353eda",
-    "name": "Bharat Petroleum",
-    "latitude": 20.320867,
-    "longitude": 86.550183,
-    "city": "Paradeep",
-    "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Private"
-  },
-  {
     "id": "cng-8572fa25",
     "name": "Bharat Petroleum",
     "latitude": 20.305419,
     "longitude": 86.637894,
+    "city": "Paradeep",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-e0353eda",
+    "name": "Bharat Petroleum",
+    "latitude": 20.320867,
+    "longitude": 86.550183,
     "city": "Paradeep",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -56908,16 +56973,6 @@
     "city": "Paradeep",
     "state": "Odisha",
     "source": "all_india_fuel"
-  },
-  {
-    "id": "cng-3df4335d",
-    "name": "Private Cng Station",
-    "latitude": 20.30881,
-    "longitude": 86.630486,
-    "city": "Paradeep",
-    "state": "Odisha",
-    "source": "osm_extra",
-    "operator": "Private"
   },
   {
     "id": "cng-3048f8a7",
@@ -57104,6 +57159,15 @@
     "name": "Indian Oil",
     "latitude": 19.715438,
     "longitude": 85.51566,
+    "city": "Puri",
+    "state": "Odisha",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-7c08fe39",
+    "name": "Jay Auto Center",
+    "latitude": 20.19386,
+    "longitude": 85.860064,
     "city": "Puri",
     "state": "Odisha",
     "source": "all_india_fuel"
@@ -64886,15 +64950,6 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-8ebc975e",
-    "name": "Bharat Petroleum",
-    "latitude": 13.119737,
-    "longitude": 80.096852,
-    "city": "",
-    "state": "Tamil Nadu",
-    "source": "all_india_fuel"
-  },
-  {
     "id": "cng-b0da6428",
     "name": "Bharat Petroleum",
     "latitude": 12.016427,
@@ -67351,6 +67406,15 @@
     "name": "Indian Oil",
     "latitude": 13.255971,
     "longitude": 77.709603,
+    "city": "",
+    "state": "Tamil Nadu",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-55f9c150",
+    "name": "Indian Oil",
+    "latitude": 13.256637,
+    "longitude": 77.212612,
     "city": "",
     "state": "Tamil Nadu",
     "source": "all_india_fuel"
@@ -72000,15 +72064,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-e75b0cfc",
-    "name": "Cng Station",
-    "latitude": 13.087896,
-    "longitude": 77.589698,
-    "city": "Bengaluru N",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-79edb008",
     "name": "Cng Station",
     "latitude": 12.992934,
@@ -72603,10 +72658,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-967b1df2",
+    "id": "cng-47819657",
     "name": "Cng Station",
-    "latitude": 13.009852,
-    "longitude": 77.643903,
+    "latitude": 13.009888,
+    "longitude": 77.643846,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -72945,6 +73000,15 @@
     "source": "cgd_inferred"
   },
   {
+    "id": "cng-249e00a8",
+    "name": "Cng Station",
+    "latitude": 13.087986,
+    "longitude": 77.58972,
+    "city": "Bengaluru N",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-5af61e9c",
     "name": "Devaraj Enterprises",
     "latitude": 12.923409,
@@ -72994,6 +73058,15 @@
     "name": "Essar",
     "latitude": 13.131511,
     "longitude": 77.64919,
+    "city": "Bengaluru N",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-96308cec",
+    "name": "Essar",
+    "latitude": 13.087353,
+    "longitude": 77.592239,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -73458,10 +73531,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-527eaa10",
+    "id": "cng-e59f98cb",
     "name": "Hp",
-    "latitude": 13.092155,
-    "longitude": 77.594427,
+    "latitude": 13.092147,
+    "longitude": 77.5944,
     "city": "Bengaluru N",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -74736,15 +74809,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-a0c88a03",
-    "name": "Nayara",
-    "latitude": 13.087262,
-    "longitude": 77.592195,
-    "city": "Bengaluru N",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-5622ddf7",
     "name": "Nayara",
     "latitude": 13.097096,
@@ -75717,15 +75781,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-7c1ac50a",
-    "name": "Bharat Petroleum",
-    "latitude": 13.010343,
-    "longitude": 80.258884,
-    "city": "Chennai Central",
-    "state": "Tamil Nadu",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-9446ddc7",
     "name": "Bharat Petroleum",
     "latitude": 12.974697,
@@ -75847,6 +75902,15 @@
     "name": "Cng Station",
     "latitude": 13.045181,
     "longitude": 80.240003,
+    "city": "Chennai Central",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-26458277",
+    "name": "Cng Station",
+    "latitude": 13.04442,
+    "longitude": 80.270224,
     "city": "Chennai Central",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -76135,6 +76199,15 @@
     "name": "K. R. Fuels",
     "latitude": 12.96995,
     "longitude": 80.218018,
+    "city": "Chennai Central",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-7b1837cd",
+    "name": "Petrolbunk",
+    "latitude": 13.010965,
+    "longitude": 80.258979,
     "city": "Chennai Central",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -76576,6 +76649,15 @@
     "name": "Cng Station",
     "latitude": 13.072892,
     "longitude": 80.182264,
+    "city": "Chennai North",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-a951b993",
+    "name": "Cng Station",
+    "latitude": 13.092012,
+    "longitude": 80.269691,
     "city": "Chennai North",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -77377,6 +77459,15 @@
     "name": "Bharat Petroleum",
     "latitude": 13.01585,
     "longitude": 80.103167,
+    "city": "Chennai West",
+    "state": "Tamil Nadu",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-8ebc975e",
+    "name": "Bharat Petroleum",
+    "latitude": 13.119737,
+    "longitude": 80.096852,
     "city": "Chennai West",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -81405,10 +81496,10 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-4624186a",
+    "id": "cng-e2bdd598",
     "name": "Bharat Petroleum",
-    "latitude": 13.343348,
-    "longitude": 77.110202,
+    "latitude": 13.343367,
+    "longitude": 77.1102,
     "city": "Tumkur",
     "state": "Tamil Nadu",
     "source": "cgd_inferred"
@@ -86058,15 +86149,6 @@
     "source": "cgd_inferred"
   },
   {
-    "id": "cng-84b573c5",
-    "name": "Hp",
-    "latitude": 17.513178,
-    "longitude": 78.360618,
-    "city": "Hyderabad",
-    "state": "Telangana",
-    "source": "cgd_inferred"
-  },
-  {
     "id": "cng-80414a15",
     "name": "Hp",
     "latitude": 17.438918,
@@ -86395,6 +86477,15 @@
     "name": "Hp Petrol Bunk",
     "latitude": 17.510307,
     "longitude": 78.448286,
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-84b573c5",
+    "name": "Hp Petrol Bunk",
+    "latitude": 17.513178,
+    "longitude": 78.360618,
     "city": "Hyderabad",
     "state": "Telangana",
     "source": "cgd_inferred"
@@ -88128,6 +88219,33 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-53da176c",
+    "name": "Cng Station",
+    "latitude": 16.206467,
+    "longitude": 77.326666,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-67ee5547",
+    "name": "Cng Station",
+    "latitude": 16.215394,
+    "longitude": 77.356637,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-d470596f",
+    "name": "Cng Station",
+    "latitude": 16.272198,
+    "longitude": 77.349696,
+    "city": "Raichur",
+    "state": "Telangana",
+    "source": "cgd_inferred"
+  },
+  {
     "id": "cng-8376ffb3",
     "name": "Koganti Oil Corporation",
     "latitude": 16.390678,
@@ -89595,6 +89713,60 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-452951de",
+    "name": "Bharat Petroleum",
+    "latitude": 28.011004,
+    "longitude": 79.064778,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-3324fd06",
+    "name": "Bharat Petroleum",
+    "latitude": 28.079877,
+    "longitude": 79.167572,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-03c05bcd",
+    "name": "Bharat Petroleum",
+    "latitude": 28.256145,
+    "longitude": 79.199189,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-afe0662c",
+    "name": "Bharat Petroleum",
+    "latitude": 28.892459,
+    "longitude": 79.50981,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-9a86101e",
+    "name": "Bharat Petroleum",
+    "latitude": 28.888172,
+    "longitude": 79.511279,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-9139f0c6",
+    "name": "Bharat Petroleum",
+    "latitude": 28.528352,
+    "longitude": 79.240443,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-6c6aaba0",
     "name": "Bharat Petroleum, Petrol Pump - M. K. Filling Station",
     "latitude": 24.707543,
@@ -89626,6 +89798,15 @@
     "name": "Essar",
     "latitude": 25.418356,
     "longitude": 82.016012,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-20b35651",
+    "name": "Essar",
+    "latitude": 28.284151,
+    "longitude": 79.151033,
     "city": "",
     "state": "Uttar Pradesh",
     "source": "all_india_fuel"
@@ -90000,6 +90181,87 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-e94327c8",
+    "name": "Indian Oil",
+    "latitude": 28.711547,
+    "longitude": 79.875285,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-947a4cc1",
+    "name": "Indian Oil",
+    "latitude": 28.596845,
+    "longitude": 78.278628,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-4a3e7979",
+    "name": "Indian Oil",
+    "latitude": 28.535145,
+    "longitude": 78.309418,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-2a1eab40",
+    "name": "Indian Oil",
+    "latitude": 28.567465,
+    "longitude": 78.290765,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-d05b1bf7",
+    "name": "Indian Oil",
+    "latitude": 28.267342,
+    "longitude": 79.168799,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-d828e9af",
+    "name": "Indian Oil",
+    "latitude": 28.250489,
+    "longitude": 79.209736,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-31550f97",
+    "name": "Indian Oil",
+    "latitude": 28.26062,
+    "longitude": 79.183295,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-9752df97",
+    "name": "Indian Oil",
+    "latitude": 28.877866,
+    "longitude": 79.518143,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-09860696",
+    "name": "Indian Oil",
+    "latitude": 28.868175,
+    "longitude": 79.601129,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-7b453c4d",
     "name": "Indian Oil",
     "latitude": 27.997407,
@@ -90036,10 +90298,37 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-b4c2da21",
+    "name": "Indian Oil Petroleum",
+    "latitude": 28.110667,
+    "longitude": 79.133532,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-ab8041e7",
     "name": "Indianoil",
     "latitude": 24.695823,
     "longitude": 78.415362,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-a9622c4e",
+    "name": "Nayara",
+    "latitude": 28.297868,
+    "longitude": 79.382664,
+    "city": "",
+    "state": "Uttar Pradesh",
+    "source": "all_india_fuel"
+  },
+  {
+    "id": "cng-f5b38bc6",
+    "name": "Nayara",
+    "latitude": 28.24221,
+    "longitude": 79.334125,
     "city": "",
     "state": "Uttar Pradesh",
     "source": "all_india_fuel"
@@ -95274,6 +95563,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-29d911e4",
+    "name": "Birshibpur Indian Oil",
+    "latitude": 22.469588,
+    "longitude": 88.055506,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-5f744b2c",
     "name": "Bogra Cng Filling Station",
     "latitude": 24.882523,
@@ -95335,16 +95633,6 @@
     "city": "",
     "state": "West Bengal",
     "source": "osm_allstations"
-  },
-  {
-    "id": "cng-bd7b684c",
-    "name": "Hindustan Petroleum",
-    "latitude": 21.784965,
-    "longitude": 87.224171,
-    "city": "",
-    "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Hindustan Petroleum"
   },
   {
     "id": "cng-714d0d71",
@@ -96076,6 +96364,15 @@
     "source": "all_india_fuel"
   },
   {
+    "id": "cng-8f397a7d",
+    "name": "Indian Oil",
+    "latitude": 22.477655,
+    "longitude": 88.090679,
+    "city": "",
+    "state": "West Bengal",
+    "source": "all_india_fuel"
+  },
+  {
     "id": "cng-239af325",
     "name": "Indian Oil Petrol Pump",
     "latitude": 21.572151,
@@ -96301,10 +96598,10 @@
     "source": "all_india_fuel"
   },
   {
-    "id": "cng-32ca06a8",
+    "id": "cng-4c8b5918",
     "name": "Doshi Automobiles",
-    "latitude": 21.513255,
-    "longitude": 86.893346,
+    "latitude": 21.513231,
+    "longitude": 86.893397,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -96323,6 +96620,15 @@
     "name": "Hp",
     "latitude": 21.510811,
     "longitude": 86.902958,
+    "city": "Balasore",
+    "state": "West Bengal",
+    "source": "cgd_inferred"
+  },
+  {
+    "id": "cng-1bd9ac22",
+    "name": "Indian Oil",
+    "latitude": 21.453169,
+    "longitude": 86.865227,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -96347,29 +96653,18 @@
   },
   {
     "id": "cng-83c895a0",
-    "name": "Jio-Bp Cng Station",
+    "name": "Jio-Bp",
     "latitude": 21.513009,
     "longitude": 86.90014,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Jio-BP"
+    "source": "cgd_inferred"
   },
   {
-    "id": "cng-35368088",
-    "name": "Jio-Bp Cng Station",
-    "latitude": 21.453202,
-    "longitude": 86.863601,
-    "city": "Balasore",
-    "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Jio-BP"
-  },
-  {
-    "id": "cng-d37e6831",
+    "id": "cng-5cc0b84e",
     "name": "Parameswar Kisan Seva Kendra",
-    "latitude": 21.467444,
-    "longitude": 86.881226,
+    "latitude": 21.467478,
+    "longitude": 86.881167,
     "city": "Balasore",
     "state": "West Bengal",
     "source": "cgd_inferred"
@@ -96435,8 +96730,7 @@
     "longitude": 86.848387,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Indian Oil"
+    "source": "all_india_fuel"
   },
   {
     "id": "cng-8dc5dd87",
@@ -96445,8 +96739,7 @@
     "longitude": 86.886497,
     "city": "Balasore",
     "state": "West Bengal",
-    "source": "osm_extra",
-    "operator": "Hindustan Petroleum"
+    "source": "cgd_inferred"
   },
   {
     "id": "cng-9af8f0a9",
